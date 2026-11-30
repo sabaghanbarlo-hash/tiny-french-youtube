@@ -1,0 +1,59 @@
+1
+00:00:16,752 --> 00:00:21,740
+Regarde ! Nous avons un nouveau voisin !
+Look! We have a new neighbor!
+
+2
+00:00:21,840 --> 00:00:26,372
+Vraiment ? Allons dire bonjour !
+Really? Let's go say hello!
+
+3
+00:00:30,325 --> 00:00:37,569
+Bonjour ! Je m'appelle Bernard. Je suis votre nouveau voisin.
+Hello! My name is Bernard. I'm your new neighbor.
+
+4
+00:00:39,169 --> 00:00:45,213
+Enchantée, Bernard ! Moi, c'est Marinette.
+Nice to meet you, Bernard! I'm Marinette.
+
+5
+00:00:45,313 --> 00:00:50,061
+Et moi, c'est Adrien. Vous êtes d'où ?
+And I'm Adrien. Where are you from?
+
+6
+00:00:50,161 --> 00:00:54,165
+Je suis de Lyon. Et vous ?
+I'm from Lyon. And you?
+
+7
+00:00:54,265 --> 00:00:58,101
+Nous habitons à Paris depuis toujours !
+We've always lived in Paris!
+
+8
+00:00:58,901 --> 00:01:02,377
+Nous vous avons apporté un gâteau.
+We brought you a cake.
+
+9
+00:01:03,777 --> 00:01:09,101
+Oh, quelle bonne surprise ! Merci beaucoup !
+Oh, what a nice surprise! Thank you so much!
+
+10
+00:01:09,201 --> 00:01:11,981
+Voulez-vous un café ?
+Would you like a coffee?
+
+11
+00:01:15,081 --> 00:01:17,741
+Avec plaisir !
+With pleasure!
+
+12
+00:01:19,241 --> 00:01:23,221
+Bienvenue dans le quartier, Bernard !
+Welcome to the neighborhood, Bernard!

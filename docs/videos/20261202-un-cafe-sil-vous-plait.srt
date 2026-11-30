@@ -1,0 +1,79 @@
+1
+00:00:16,596 --> 00:00:22,208
+Marinette, regarde le menu ! Qu'est-ce que tu prends ?
+Marinette, look at the menu! What are you having?
+
+2
+00:00:23,608 --> 00:00:29,052
+Je ne sais pas... Qu'est-ce que c'est, un café crème ?
+I don't know... What is a café crème?
+
+3
+00:00:33,005 --> 00:00:37,681
+Bonjour ! Qu'est-ce que vous désirez ?
+Hello! What would you like?
+
+4
+00:00:37,781 --> 00:00:42,193
+Pour moi, un thé au citron, s'il vous plaît.
+For me, a lemon tea, please.
+
+5
+00:00:42,293 --> 00:00:46,897
+Très bien. Et pour mademoiselle ?
+Very good. And for the young lady?
+
+6
+00:00:48,297 --> 00:00:52,493
+Euh... qu'est-ce que c'est, un café crème ?
+Um... what is a café crème?
+
+7
+00:00:52,593 --> 00:00:55,949
+C'est un café avec du lait chaud.
+It's a coffee with hot milk.
+
+8
+00:00:57,349 --> 00:01:01,209
+Alors, je prends un café crème.
+Then I'll have a café crème.
+
+9
+00:01:01,309 --> 00:01:03,801
+Et avec ça ?
+Anything else?
+
+10
+00:01:03,901 --> 00:01:07,425
+Deux croissants, s'il vous plaît.
+Two croissants, please.
+
+11
+00:01:08,225 --> 00:01:12,349
+Voilà ! Bon appétit !
+Here you go! Enjoy!
+
+12
+00:01:17,149 --> 00:01:20,577
+Mmm, c'est délicieux !
+Mmm, it's delicious!
+
+13
+00:01:21,977 --> 00:01:24,973
+Tu as une moustache de lait !
+You have a milk mustache!
+
+14
+00:01:27,073 --> 00:01:29,253
+Oh non !
+Oh no!
+
+15
+00:01:29,353 --> 00:01:32,781
+L'addition, s'il vous plaît !
+The check, please!
+
+16
+00:01:32,881 --> 00:01:35,421
+Tout de suite !
+Right away!
