@@ -1,0 +1,64 @@
+1
+00:00:16,068 --> 00:00:20,480
+Oh non ! Il est neuf heures cinq !
+Oh no! It's five past nine!
+
+2
+00:00:24,264 --> 00:00:28,004
+Désolé, je suis en retard !
+Sorry, I'm late!
+
+3
+00:00:28,104 --> 00:00:31,364
+Le train part à neuf heures dix !
+The train leaves at ten past nine!
+
+4
+00:00:32,764 --> 00:00:36,672
+Vite ! Où est le quai ?
+Quick! Where is the platform?
+
+5
+00:00:37,472 --> 00:00:41,932
+Le quai numéro trois ! Viens !
+Platform three! Come on!
+
+6
+00:00:44,214 --> 00:00:46,634
+Tu as les billets ?
+Do you have the tickets?
+
+7
+00:00:47,634 --> 00:00:50,342
+Oui, voilà !
+Yes, here they are!
+
+8
+00:00:51,742 --> 00:00:55,986
+Ouf ! Nous avons le train !
+Phew! We made the train!
+
+9
+00:00:57,386 --> 00:01:00,670
+Mais... il est neuf heures douze !
+But... it's twelve past nine!
+
+10
+00:01:02,070 --> 00:01:05,762
+Le train a deux minutes de retard !
+The train is two minutes late!
+
+11
+00:01:07,262 --> 00:01:09,658
+Pour une fois !
+For once!
+
+12
+00:01:10,458 --> 00:01:14,726
+Ce n'est pas toi qui es en retard, c'est lui !
+It's not you who's late, it's the train!
+
+13
+00:01:16,126 --> 00:01:19,410
+Alors, je suis à l'heure !
+So, I'm on time!
