@@ -1,0 +1,39 @@
+1
+00:00:16,224 --> 00:00:19,364
+Bonjour, Adrien !
+Hello, Adrien!
+
+2
+00:00:22,364 --> 00:00:27,088
+Bonjour, Marinette ! Ça va ?
+Hello, Marinette! How are you?
+
+3
+00:00:29,388 --> 00:00:34,184
+Ça va bien, merci. Et toi ?
+I'm fine, thanks. And you?
+
+4
+00:00:35,184 --> 00:00:37,844
+Ça va très bien !
+I'm doing very well!
+
+5
+00:00:50,686 --> 00:00:53,994
+Bonsoir, Marinette !
+Good evening, Marinette!
+
+6
+00:00:55,694 --> 00:00:59,626
+Bonsoir ! À demain ?
+Good evening! See you tomorrow?
+
+7
+00:01:00,626 --> 00:01:05,158
+Oui, à demain. Bonne nuit !
+Yes, see you tomorrow. Good night!
+
+8
+00:01:06,858 --> 00:01:11,390
+Bonne nuit, Adrien. Salut !
+Good night, Adrien. Bye!
