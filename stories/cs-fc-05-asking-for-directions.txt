@@ -1,0 +1,45 @@
+title: Asking for Directions
+scene: street
+
+[story]
+@scene street
+@time day
+> Adrien enters left
+& Camille enters right
+> Adrien waves
+> Adrien looks confused
+Adrien: Excusez-moi, madame. Où est la gare, s'il vous plaît ? | Excuse me, madam. Where is the station, please?
+> Camille points right
+Camille: La gare ? Allez tout droit. | The station? Go straight ahead.
+> Camille points left
+Camille: Puis tournez à gauche après la boulangerie. | Then turn left after the bakery.
+> Adrien looks worried
+Adrien: C'est loin ? | Is it far?
+> Camille nods
+> Camille laughs
+Camille: Non, c'est à cinq minutes à pied. | No, it's five minutes on foot.
+> Adrien looks confused
+Adrien: Et la poste ? | And the post office?
+> Camille points right
+Camille: La poste est à côté de la gare, à droite. | The post office is next to the station, on the right.
+> Adrien bows
+Adrien: Merci beaucoup, madame ! | Thank you very much, madam!
+> Camille waves
+Camille: De rien, bonne journée ! | You're welcome, have a nice day!
+> Adrien exits right
+> wait 2
+
+[vocab]
+vocab: tout droit | straight ahead | too DRWAH
+example: Allez tout droit. | Go straight ahead.
+vocab: à gauche / à droite | left / right | ah GOHSH / ah DRWAHT
+example: Tournez à gauche. | Turn left.
+
+[grammar]
+grammar: où est… ? | Ask where something is with où est
+example: Où est la gare ? | Where is the station?
+example: La poste est à côté de la gare. | The post office is next to the station.
+
+[quiz]
+quiz: How do you ask where the station is? | Où est la gare ? | C'est combien ? | Tu parles anglais ? | A | Où est… ? asks where.
+quiz: What does "à gauche" mean? | on the left | on the right | straight ahead | A | À gauche means left.
