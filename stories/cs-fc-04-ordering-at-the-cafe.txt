@@ -1,0 +1,46 @@
+title: Ordering at the Café
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Camille enters right
+> Camille waves
+Camille: Bonjour ! Vous désirez ? | Hello! What would you like?
+> Adrien nods
+Adrien: Bonjour. Je voudrais un café et un croissant, s'il vous plaît. | Hello. I'd like a coffee and a croissant, please.
+> Camille nods
+Camille: Très bien. Et pour madame ? | Very good. And for the lady?
+> Marinette looks happy
+Marinette: Un thé au citron, s'il vous plaît. | A lemon tea, please.
+> Camille exits right
+> Marinette holds a mug
+> Adrien eats a croissant
+> Camille enters right
+Camille: Voilà ! Un café, un thé et un croissant. | Here you are! A coffee, a tea and a croissant.
+> Adrien cheers
+Adrien: Merci ! L'addition, s'il vous plaît ? | Thank you! The bill, please?
+> Camille nods
+Camille: Tout de suite. Ça fait sept euros cinquante. | Right away. That's seven euros fifty.
+> Adrien jumps
+Adrien: Voilà. Gardez la monnaie ! | Here you go. Keep the change!
+> Camille waves
+Camille: Merci, bonne journée ! | Thank you, have a nice day!
+> wait 2
+
+[vocab]
+vocab: je voudrais… | I would like… | zhuh voo-DREH
+example: Je voudrais un café. | I would like a coffee.
+vocab: l'addition | the bill | lah-dee-SYOHN
+example: L'addition, s'il vous plaît ? | The bill, please?
+
+[grammar]
+grammar: je voudrais + noun | Order politely with je voudrais
+example: Je voudrais un croissant. | I would like a croissant.
+example: Un thé, s'il vous plaît. | A tea, please.
+
+[quiz]
+quiz: How do you order politely? | Je voudrais un café | Je suis un café | Où est le café | A | Je voudrais means I would like.
+quiz: How do you ask for the bill? | L'addition, s'il vous plaît | Bonne nuit | À demain | A | L'addition is the bill.
