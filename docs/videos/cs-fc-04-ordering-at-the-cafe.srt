@@ -1,0 +1,44 @@
+1
+00:00:23,110 --> 00:00:27,330
+Bonjour ! Vous désirez ?
+Hello! What would you like?
+
+2
+00:00:28,330 --> 00:00:34,614
+Bonjour. Je voudrais un café et un croissant, s'il vous plaît.
+Hello. I'd like a coffee and a croissant, please.
+
+3
+00:00:35,614 --> 00:00:39,810
+Très bien. Et pour madame ?
+Very good. And for the lady?
+
+4
+00:00:41,210 --> 00:00:44,878
+Un thé au citron, s'il vous plaît.
+A lemon tea, please.
+
+5
+00:00:54,383 --> 00:00:59,947
+Voilà ! Un café, un thé et un croissant.
+Here you are! A coffee, a tea and a croissant.
+
+6
+00:01:01,447 --> 00:01:06,483
+Merci ! L'addition, s'il vous plaît ?
+Thank you! The bill, please?
+
+7
+00:01:07,483 --> 00:01:12,663
+Tout de suite. Ça fait sept euros cinquante.
+Right away. That's seven euros fifty.
+
+8
+00:01:13,663 --> 00:01:17,859
+Voilà. Gardez la monnaie !
+Here you go. Keep the change!
+
+9
+00:01:19,559 --> 00:01:22,891
+Merci, bonne journée !
+Thank you, have a nice day!

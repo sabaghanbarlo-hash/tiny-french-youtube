@@ -1,0 +1,49 @@
+1
+00:00:17,789 --> 00:00:22,921
+Bonjour ! C'est combien, les pommes ?
+Hello! How much are the apples?
+
+2
+00:00:23,721 --> 00:00:26,501
+Deux euros le kilo.
+Two euros a kilo.
+
+3
+00:00:27,501 --> 00:00:29,897
+Et les fraises ?
+And the strawberries?
+
+4
+00:00:29,997 --> 00:00:33,017
+Quatre euros la barquette.
+Four euros a punnet.
+
+5
+00:00:34,017 --> 00:00:39,413
+Je prends deux kilos de pommes et une barquette de fraises, s'il vous plaît.
+I'll take two kilos of apples and a punnet of strawberries, please.
+
+6
+00:00:40,412 --> 00:00:44,872
+Très bien. Ça fait huit euros.
+Very good. That comes to eight euros.
+
+7
+00:00:45,872 --> 00:00:48,556
+Voilà dix euros.
+Here's ten euros.
+
+8
+00:00:49,956 --> 00:00:55,256
+Merci. Et voilà votre monnaie : deux euros.
+Thank you. And here's your change: two euros.
+
+9
+00:00:56,956 --> 00:01:00,288
+Merci, bonne journée !
+Thanks, have a nice day!
+
+10
+00:01:01,688 --> 00:01:04,060
+Vous aussi !
+You too!

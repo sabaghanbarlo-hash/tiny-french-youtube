@@ -1,0 +1,44 @@
+1
+00:00:20,653 --> 00:00:26,913
+Excusez-moi, madame. Où est la gare, s'il vous plaît ?
+Excuse me, madam. Where is the station, please?
+
+2
+00:00:27,713 --> 00:00:31,981
+La gare ? Allez tout droit.
+The station? Go straight ahead.
+
+3
+00:00:32,781 --> 00:00:36,593
+Puis tournez à gauche après la boulangerie.
+Then turn left after the bakery.
+
+4
+00:00:37,993 --> 00:00:40,365
+C'est loin ?
+Is it far?
+
+5
+00:00:42,665 --> 00:00:46,453
+Non, c'est à cinq minutes à pied.
+No, it's five minutes on foot.
+
+6
+00:00:47,853 --> 00:00:50,249
+Et la poste ?
+And the post office?
+
+7
+00:00:51,049 --> 00:00:55,437
+La poste est à côté de la gare, à droite.
+The post office is next to the station, on the right.
+
+8
+00:00:57,037 --> 00:01:00,681
+Merci beaucoup, madame !
+Thank you very much, madam!
+
+9
+00:01:02,381 --> 00:01:05,641
+De rien, bonne journée !
+You're welcome, have a nice day!

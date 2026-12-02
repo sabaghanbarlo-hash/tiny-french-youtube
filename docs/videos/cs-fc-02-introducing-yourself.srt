@@ -1,0 +1,44 @@
+1
+00:00:19,233 --> 00:00:23,405
+Salut ! Comment tu t'appelles ?
+Hi! What's your name?
+
+2
+00:00:24,805 --> 00:00:29,433
+Je m'appelle Marinette. Et toi ?
+My name is Marinette. And you?
+
+3
+00:00:30,433 --> 00:00:35,493
+Moi, c'est Adrien. Tu es française ?
+Me, I'm Adrien. Are you French?
+
+4
+00:00:36,493 --> 00:00:41,601
+Oui, je suis française. J'habite à Paris.
+Yes, I'm French. I live in Paris.
+
+5
+00:00:43,001 --> 00:00:46,837
+Et toi ? Tu viens d'où ?
+And you? Where are you from?
+
+6
+00:00:47,637 --> 00:00:51,641
+Je viens du Canada, mais j'habite à Lyon.
+I come from Canada, but I live in Lyon.
+
+7
+00:00:53,041 --> 00:00:55,581
+Tu parles anglais ?
+Do you speak English?
+
+8
+00:00:57,081 --> 00:01:01,709
+Oui ! Je parle anglais et français.
+Yes! I speak English and French.
+
+9
+00:01:03,109 --> 00:01:07,281
+Moi, je parle français et un peu anglais.
+Me, I speak French and a little English.

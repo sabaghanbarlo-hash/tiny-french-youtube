@@ -1,0 +1,49 @@
+1
+00:00:19,209 --> 00:00:25,949
+Bonjour, madame. Je voudrais un billet pour Lyon, s'il vous plaît.
+Hello, madam. I would like a ticket to Lyon, please.
+
+2
+00:00:26,949 --> 00:00:30,545
+Un aller simple ou un aller-retour ?
+A one-way or a return?
+
+3
+00:00:31,545 --> 00:00:35,141
+Un aller-retour, s'il vous plaît.
+A return, please.
+
+4
+00:00:36,541 --> 00:00:39,057
+Pour quel jour ?
+For which day?
+
+5
+00:00:39,157 --> 00:00:42,369
+Pour demain, le matin.
+For tomorrow, in the morning.
+
+6
+00:00:43,369 --> 00:00:48,141
+Il y a un train à neuf heures. Ça vous va ?
+There's a train at nine o'clock. Does that suit you?
+
+7
+00:00:49,641 --> 00:00:54,197
+Oui, parfait. C'est combien ?
+Yes, perfect. How much is it?
+
+8
+00:00:54,297 --> 00:00:56,669
+Vingt euros.
+Twenty euros.
+
+9
+00:00:57,669 --> 00:01:02,177
+Voilà. De quel quai part le train ?
+Here you go. Which platform does the train leave from?
+
+10
+00:01:02,977 --> 00:01:07,581
+Quai numéro trois. Bon voyage !
+Platform number three. Have a good trip!
