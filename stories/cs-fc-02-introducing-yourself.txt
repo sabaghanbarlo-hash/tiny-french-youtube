@@ -1,0 +1,42 @@
+title: Introducing Yourself
+scene: park
+
+[story]
+@scene park
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Salut ! Comment tu t'appelles ? | Hi! What's your name?
+> Marinette looks happy
+Marinette: Je m'appelle Marinette. Et toi ? | My name is Marinette. And you?
+> Adrien nods
+Adrien: Moi, c'est Adrien. Tu es française ? | Me, I'm Adrien. Are you French?
+> Marinette nods
+Marinette: Oui, je suis française. J'habite à Paris. | Yes, I'm French. I live in Paris.
+> Marinette looks happy
+Marinette: Et toi ? Tu viens d'où ? | And you? Where are you from?
+> Adrien points right
+Adrien: Je viens du Canada, mais j'habite à Lyon. | I come from Canada, but I live in Lyon.
+> Marinette looks surprised
+Marinette: Tu parles anglais ? | Do you speak English?
+> Adrien cheers
+Adrien: Oui ! Je parle anglais et français. | Yes! I speak English and French.
+> Marinette laughs
+Marinette: Moi, je parle français et un peu anglais. | Me, I speak French and a little English.
+> wait 2
+
+[vocab]
+vocab: comment tu t'appelles ? | what's your name? | koh-MAHN tew tah-PEL
+example: Salut ! Comment tu t'appelles ? | Hi! What's your name?
+vocab: j'habite à… | I live in… | zha-BEET ah
+example: J'habite à Paris. | I live in Paris.
+
+[grammar]
+grammar: je suis / je viens de | Use je suis for who you are and je viens de for where you come from
+example: Je suis française. | I am French.
+example: Je viens du Canada. | I come from Canada.
+
+[quiz]
+quiz: How do you ask "What's your name?" to a friend? | Comment tu t'appelles ? | Tu viens d'où ? | Tu parles anglais ? | A | Comment tu t'appelles ? asks for a name.
+quiz: What does "J'habite à Lyon" mean? | I live in Lyon | I come from Lyon | I speak Lyon | A | J'habite à means I live in.
