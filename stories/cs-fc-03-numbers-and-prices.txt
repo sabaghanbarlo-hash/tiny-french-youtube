@@ -1,0 +1,43 @@
+title: Numbers and Prices
+scene: market
+
+[story]
+@scene market
+@time day
+> Marinette enters left
+& Camille enters right
+> Marinette waves
+Marinette: Bonjour ! C'est combien, les pommes ? | Hello! How much are the apples?
+> Camille points right
+Camille: Deux euros le kilo. | Two euros a kilo.
+> Marinette holds an orange
+Marinette: Et les fraises ? | And the strawberries?
+Camille: Quatre euros la barquette. | Four euros a punnet.
+> Marinette nods
+Marinette: Je prends deux kilos de pommes et une barquette de fraises, s'il vous plaît. | I'll take two kilos of apples and a punnet of strawberries, please.
+> Camille nods
+Camille: Très bien. Ça fait huit euros. | Very good. That comes to eight euros.
+> Marinette buys a bag
+Marinette: Voilà dix euros. | Here's ten euros.
+> Camille looks happy
+Camille: Merci. Et voilà votre monnaie : deux euros. | Thank you. And here's your change: two euros.
+> Marinette waves
+Marinette: Merci, bonne journée ! | Thanks, have a nice day!
+> Camille laughs
+Camille: Vous aussi ! | You too!
+> wait 2
+
+[vocab]
+vocab: c'est combien ? | how much is it? | seh kohm-BYAN
+example: C'est combien, les pommes ? | How much are the apples?
+vocab: ça fait… | that comes to… | sah FEH
+example: Ça fait huit euros. | That comes to eight euros.
+
+[grammar]
+grammar: je prends… | Use je prends to say what you are buying
+example: Je prends deux kilos de pommes. | I'll take two kilos of apples.
+example: Voilà dix euros. | Here's ten euros.
+
+[quiz]
+quiz: How do you ask the price? | C'est combien ? | Où est la gare ? | Tu as des frères ? | A | C'est combien ? asks how much.
+quiz: What does "Je prends" mean? | I'll take | I speak | I live | A | Je prends means I'll take.
