@@ -1,0 +1,57 @@
+title: Greetings Through the Day
+scene: street
+
+[story]
+@scene street
+@time morning
+> Marinette enters left
+& Adrien enters right
+> Marinette waves
+Marinette: Bonjour, Adrien ! | Hello, Adrien!
+> Adrien waves
+> Adrien looks happy
+Adrien: Bonjour, Marinette ! Ça va ? | Hello, Marinette! How are you?
+> Marinette holds a drink
+> Marinette looks happy
+Marinette: Ça va bien, merci. Et toi ? | I'm fine, thanks. And you?
+> Adrien jumps
+Adrien: Ça va très bien ! | I'm doing very well!
+> Marinette drops
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonsoir, Marinette ! | Good evening, Marinette!
+> Marinette waves
+Marinette: Bonsoir ! À demain ? | Good evening! See you tomorrow?
+> Adrien nods
+Adrien: Oui, à demain. Bonne nuit ! | Yes, see you tomorrow. Good night!
+@time night
+> Marinette waves
+Marinette: Bonne nuit, Adrien. Salut ! | Good night, Adrien. Bye!
+> wait 2
+
+[vocab]
+vocab: bonsoir | good evening | bohn-SWAHR
+example: Bonsoir, madame ! | Good evening, madam!
+vocab: salut | hi / bye (informal) | sah-LEW
+example: Salut, Adrien ! | Hi, Adrien!
+vocab: ça va ? | how are you? | sah VAH
+example: Salut ! Ça va ? | Hi! How are you?
+vocab: à demain | see you tomorrow | ah duh-MAN
+example: Au revoir, à demain ! | Goodbye, see you tomorrow!
+
+[grammar]
+grammar: Bonjour (day) / Bonsoir (evening) | Pick the greeting that fits the time of day
+example: Bonjour, Adrien ! | Hello, Adrien!
+example: Bonsoir, Marinette ! | Good evening, Marinette!
+grammar: Ça va ? / Ça va bien | Ask and answer how things are going
+example: Ça va ? | How are you?
+example: Ça va très bien ! | I'm doing very well!
+
+[quiz]
+quiz: How do you say "Good evening"? | Bonjour | Bonsoir | Salut | B | "Bonsoir" is used in the evening.
+quiz: What does "À demain" mean? | See you tomorrow | Good morning | Thank you | A | "À demain" means see you tomorrow.
+quiz: How do you answer "Ça va ?" | Ça va bien, merci | Bonne nuit | À demain | A | "Ça va bien, merci" means I'm fine, thanks.
