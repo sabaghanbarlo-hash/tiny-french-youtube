@@ -1,0 +1,41 @@
+title: Family and Friends
+scene: apartment
+
+[story]
+@scene apartment
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien holds a phone
+> Adrien looks happy
+Adrien: Regarde cette photo ! C'est ma famille. | Look at this photo! It's my family.
+> Marinette looks surprised
+Marinette: Oh, c'est qui, là ? | Oh, who's that, there?
+> Adrien points right
+Adrien: C'est mon père, et là, c'est ma mère. | That's my father, and there, that's my mother.
+> Marinette looks happy
+Marinette: Tu as des frères et sœurs ? | Do you have brothers and sisters?
+> Adrien nods
+Adrien: J'ai un frère et une sœur. Mon frère s'appelle Paul. | I have a brother and a sister. My brother is called Paul.
+> Adrien drops
+> Adrien laughs
+Adrien: Et toi ? Tu as une grande famille ? | And you? Do you have a big family?
+> Marinette looks happy
+Marinette: Non, je suis fille unique. Mais j'ai beaucoup d'amis. | No, I'm an only child. But I have lots of friends.
+> Marinette cheers
+> wait 2
+
+[vocab]
+vocab: ma famille | my family | mah fah-MEE
+example: C'est ma famille. | It's my family.
+vocab: un frère / une sœur | a brother / a sister | uhn FRAIR / ewn SUHR
+example: J'ai un frère et une sœur. | I have a brother and a sister.
+
+[grammar]
+grammar: j'ai / tu as | Use avoir to say what you have
+example: J'ai un frère. | I have a brother.
+example: Tu as une sœur ? | Do you have a sister?
+
+[quiz]
+quiz: How do you say "my mother"? | ma mère | mon père | mon frère | A | Ma mère is my mother.
+quiz: What does "J'ai un frère" mean? | I have a brother | I am a brother | I like brothers | A | J'ai means I have.
