@@ -1,0 +1,61 @@
+title: Tiny 1000 · Lesson 67 · Language and learning
+episode: 067
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Salut, Marinette. Tu révises le français ? | Hi, Marinette. Are you reviewing French?
+> Marinette nods
+Marinette: Oui, j’apprends une nouvelle langue. | Yes, I’m learning a new language.
+> Adrien looks confused
+Adrien: Quel mot veux-tu traduire ? | Which word do you want to translate?
+Marinette: « Bonjour » est un mot dans une phrase. | “Hello” is a word in a sentence.
+> both exit right
+@scene cafe
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Tu as une question sur la grammaire ? | Do you have a question about grammar?
+> Marinette nods
+Marinette: Oui. Où est le dictionnaire ? | Yes. Where is the dictionary?
+> Adrien nods
+Adrien: Ici. Fais un exercice, puis je te donne la réponse. | Here. Do an exercise, then I’ll give you the answer.
+> Marinette bows
+Marinette: Merci ! Je révise avec toi. | Thanks! I’m reviewing with you.
+> wait 2
+
+[vocab]
+vocab: la langue | language | LAHNG
+example: Le français est une belle langue. | French is a beautiful language.
+vocab: le mot | word | luh MOH
+example: Ce mot est facile. | This word is easy.
+vocab: la phrase | sentence | lah FRAHZ
+example: Cette phrase est courte. | This sentence is short.
+vocab: la question | question | lah kehss-TYOHN
+example: Je pose une question. | I ask a question.
+vocab: la réponse | answer | lah ray-POHNS
+example: La réponse est correcte. | The answer is correct.
+vocab: la grammaire | grammar | lah gra-MEHR
+example: La grammaire est importante. | Grammar is important.
+vocab: un exercice | exercise | uhn ehg-zehr-SEES
+example: Je fais un exercice. | I do an exercise.
+vocab: un dictionnaire | dictionary | uhn deek-syoh-NEHR
+example: J'utilise un dictionnaire. | I use a dictionary.
+vocab: traduire | to translate | trah-DWEER
+example: Je traduis ce mot. | I translate this word.
+vocab: réviser | to review | ray-vee-ZAY
+example: Je révise le français. | I review French.
+
+[grammar]
+grammar: French noun gender | French nouns are masculine or feminine, and their articles show this. For example, langue is feminine and uses la, while mot is masculine and uses le.
+example: la langue | the language
+example: le mot | the word
+
+[quiz]
+quiz: What does « le dictionnaire » mean? | the dictionary | the sentence | the exercise | A | « Le dictionnaire » means “the dictionary.”
+quiz: Which French verb means “to translate”? | réviser | traduire | apprendre | B | « Traduire » means “to translate.”
