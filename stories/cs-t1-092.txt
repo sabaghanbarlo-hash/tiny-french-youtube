@@ -28,7 +28,6 @@ Adrien: D’accord. Ce gâteau est délicieux. | Okay. This cake is delicious.
 > Marinette bows
 Marinette: Merci ! Le banc est confortable. | Thanks! The bench is comfortable.
 > Adrien looks happy
-> Adrien eats
 Adrien: Ce jeu est amusant, mais un peu bizarre. | This game is fun, but a little strange.
 > Marinette nods
 Marinette: Ha ha, je ne suis pas seule, alors tout va bien. | Ha ha, I’m not alone, so everything is fine.
