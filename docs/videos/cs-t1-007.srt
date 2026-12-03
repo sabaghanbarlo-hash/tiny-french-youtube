@@ -1,0 +1,39 @@
+1
+00:00:21,297 --> 00:00:27,365
+Bonjour, Marinette ! Ce café est bon, tu trouves ?
+Hi, Marinette! This café is good, don't you think?
+
+2
+00:00:28,365 --> 00:00:33,113
+Oui ! Et le grand jardin est très beau.
+Yes! And the big garden is very beautiful.
+
+3
+00:00:34,513 --> 00:00:38,277
+Le petit café près d’ici est nouveau ?
+Is the little café nearby new?
+
+4
+00:00:38,377 --> 00:00:42,573
+Oui, et le jeune serveur est très gentil.
+Yes, and the young waiter is very kind.
+
+5
+00:00:54,615 --> 00:00:59,075
+Le vieux café, c’est au même endroit que le nouveau ?
+Is the old café in the same place as the new one?
+
+6
+00:01:00,475 --> 00:01:04,839
+Non, c’est un autre café, juste là-bas.
+No, it’s another café, just over there.
+
+7
+00:01:07,139 --> 00:01:11,215
+Ah ! Leur café est mauvais ?
+Oh! Is their coffee bad?
+
+8
+00:01:12,715 --> 00:01:17,631
+Non, pas du tout ! Il est bon aussi.
+No, not at all! It’s good too.

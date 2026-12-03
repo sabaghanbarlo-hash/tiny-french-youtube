@@ -1,0 +1,39 @@
+1
+00:00:21,465 --> 00:00:26,741
+Bonjour, Marinette ! Où est la boulangerie ?
+Hello, Marinette! Where is the bakery?
+
+2
+00:00:28,141 --> 00:00:30,969
+Elle est près de l'école.
+It's near the school.
+
+3
+00:00:32,569 --> 00:00:36,741
+Merci. Quand ouvre-t-elle ?
+Thanks. When does it open?
+
+4
+00:00:38,141 --> 00:00:42,193
+À neuf heures. Pourquoi ?
+At nine o'clock. Why?
+
+5
+00:00:55,135 --> 00:00:59,283
+Je veux du pain. Que veux-tu ?
+I want some bread. What do you want?
+
+6
+00:01:00,283 --> 00:01:03,687
+Un croissant, s'il te plaît.
+A croissant, please.
+
+7
+00:01:05,887 --> 00:01:09,819
+Pardon, Marinette, qui arrive ?
+Excuse me, Marinette, who's coming?
+
+8
+00:01:11,219 --> 00:01:15,439
+C'est Alya ! Comment vas-tu ?
+It's Alya! How are you?

@@ -1,0 +1,39 @@
+1
+00:00:21,753 --> 00:00:27,293
+Bonjour, Marinette ! Qu'est-ce que tu fais aujourd'hui ?
+Hi, Marinette! What are you doing today?
+
+2
+00:00:28,693 --> 00:00:33,465
+Je vais au café le matin. Et toi ?
+I go to the café in the morning. And you?
+
+3
+00:00:34,465 --> 00:00:39,117
+Je travaille maintenant, mais je suis libre ce soir.
+I'm working now, but I'm free this evening.
+
+4
+00:00:40,117 --> 00:00:45,633
+Super ! On peut se voir demain après le cours.
+Great! We can see each other tomorrow after class.
+
+5
+00:00:57,275 --> 00:01:02,623
+Oui. Hier, j'ai étudié toute la journée.
+Yes. Yesterday, I studied all day.
+
+6
+00:01:04,023 --> 00:01:07,475
+Tu étudies beaucoup chaque semaine !
+You study a lot every week!
+
+7
+00:01:07,575 --> 00:01:11,867
+Oui, mais j'aime prendre du temps pour mes amis.
+Yes, but I like to make time for my friends.
+
+8
+00:01:13,367 --> 00:01:18,547
+Moi aussi ! Un an, ça passe vite !
+Me too! A year goes by fast!

@@ -1,0 +1,39 @@
+1
+00:00:20,913 --> 00:00:26,765
+Salut, Marinette ! Tu veux aller au café avec moi ?
+Hi, Marinette! Do you want to go to the café with me?
+
+2
+00:00:27,765 --> 00:00:32,537
+Oui ! Je peux venir après les cours.
+Yes! I can come after class.
+
+3
+00:00:35,237 --> 00:00:40,681
+Super. On peut parler et prendre un chocolat chaud.
+Great. We can talk and get a hot chocolate.
+
+4
+00:00:40,781 --> 00:00:45,169
+D’accord. Tu sais où il est ?
+Okay. Do you know where it is?
+
+5
+00:00:57,311 --> 00:01:02,707
+Oui, je le sais. Je vais te dire comment y aller.
+Yes, I know. I’m going to tell you how to get there.
+
+6
+00:01:04,307 --> 00:01:11,335
+Merci ! Tu vois la boulangerie ? Le café est à côté.
+Thanks! Do you see the bakery? The café is next to it.
+
+7
+00:01:11,435 --> 00:01:15,415
+Oui. Qu’est-ce qu’on fait après ?
+Yes. What shall we do afterward?
+
+8
+00:01:16,815 --> 00:01:21,083
+On va faire nos devoirs, puis je veux rentrer.
+We’re going to do our homework, then I want to go home.
