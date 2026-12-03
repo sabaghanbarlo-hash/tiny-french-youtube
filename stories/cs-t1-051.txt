@@ -1,0 +1,62 @@
+title: Tiny 1000 · Lesson 51 · People and relationships
+episode: 051
+scene: street
+
+[story]
+@scene street
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Salut, Marinette ! Voici mon cousin Paul. | Hi, Marinette! This is my cousin Paul.
+> Marinette looks confused
+Marinette: Bonjour, Paul ! Qui est le garçon près du bébé ? | Hello, Paul! Who is the boy near the baby?
+> Adrien nods
+Adrien: C’est Léo, le copain de ma sœur. Ma tante et mon oncle sont là. | That's Léo, my sister's boyfriend. My aunt and uncle are here.
+> Marinette looks happy
+Marinette: Et la fille avec Paul, c’est sa cousine ? | And is the girl with Paul his cousin?
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks worried
+Adrien: Non, c’est sa copine, Emma. Ils forment un couple. | No, she's his girlfriend, Emma. They're a couple.
+> Marinette nods
+Marinette: Je peux rencontrer Emma ? Elle a l’air sympa. | Can I meet Emma? She seems nice.
+> Adrien nods
+Adrien: Bien sûr. Emma, voici Marinette, une amie. | Of course. Emma, this is Marinette, a friend.
+> Marinette jumps
+Marinette: Bonjour, Emma ! Ravie de te rencontrer. | Hello, Emma! Nice to meet you.
+> wait 2
+
+[vocab]
+vocab: un garçon | boy | uhn gar-SON
+example: Le garçon joue ici. | The boy is playing here.
+vocab: un bébé | baby | uhn bay-BAY
+example: Le bébé dort. | The baby is sleeping.
+vocab: la tante | aunt | lah TAHNT
+example: Ma tante habite ici. | My aunt lives here.
+vocab: l'oncle | uncle | LOHNKL
+example: Mon oncle est ici. | My uncle is here.
+vocab: un cousin | male cousin | uhn koo-ZAN
+example: Mon cousin est ici. | My cousin is here.
+vocab: une cousine | female cousin | ewn koo-ZEEN
+example: Ma cousine aime le café. | My cousin likes coffee.
+vocab: un copain | boyfriend | uhn koh-PAN
+example: Mon copain est gentil. | My boyfriend is kind.
+vocab: une copine | girlfriend | ewn koh-PEEN
+example: Ma copine est gentille. | My girlfriend is kind.
+vocab: rencontrer | to meet | rahn-kohn-TRAY
+example: Je rencontre mon cousin. | I meet my cousin.
+vocab: un couple | a couple | KOOPL
+example: Ce couple habite près d’ici. | This couple lives nearby.
+
+[grammar]
+grammar: De + le becomes du | In French, de + le contracts to du. This often appears when saying that someone or something is near a person or belongs to someone.
+example: Le garçon est près du bébé. | The boy is near the baby.
+example: C’est le cousin du garçon. | He’s the boy’s cousin.
+
+[quiz]
+quiz: What does « une tante » mean? | an aunt | a cousin | a girlfriend | A | « Une tante » means an aunt.
+quiz: Which French verb means “to meet”? | rencontrer | rencontré | rencontre | A | « Rencontrer » is the infinitive meaning “to meet.”
