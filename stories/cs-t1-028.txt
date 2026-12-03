@@ -14,7 +14,6 @@ Adrien: Salut, Marinette ! Tu peux apporter les feuilles pour notre projet ? | H
 Marinette: Oui, bien sûr. Je prépare aussi un gâteau. | Yes, of course. I’m also making a cake.
 > Adrien bows
 Adrien: Merci ! Je vais fabriquer une maquette et construire un petit pont. | Thanks! I’m going to make a model and build a little bridge.
-> Marinette eats
 Marinette: Super ! Tu peux m’envoyer une photo quand tu as fini ? | Great! Can you send me a photo when you’re finished?
 > Marinette drops
 > both exit right
