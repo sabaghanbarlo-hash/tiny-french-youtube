@@ -1,0 +1,45 @@
+title: Tiny French Conversations · Lesson 52 · Meeting the Family
+episode: TC-052
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, Marinette. Merci pour l'invitation. | Hello, Marinette. Thank you for the invitation.
+> Marinette looks happy
+Marinette: Bienvenue chez nous, Adrien. Entrez, s'il vous plaît. | Welcome to our home, Adrien. Come in, please.
+> Adrien bows
+Adrien: Merci. Je peux rencontrer la famille ? | Thank you. May I meet the family?
+> Marinette nods
+Marinette: Oui, voici la famille : les parents et la sœur. | Yes, here is the family: the parents and the sister.
+> both exit right
+@scene cafe
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Enchanté. Vous êtes très gentils. | Pleased to meet you. You are very kind.
+> Marinette bows
+> Marinette holds a mug
+> Marinette drinks
+Marinette: Merci. Vous voulez du thé ou de l'eau ? | Thank you. Would you like tea or water?
+> Adrien looks happy
+Adrien: De l'eau, s'il vous plaît. La maison est très belle. | Water, please. The house is very beautiful.
+Marinette: Merci. Vous êtes chez nous, maintenant. | Thank you. You’re at our home now.
+> Adrien bows
+Adrien: Merci. Je suis très content d'être ici. | Thank you. I’m very happy to be here.
+> Marinette drops
+> wait 2
+
+[grammar]
+grammar: Vous êtes | Use « vous êtes » to say “you are” when speaking politely to one person or to several people. The adjective that follows describes the person or people.
+example: Vous êtes très gentils. | You are very kind.
+example: Vous êtes chez nous, maintenant. | You’re at our home now.
+
+[quiz]
+quiz: What drink does Adrien choose? | Tea | Water | Juice | B | Adrien says, « De l'eau, s'il vous plaît. »
+quiz: Who does Marinette introduce? | The parents and the sister | Her brother and grandmother | Her friends | A | Marinette says, « les parents et la sœur. »
+quiz: What does “Vous voulez du thé ou de l'eau ?” mean? | Would you like tea or water? | How long does it take to arrive? | What is your name? | A | Vous voulez du thé ou de l'eau ? means “Would you like tea or water?”.
