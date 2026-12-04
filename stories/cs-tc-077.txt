@@ -1,0 +1,47 @@
+title: Tiny French Conversations · Lesson 77 · Explaining an Allergy
+episode: TC-077
+scene: town
+
+[story]
+@scene town
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, j'ai un problème avec le lait. | Hello, I have a problem with milk.
+> Marinette looks happy
+Marinette: Bonjour, je suis votre médecin. | Hello, I’m your doctor.
+> Adrien nods
+> Adrien holds a mug
+> Adrien drinks
+Adrien: Je ne peux pas boire de lait, s'il vous plaît. | I can’t drink milk, please.
+Marinette: D'accord. Vous avez un autre problème ? | All right. Do you have another problem?
+> Adrien drops
+> both exit right
+@scene cafe
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks worried
+Adrien: Non, seulement avec le lait. | No, only with milk.
+> Marinette looks confused
+Marinette: Vous avez un médicament pour ce problème ? | Do you have medicine for this problem?
+> Adrien nods
+> Adrien holds a bag
+Adrien: Oui, j'ai un médicament dans mon sac. | Yes, I have medicine in my bag.
+> Marinette looks happy
+Marinette: Je vais écrire le problème dans votre dossier. | I’m going to write the problem in your file.
+> Adrien bows
+Adrien: Merci, vous êtes très gentille. | Thank you, you’re very kind.
+> Adrien drops
+> wait 2
+
+[grammar]
+grammar: Saying what you cannot do | Use ne + verb + pas to say that something is not possible. With pouvoir (to be able to), je ne peux pas means “I can’t.”
+example: Je ne peux pas boire de lait. | I can’t drink milk.
+example: Je ne peux pas venir. | I can’t come.
+
+[quiz]
+quiz: What is Adrien allergic to? | Milk | Medicine | His bag | A | Adrien says he has a problem with milk.
+quiz: What does Marinette do with the problem information? | She writes it in his file. | She gives him a drink. | She calls his family. | A | She says she will write the problem in his file.
+quiz: What does “Bonjour, j'ai un problème avec le lait.” mean? | Hello, I have a problem with milk. | I have medicine in my bag. | Is it far from here? | A | Bonjour, j'ai un problème avec le lait. means “Hello, I have a problem with milk.”.
