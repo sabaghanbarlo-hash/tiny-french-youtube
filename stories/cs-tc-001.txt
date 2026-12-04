@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 1 · A First Hello
+episode: TC-001
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je m'appelle Adrien. Et vous ? | Hello, my name is Adrien. And you?
+> Marinette looks happy
+Marinette: Bonjour, je m'appelle Marinette. Enchantée. | Hello, my name is Marinette. Nice to meet you.
+> Adrien looks surprised
+Adrien: Vous habitez dans le quartier ? | Do you live in the neighborhood?
+> Marinette nods
+Marinette: Oui, j'habite ici, près du parc. | Yes, I live here, near the park.
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Vous venez souvent à la fête ? | Do you often come to the party?
+> Marinette looks confused
+Marinette: Je viens aujourd'hui. Et vous ? | I'm coming today. And you?
+> Adrien looks surprised
+Adrien: Je viens aussi aujourd'hui. Vous connaissez des voisins ? | I'm coming today too. Do you know any neighbors?
+> Marinette nods
+Marinette: Mais je veux rencontrer des voisins. | But I want to meet some neighbors.
+> Adrien cheers
+Adrien: Alors, parlons ensemble. Enchanté ! | Then let's talk together. Nice to meet you!
+> wait 2
+
+[grammar]
+grammar: Saying your name with « s'appeler » | Use « Je m'appelle » to say your name. The verb changes to match the subject: « je m'appelle » means “my name is,” while « vous vous appelez » is the formal or plural form meaning “you are called” or, naturally, “your name is.”
+example: Je m'appelle Adrien. | My name is Adrien.
+example: Je m'appelle Marinette. | My name is Marinette.
+
+[quiz]
+quiz: Where does Marinette live? | Here, near the park | At the station | In the mountains | A | She says, « J'habite ici, près du parc. »
+quiz: What does Adrien ask Marinette after they exchange names? | Whether she lives in the neighborhood | Whether she likes the park | Whether she knows his friend | A | He asks, « Vous habitez dans le quartier ? »
+quiz: What does “Vous habitez dans le quartier ?” mean? | Yes, I live here, near the park. | Do you live in the neighborhood? | Are you resting? | B | Vous habitez dans le quartier ? means “Do you live in the neighborhood?”.
