@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 71 · Making a Doctor’s Appointment
+episode: TC-071
+scene: town
+
+[story]
+@scene town
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je voudrais un rendez-vous avec le médecin, s'il vous plaît. | Hello, I’d like an appointment with the doctor, please.
+> Marinette looks confused
+Marinette: Bonjour. Vous voulez un rendez-vous aujourd'hui ? | Hello. Would you like an appointment today?
+> Adrien looks worried
+Adrien: Non, je voudrais voir le médecin demain. | No, I’d like to see the doctor tomorrow.
+> Marinette looks surprised
+Marinette: D'accord. Vous pouvez venir demain matin ? | All right. Can you come tomorrow morning?
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, demain matin, s'il vous plaît. | Yes, tomorrow morning, please.
+> Marinette looks happy
+Marinette: À neuf heures. Vous avez de la fièvre ? | At nine o’clock. Do you have a fever?
+> Adrien looks worried
+Adrien: Non, mais j'ai mal à la gorge. | No, but I have a sore throat.
+> Marinette looks confused
+Marinette: D'accord. Le nom, s'il vous plaît ? | All right. Your name, please?
+> Adrien bows
+Adrien: Adrien. Merci, au revoir. | Adrien. Thank you, goodbye.
+> wait 2
+
+[grammar]
+grammar: Je voudrais + infinitive | Use je voudrais, meaning “I would like,” to make a polite request. It can be followed by a noun, as in je voudrais un rendez-vous, or by an infinitive. When a verb follows voudrais, it stays in its infinitive form.
+example: Je voudrais un rendez-vous avec le médecin. | I’d like an appointment with the doctor.
+example: Je voudrais voir le médecin demain. | I’d like to see the doctor tomorrow.
+
+[quiz]
+quiz: When does Adrien want to see the doctor? | Today | Tomorrow | Yesterday | B | Adrien says, « Je voudrais voir le médecin demain. »
+quiz: What symptom does Adrien mention? | A fever | A sore throat | A cough | B | He says, « J'ai mal à la gorge. »
+quiz: What does “Vous pouvez venir demain matin ?” mean? | Can you bring a ball? | Can you set the table? | Can you come tomorrow morning? | C | Vous pouvez venir demain matin ? means “Can you come tomorrow morning?”.
