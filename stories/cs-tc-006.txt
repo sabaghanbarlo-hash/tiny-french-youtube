@@ -1,0 +1,44 @@
+title: Tiny French Conversations · Lesson 6 · First Day in Class
+episode: TC-006
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, madame. Je suis nouveau dans la classe. | Hello, ma’am. I’m new in the class.
+> Marinette looks happy
+Marinette: Bonjour, Adrien. Bienvenue au cours de français. | Hello, Adrien. Welcome to French class.
+> Adrien looks surprised
+Adrien: Vous êtes professeur ? | Are you a teacher?
+> Marinette nods
+Marinette: Oui, je suis professeur. Comment vous appelez-vous ? | Yes, I’m a teacher. What is your name?
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Je m’appelle Adrien. Et vous ? | My name is Adrien. And you?
+> Marinette nods
+Marinette: Je m’appelle Marinette. Enchantée. | My name is Marinette. Pleased to meet you.
+> Adrien looks surprised
+Adrien: Où est mon cahier, s’il vous plaît ? | Where is my notebook, please?
+> Marinette holds a book
+Marinette: Il est sur la table, près du livre. | It’s on the table, near the book.
+> Adrien bows
+Adrien: Merci, madame. Je suis prêt pour le cours. | Thank you, ma’am. I’m ready for class.
+> Marinette drops
+> wait 2
+
+[grammar]
+grammar: Using être to identify yourself | The verb être means “to be.” Use je suis for “I am” and vous êtes for “you are” when speaking politely to one person.
+example: Je suis nouveau dans la classe. | I’m new in the class.
+example: Vous êtes professeur ? | Are you a teacher?
+
+[quiz]
+quiz: Who is the teacher? | Adrien | Marinette | The student | B | Marinette says she is the teacher.
+quiz: Where is Adrien’s notebook? | On the table, near the book | In the class | Near the door | A | Marinette says it is sur la table, près du livre.
+quiz: What does “Comment vous appelez-vous ?” mean? | What is your name? | I’m ready for class. | My name is Adrien. | A | Comment vous appelez-vous ? means “What is your name?”.
