@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 26 · Paying the Bill
+episode: TC-026
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien looks embarrassed
+Adrien: Pardon, l’addition, s’il vous plaît. | Excuse me, the bill, please.
+> Marinette nods
+Marinette: Oui, l’addition, s’il vous plaît. | Yes, the bill, please.
+> Adrien looks confused
+Adrien: Vous pouvez apporter l’addition, s’il vous plaît ? | Could you bring the bill, please?
+> Marinette looks surprised
+Marinette: Nous payons ensemble ? | Are we paying together?
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, je peux payer avec la carte. | Yes, I can pay by card.
+> Marinette looks happy
+Marinette: Et moi, je paie avec des espèces. | And I’ll pay in cash.
+> Adrien looks confused
+Adrien: Le pourboire est compris dans le prix ? | Is the tip included in the price?
+Marinette: Peut-être, je ne sais pas. | Maybe, I don’t know.
+> Adrien bows
+Adrien: Merci, au revoir. | Thank you, goodbye.
+> wait 2
+
+[grammar]
+grammar: Pouvoir + infinitive | Use pouvoir followed by an infinitive to ask politely if someone can do something, or to say what you can do. The verb pouvoir changes form, while the next verb stays in the infinitive.
+example: Vous pouvez apporter l’addition, s’il vous plaît ? | Could you bring the bill, please?
+example: Je peux payer avec la carte. | I can pay by card.
+
+[quiz]
+quiz: What does Marinette say about paying? | She can pay by card. | She will pay in cash. | She does not know the price. | B | Marinette says, « je paie avec des espèces »—“I’ll pay in cash.”
+quiz: What does Adrien ask about the tip? | Whether it is included in the price. | Whether it is paid by card. | How much the meal costs. | A | He asks if the tip is included in the price.
+quiz: What does “Le pourboire est compris dans le prix ?” mean? | Is the tip included in the price? | I can pay by card. | Hello | A | Le pourboire est compris dans le prix ? means “Is the tip included in the price?”.
