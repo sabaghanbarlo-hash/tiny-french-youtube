@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 88 · Talking About Hobbies
+episode: TC-088
+scene: park
+
+[story]
+@scene park
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je m'appelle Adrien. Tu aimes le sport ? | Hello, my name is Adrien. Do you like sports?
+> Marinette cheers
+Marinette: Bonjour Adrien ! Oui, j'aime le tennis et la musique. | Hello, Adrien! Yes, I like tennis and music.
+> Adrien nods
+Adrien: Moi, j'aime lire et jouer au tennis. | I like reading and playing tennis.
+> Marinette looks happy
+Marinette: Tu joues souvent ici ? | Do you often play here?
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, le samedi. Et toi, tu dessines ? | Yes, on Saturdays. And you, do you draw?
+> Marinette nods
+Marinette: Oui, je dessine parfois et j'écoute la musique. | Yes, I sometimes draw and listen to music.
+> Adrien looks confused
+Adrien: C'est intéressant ! Tu veux jouer avec moi ? | That's interesting! Do you want to play with me?
+Marinette: Oui, volontiers. Nous pouvons jouer samedi. | Yes, gladly. We can play Saturday.
+> Adrien bows
+Adrien: À samedi, Marinette. Merci ! | See you Saturday, Marinette. Thanks!
+> wait 2
+
+[grammar]
+grammar: Aimer + an activity | To say that you like doing an activity, use aimer followed by a verb in its infinitive form. For example, j'aime lire means “I like reading.”
+example: J'aime lire. | I like reading.
+example: J'aime jouer au tennis. | I like playing tennis.
+
+[quiz]
+quiz: What does Marinette say she likes? | Tennis and music. | Reading and tennis. | Drawing and sport. | A | She says, “J'aime le tennis et la musique.”
+quiz: When do Adrien and Marinette plan to play? | On Friday. | On Saturday. | Tomorrow morning. | B | They agree to play samedi, meaning Saturday.
+quiz: What does “Bonjour, je m'appelle Adrien.” mean? | Go straight ahead. | Hello, my name is Adrien. | I come from a small village near the mountain. | B | Bonjour, je m'appelle Adrien. means “Hello, my name is Adrien.”.
