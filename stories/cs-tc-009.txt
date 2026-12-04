@@ -1,0 +1,40 @@
+title: Tiny French Conversations · Lesson 9 · Saying Goodbye
+episode: TC-009
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Au revoir, Marinette. Enchanté. | Goodbye, Marinette. Nice to meet you.
+> Marinette nods
+Marinette: Au revoir, Adrien. Enchantée. | Goodbye, Adrien. Nice to meet you.
+Adrien: C'était un plaisir de parler avec vous. | It was a pleasure talking with you.
+> Marinette bows
+Marinette: Merci, c'était un plaisir. | Thank you, it was a pleasure.
+> both exit right
+@scene stall
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Vous rentrez à la maison maintenant ? | Are you going home now?
+> Marinette nods
+Marinette: Oui, je rentre à la maison. | Yes, I’m going home.
+> Adrien looks happy
+Adrien: À bientôt, alors. | See you soon, then.
+Marinette: À demain, peut-être. | See you tomorrow, maybe.
+Adrien: Bonne journée, Marinette. | Have a nice day, Marinette.
+> wait 2
+
+[grammar]
+grammar: À + a time expression | Use à before a time expression to say when you expect to meet again. In these farewells, bientôt means “soon” and demain means “tomorrow.”
+example: À bientôt, alors. | See you soon, then.
+example: À demain, peut-être. | See you tomorrow, maybe.
+
+[quiz]
+quiz: Where is Marinette going? | Home | To the store | To work | A | She says, « Je rentre à la maison. »
+quiz: What does Adrien say to wish Marinette well? | Bonne journée | À demain | Enchanté | A | Bonne journée means “Have a nice day.”
+quiz: What does “Au revoir” mean? | Goodbye | Hello | See you tomorrow, maybe | A | Au revoir means “Goodbye”.
