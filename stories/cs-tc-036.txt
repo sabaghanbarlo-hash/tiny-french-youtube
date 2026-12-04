@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 36 · Buying a Notebook
+episode: TC-036
+scene: store
+
+[story]
+@scene store
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je voudrais un cahier, s'il vous plaît. | Hello, I would like a notebook, please.
+> Marinette looks confused
+Marinette: Bonjour. Vous voulez un cahier bleu ou noir ? | Hello. Would you like a blue or black notebook?
+> Adrien looks surprised
+Adrien: Un cahier bleu, s'il vous plaît. Combien coûte le cahier ? | A blue notebook, please. How much does the notebook cost?
+> Marinette looks happy
+Marinette: Il coûte deux euros. | It costs two euros.
+> both exit right
+@scene street
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Je peux payer par carte ? | Can I pay by card?
+> Marinette nods
+Marinette: Oui, bien sûr. Vous pouvez payer par carte. | Yes, of course. You can pay by card.
+> Adrien bows
+Adrien: Voilà la carte. Merci beaucoup. | Here's the card. Thank you very much.
+> Marinette bows
+Marinette: Merci. Voici le cahier. | Thank you. Here's the notebook.
+> Adrien looks happy
+Adrien: Au revoir, bonne journée. | Goodbye, have a nice day.
+> wait 2
+
+[grammar]
+grammar: A polite request with « je voudrais » | « Je voudrais » means “I would like” and makes a request sound polite. Use it before the thing you want.
+example: Je voudrais un cahier, s'il vous plaît. | I would like a notebook, please.
+example: Je voudrais un livre, s'il vous plaît. | I would like a book, please.
+
+[quiz]
+quiz: What color notebook does Adrien choose? | Blue | Black | Red | A | Adrien asks for « un cahier bleu ».
+quiz: How does Adrien want to pay? | By card | With cash | By cheque | A | He asks, « Je peux payer par carte ? »
+quiz: What does “Combien coûte le cahier ?” mean? | This is Marinette, a friend. | Do you like music? | How much does the notebook cost? | C | Combien coûte le cahier ? means “How much does the notebook cost?”.
