@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 58 · Where Is the Remote?
+episode: TC-058
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Où est la chose ? | Where is the thing?
+> Marinette looks surprised
+Marinette: Je ne sais pas. Elle est dans le salon ? | I don’t know. Is it in the living room?
+> Adrien nods
+Adrien: Oui, je cherche dans le salon. | Yes, I’m looking in the living room.
+> Marinette looks happy
+Marinette: Regarde sur la table, s'il te plaît. | Look on the table, please.
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Il n’y a rien sur la table. | There’s nothing on the table.
+> Marinette looks surprised
+Marinette: Peut-être sous le coussin ? | Maybe under the cushion?
+> Adrien laughs
+Adrien: Ah, je la vois sous le coussin ! | Ah, I see it under the cushion!
+> Marinette looks confused
+Marinette: Voilà ! Tu peux allumer la télévision ? | There it is! Can you turn on the TV?
+> Adrien nods
+Adrien: Oui, merci. | Yes, thanks.
+> wait 2
+
+[grammar]
+grammar: Saying “I don’t know” | To say that you do not do something, French often places ne before the verb and pas after it. In everyday speech, ne is sometimes dropped, but this dialogue uses the full form.
+example: Je ne sais pas. | I don’t know.
+example: Je ne vois pas la chose. | I don’t see the thing.
+
+[quiz]
+quiz: Where does Marinette suggest looking first? | On the table | Under the cushion | In the kitchen | A | She says, “Regarde sur la table.”
+quiz: Where does Adrien find the thing? | On the table | Under the cushion | In the living room window | B | Adrien says he sees it under the cushion.
+quiz: What does “Je ne sais pas.” mean? | I don’t know. | Where is the thing? | Look on the table, please. | A | Je ne sais pas. means “I don’t know.”.
