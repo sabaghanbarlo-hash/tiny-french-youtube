@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 5 · What Languages Do You Speak?
+episode: TC-005
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je m'appelle Adrien. Tu parles français ? | Hello, my name is Adrien. Do you speak French?
+> Marinette looks confused
+Marinette: Bonjour, Adrien. Oui, je parle français. Et toi ? | Hello, Adrien. Yes, I speak French. And you?
+> Adrien nods
+Adrien: Je parle français. | I speak French.
+> Marinette looks happy
+Marinette: Tu veux pratiquer avec moi ? | Would you like to practice with me?
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, avec plaisir. Nous parlons français maintenant ? | Yes, gladly. Shall we speak French now?
+> Marinette looks confused
+Marinette: D'accord. Tu peux répéter, s'il te plaît ? | All right. Can you repeat, please?
+Adrien: Oui, bien sûr. Je peux répéter. | Yes, of course. I can repeat.
+> Marinette bows
+Marinette: Merci, Adrien. Je veux aussi apprendre avec toi. | Thank you, Adrien. I also want to learn with you.
+> Adrien jumps
+Adrien: Avec plaisir. À bientôt, Marinette ! | Gladly. See you soon, Marinette!
+> wait 2
+
+[grammar]
+grammar: Speaking a language | Use parler followed directly by the language name, without an article. For a question, you can keep the same word order and raise your voice at the end.
+example: Je parle français. | I speak French.
+example: Tu parles français ? | Do you speak French?
+
+[quiz]
+quiz: Which language does Marinette say she speaks? | French | English | Spanish | A | Marinette says, “Je parle français.”
+quiz: Which language does Adrien say he speaks? | French | English | Spanish | A | Adrien says, “Je parle français.”
+quiz: What does “Avec plaisir.” mean? | Stay here; I’m with you. | I'll return it to you tomorrow morning. | Gladly. | C | Avec plaisir. means “Gladly.”.
