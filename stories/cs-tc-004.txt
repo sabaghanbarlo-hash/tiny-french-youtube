@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 4 · Where Are You From?
+episode: TC-004
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, tu es nouvelle dans la classe ? | Hello, are you new in the class?
+> Marinette nods
+Marinette: Oui, je suis nouvelle. Et toi ? | Yes, I’m new. And you?
+> Adrien looks confused
+Adrien: Je m'appelle Adrien. Tu viens d'où ? | My name is Adrien. Where are you from?
+> Marinette looks surprised
+Marinette: Je viens de France. Et toi ? | I’m from France. And you?
+> both exit right
+@scene stall
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Je viens d'un petit village. | I’m from a small village.
+> Marinette looks confused
+Marinette: C'est près de la ville ? | Is it near the city?
+> Adrien nods
+Adrien: Oui, c'est près de la ville. | Yes, it’s near the city.
+> Marinette jumps
+Marinette: Enchantée, Adrien. À bientôt ! | Nice to meet you, Adrien. See you soon!
+> Adrien laughs
+Adrien: Enchanté, Marinette. À bientôt ! | Nice to meet you, Marinette. See you soon!
+> wait 2
+
+[grammar]
+grammar: Using venir de for origin | Use venir de + a place to say where someone is from. The form used with a country depends on the country’s gender and its first sound: for example, de France, du Canada, and d’Italie.
+example: Je viens de France. | I’m from France.
+example: Tu viens d'où ? | Where are you from?
+
+[quiz]
+quiz: Where is Marinette from? | France | A small village | The city | A | Marinette says, “Je viens de France.”
+quiz: Where is Adrien from? | A small village | France | The city | A | Adrien says, “Je viens d'un petit village.”
+quiz: What does “Tu viens d'où ?” mean? | Where are you from? | When are the emergency services arriving? | See you soon! | A | Tu viens d'où ? means “Where are you from?”.
