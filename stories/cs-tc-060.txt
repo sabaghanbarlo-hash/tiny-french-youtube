@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 60 · Getting Ready for Bed
+episode: TC-060
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Il est tard, Marinette. Tu te brosses les dents ? | It’s late, Marinette. Are you brushing your teeth?
+> Marinette nods
+Marinette: Oui, je me brosse les dents maintenant. | Yes, I’m brushing my teeth now.
+> Adrien looks surprised
+Adrien: Et après, tu te couches ? | And after that, are you going to bed?
+Marinette: Oui, mais je veux lire un peu. | Yes, but I want to read a little.
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+> Adrien holds a book
+Adrien: D'accord. Tu peux lire un livre, puis dormir. | All right. You can read a book, then sleep.
+> Marinette looks confused
+Marinette: Tu viens me dire bonsoir, s'il te plaît ? | Will you come say good night to me, please?
+> Adrien nods
+Adrien: Bien sûr. Je viens dans la chambre. | Of course. I’m coming into the bedroom.
+> Marinette bows
+Marinette: Merci. Tu éteins la lampe ? | Thanks. Will you turn off the lamp?
+Adrien: Oui. Dors bien, Marinette. | Yes. Sleep well, Marinette.
+> Adrien drops
+> wait 2
+
+[grammar]
+grammar: Reflexive verbs for routines | French often uses a reflexive pronoun with verbs for actions you do to yourself. The pronoun changes with the subject: je me brosse, while tu te couches.
+example: Je me brosse les dents. | I brush my teeth.
+example: Tu te couches ? | Are you going to bed?
+
+[quiz]
+quiz: What does Marinette want to do before sleeping? | Read a little | Go to the store | Eat dinner | A | She says, “Je veux lire un peu.”
+quiz: What does Marinette ask Adrien to turn off? | The lamp | The television | The phone | A | She asks, “Tu éteins la lampe ?”
+quiz: What does “Tu viens me dire bonsoir, s'il te plaît ?” mean? | I want to read a little. | They’re pretty, but a little small. | Will you come say good night to me, please? | C | Tu viens me dire bonsoir, s'il te plaît ? means “Will you come say good night to me, please?”.
