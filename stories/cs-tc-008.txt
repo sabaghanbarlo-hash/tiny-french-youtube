@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 8 · A Friendly Introduction
+episode: TC-008
+scene: classroom
+
+[story]
+@scene classroom
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, je m'appelle Adrien. | Hello, my name is Adrien.
+> Marinette looks happy
+Marinette: Bonjour, je m'appelle Marinette. | Hello, my name is Marinette.
+> Adrien looks surprised
+Adrien: Enchanté, Marinette. Vous attendez aussi ? | Nice to meet you, Marinette. Are you waiting too?
+> Marinette nods
+Marinette: Oui, et vous ? | Yes, and you?
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui. Vous habitez dans la ville ? | Yes. Do you live in the city?
+> Marinette nods
+Marinette: Oui, j'habite ici. Et vous ? | Yes, I live here. And you?
+> Adrien looks happy
+Adrien: Moi aussi. Je viens souvent ici. | Me too. I come here often.
+Marinette: Vous êtes très sympathique. | You are very nice.
+> Adrien bows
+Adrien: Merci, vous aussi. | Thank you, you too.
+> wait 2
+
+[grammar]
+grammar: Saying your name with « s'appeler » | Use « je m'appelle » to say your name. The verb is reflexive, so « me » becomes « m' » before a vowel.
+example: Je m'appelle Adrien. | My name is Adrien.
+example: Je m'appelle Marinette. | My name is Marinette.
+
+[quiz]
+quiz: Where does Marinette say she lives? | In the city | Near the center | In the country | A | She says, « J'habite ici », after Adrien asks if she lives in the city.
+quiz: What does Adrien say he does often? | He comes here | He works here | He waits here | A | He says, « Je viens souvent ici »—I come here often.
+quiz: What does “Bonjour.” mean? | When would you like to reserve? | Hello. | Is it far from here? | B | Bonjour. means “Hello.”.
