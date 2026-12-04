@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 59 · A Family Visit
+episode: TC-059
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, Marinette ! Bienvenue chez nous. | Hello, Marinette! Welcome to our home.
+> Marinette bows
+Marinette: Bonjour, Adrien. Merci, la maison est très belle. | Hello, Adrien. Thank you, the house is very beautiful.
+> Adrien looks confused
+> Adrien holds a mug
+> Adrien drinks
+Adrien: Tu veux un thé ou un café ? | Would you like tea or coffee?
+Marinette: Un thé, merci. Où sont les parents ? | Tea, thank you. Where are the parents?
+> Adrien drops
+> both exit right
+@scene stall
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Ils sont dans le salon avec la grand-mère. | They’re in the living room with Grandma.
+> Marinette looks happy
+Marinette: Très bien. Je peux aider pour le repas ? | Very good. Can I help with the meal?
+Adrien: Oui, merci. Tu peux mettre la table ? | Yes, thank you. Can you set the table?
+> Marinette nods
+Marinette: Bien sûr. Le dîner est bientôt prêt ? | Of course. Is dinner almost ready?
+Adrien: Oui, et nous mangeons ensemble. Merci ! | Yes, and we’re eating together. Thank you!
+> wait 2
+
+[grammar]
+grammar: Pouvoir + infinitive | Use pouvoir followed by an infinitive to ask if someone can do something. Je peux means “I can,” and tu peux means “you can” when speaking to one person informally.
+example: Je peux aider pour le repas ? | Can I help with the meal?
+example: Tu peux mettre la table ? | Can you set the table?
+
+[quiz]
+quiz: What does Marinette ask for to drink? | Tea | Coffee | Water | A | She says, “Un thé, merci” (Tea, thank you).
+quiz: Where are the parents? | In the living room | In the kitchen | In the garden | A | Adrien says they are in the salon, or living room.
+quiz: What does “Bienvenue chez nous.” mean? | Welcome to our home. | Where are the parents? | Please let me know. | A | Bienvenue chez nous. means “Welcome to our home.”.
