@@ -1,0 +1,44 @@
+title: Tiny French Conversations · Lesson 53 · Setting the Table
+episode: TC-053
+scene: apartment
+
+[story]
+@scene apartment
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Marinette, tu peux préparer la table ? | Marinette, can you set the table?
+> Marinette nods
+Marinette: Oui, je pose les assiettes. | Yes, I’m putting down the plates.
+> Adrien bows
+Adrien: Merci. Tu peux apporter les fourchettes ? | Thanks. Can you bring the forks?
+Marinette: Bien sûr. Elles sont où ? | Of course. Where are they?
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Dans le placard, près de la table. | In the cupboard, near the table.
+> Marinette looks happy
+Marinette: Voilà les fourchettes. Je pose les verres. | Here are the forks. I’m putting down the glasses.
+> Adrien looks confused
+> Adrien holds a baguette
+Adrien: Tu peux mettre le pain et le fromage ? | Can you put out the bread and cheese?
+> Marinette nods
+Marinette: Oui, et le repas est prêt. | Yes, and the meal is ready.
+> Adrien bows
+Adrien: Merci, c'est parfait. | Thanks, that’s perfect.
+> Adrien drops
+> wait 2
+
+[grammar]
+grammar: Tu peux + infinitive | Use “tu peux” followed by a verb in its infinitive form to ask someone informally if they can do something. It is a common, informal request; a friendly tone can make it courteous, but it is not formal.
+example: Tu peux apporter les fourchettes ? | Can you bring the forks?
+example: Tu peux mettre le pain ? | Can you put out the bread?
+
+[quiz]
+quiz: Where are the forks? | In the cupboard, near the table. | On the table, near the glasses. | In the kitchen, near the door. | A | Adrien says they are in the cupboard, near the table.
+quiz: What does Marinette put down? | The plates and glasses. | The bread and cheese. | The forks and plates. | A | She says she puts down the plates and the glasses.
+quiz: What does “Elles sont où ?” mean? | Would you like tea or water? | Where are they? | Do you have a pen? | B | Elles sont où ? means “Where are they?”.
