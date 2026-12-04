@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 40 · Asking About Opening Hours
+episode: TC-040
+scene: store
+
+[story]
+@scene store
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, pardon. Quand est-ce que le magasin ouvre, s'il vous plaît ? | Hello, excuse me. When does the store open, please?
+> Marinette looks happy
+Marinette: Bonjour. Le magasin ouvre à neuf heures. | Hello. The store opens at nine.
+> Adrien looks surprised
+Adrien: Et quand est-ce qu'il ferme ? | And when does it close?
+Marinette: Il ferme à six heures du soir. | It closes at six in the evening.
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks confused
+Adrien: Est-ce que le magasin est ouvert le dimanche ? | Is the store open on Sunday?
+> Marinette looks happy
+Marinette: Le dimanche, le magasin est fermé. | On Sunday, the store is closed.
+> Adrien looks happy
+Adrien: Et le samedi, le magasin est ouvert ? | And on Saturday, is the store open?
+> Marinette nods
+Marinette: Oui, il est ouvert de neuf heures à six heures. | Yes, it is open from nine to six.
+> Adrien bows
+Adrien: Merci beaucoup, au revoir. | Thank you very much, goodbye.
+> wait 2
+
+[grammar]
+grammar: Asking a question with « est-ce que » | Put « est-ce que » before a statement to turn it into a yes-or-no question. For a question with « quand », place « quand » before « est-ce que ».
+example: Est-ce que le magasin est ouvert ? | Is the store open?
+example: Quand est-ce que le magasin ouvre ? | When does the store open?
+
+[quiz]
+quiz: What time does the store open? | At six | At nine | At seven | B | Marinette says the store opens at neuf heures, or nine.
+quiz: Is the store open on Sunday? | Yes | No | The dialogue does not say | B | Marinette says the store is closed on Sunday.
+quiz: What does “Le magasin ouvre à neuf heures.” mean? | How do we play? | The bill, please. | The store opens at nine. | C | Le magasin ouvre à neuf heures. means “The store opens at nine.”.
