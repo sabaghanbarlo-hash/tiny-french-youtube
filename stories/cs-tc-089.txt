@@ -1,0 +1,47 @@
+title: Tiny French Conversations · Lesson 89 · Rainy Day Plans
+episode: TC-089
+scene: park
+
+[story]
+@scene park
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, Marinette. Il pleut beaucoup aujourd'hui. | Hello, Marinette. It's raining a lot today.
+> Marinette nods
+Marinette: Oui, restons à la maison. | Yes, let's stay at home.
+> Adrien looks confused
+Adrien: Que veux-tu faire dans le salon ? | What do you want to do in the living room?
+> Marinette holds a book
+Marinette: Nous pouvons regarder un film ou lire un livre. | We can watch a film or read a book.
+> Marinette drops
+> both exit right
+@scene stall
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Bonne idée. Tu préfères le film ? | Good idea. Do you prefer the film?
+> Marinette nods
+> Marinette holds a mug
+> Marinette drinks
+Marinette: Oui, mais préparons du thé aussi. | Yes, but let's make some tea too.
+> Adrien looks happy
+Adrien: D'accord. Je vais préparer le thé. | All right. I'm going to make the tea.
+> Marinette bows
+Marinette: Merci ! Je prends un livre pour après. | Thanks! I'll take a book for later.
+> Adrien nods
+Adrien: Parfait, alors nous allons regarder le film. | Perfect, then we're going to watch the film.
+> Marinette drops
+> wait 2
+
+[grammar]
+grammar: Pouvoir + infinitive | Use a conjugated form of pouvoir followed by an infinitive to say what someone can do. In the dialogue, pouvons means “can” with nous.
+example: Nous pouvons regarder un film. | We can watch a film.
+example: Nous pouvons lire un livre. | We can read a book.
+
+[quiz]
+quiz: What do Adrien and Marinette decide to do first? | Go to the cinema | Stay at home | Go to the park | B | Marinette suggests that they stay at home.
+quiz: What does Adrien offer to prepare? | The tea | A meal | A book | A | Adrien says he will prepare the tea.
+quiz: What does “Nous pouvons regarder un film.” mean? | We can watch a film. | I don’t eat cheese. | I'm going to make the tea. | A | Nous pouvons regarder un film. means “We can watch a film.”.
