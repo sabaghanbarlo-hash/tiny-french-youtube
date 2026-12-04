@@ -1,0 +1,42 @@
+title: Tiny French Conversations · Lesson 95 · Music We Like
+episode: TC-095
+scene: terrace
+
+[story]
+@scene terrace
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Salut, Marinette ! Tu aimes la musique ? | Hi, Marinette! Do you like music?
+> Marinette nods
+Marinette: Oui, beaucoup ! Et toi, tu écoutes souvent la radio ? | Yes, a lot! And you, do you often listen to the radio?
+> Adrien nods
+Adrien: Oui, j’écoute la radio, surtout le soir. | Yes, I listen to the radio, especially in the evening.
+> Marinette looks confused
+Marinette: Tu aimes la musique aussi ? | Do you like music too?
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, et j’aime chanter. Et toi ? | Yes, and I like to sing. And you?
+> Marinette nods
+Marinette: Moi, j’aime danser, mais je chante peu. | I like to dance, but I don’t sing much.
+> Adrien looks happy
+Adrien: Tu veux aller au concert demain ? | Do you want to go to the concert tomorrow?
+Marinette: Oui, avec plaisir ! Quand ? | Yes, gladly! When?
+> Adrien nods
+Adrien: À sept heures, si tu veux. | At seven o’clock, if you like.
+> wait 2
+
+[grammar]
+grammar: Aimer + an activity | Use aimer followed by an infinitive to say that you like doing something. The infinitive stays unchanged after aimer.
+example: J’aime chanter. | I like to sing.
+example: J’aime danser. | I like to dance.
+
+[quiz]
+quiz: What does Adrien listen to often? | The radio | The concert | The songs | A | Adrien says, « J’écoute la radio. »
+quiz: What time do they plan to go? | At five | At seven | At nine | B | Adrien says, « À sept heures. »
+quiz: What does “Tu écoutes souvent la radio ?” mean? | Where are they? | When? | Do you often listen to the radio? | C | Tu écoutes souvent la radio ? means “Do you often listen to the radio?”.
