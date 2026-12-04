@@ -1,0 +1,48 @@
+title: Tiny French Conversations · Lesson 22 · Buying Bread
+episode: TC-022
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+> Adrien holds a baguette
+Adrien: Bonjour, je voudrais un pain, s'il vous plaît. | Hello, I would like a loaf of bread, please.
+> Marinette looks happy
+Marinette: Bonjour. Un pain, oui. | Hello. A loaf of bread, yes.
+> Adrien looks surprised
+> Adrien eats
+Adrien: Il est frais ? | Is it fresh?
+> Marinette nods
+Marinette: Oui, il est frais aujourd'hui. | Yes, it's fresh today.
+> Adrien drops
+> both exit right
+@scene cafe
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+> Adrien holds a baguette
+Adrien: Combien coûte le pain ? | How much does the bread cost?
+> Marinette nods
+Marinette: Un euro, s'il vous plaît. | One euro, please.
+> Adrien bows
+Adrien: Voilà. Merci beaucoup. | There you are. Thank you very much.
+> Marinette bows
+Marinette: Merci. Bonne journée ! | Thank you. Have a nice day!
+> Adrien looks happy
+Adrien: Au revoir, madame. | Goodbye, ma'am.
+> Adrien drops
+> wait 2
+
+[grammar]
+grammar: A polite request with voudrais | Use “Je voudrais” followed by a noun to make a polite request. It means “I would like”; add “s'il vous plaît” to say “please.”
+example: Je voudrais un pain, s'il vous plaît. | I would like a loaf of bread, please.
+example: Je voudrais un livre. | I would like a book.
+
+[quiz]
+quiz: What does Adrien ask for? | A loaf of bread | A coffee | A book | A | Adrien says, “Je voudrais un pain.”
+quiz: How much does the bread cost? | One euro | Two euros | Ten euros | A | Marinette says, “Un euro.”
+quiz: What does “Combien coûte le pain ?” mean? | I would like to send a package, please. | I want to learn French. | How much does the bread cost? | C | Combien coûte le pain ? means “How much does the bread cost?”.
