@@ -1,0 +1,45 @@
+title: Tiny French Conversations · Lesson 25 · Asking About the Menu
+episode: TC-025
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, le menu, s'il vous plaît. | Hello, the menu, please.
+> Marinette looks happy
+Marinette: Bonjour, voici le menu. | Hello, here is the menu.
+> Adrien looks surprised
+Adrien: Vous avez un plat avec du poisson ? | Do you have a dish with fish?
+> Marinette nods
+Marinette: Oui, nous avons du poisson et du poulet. | Yes, we have fish and chicken.
+> both exit right
+@scene park
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien looks happy
+Adrien: Le poisson est-il épicé ? | Is the fish spicy?
+> Marinette looks worried
+Marinette: Non, il n'est pas épicé. Il est très bon. | No, it is not spicy. It is very good.
+> Adrien looks confused
+Adrien: Et le dessert, s'il vous plaît ? | And dessert, please?
+> Marinette looks happy
+> Marinette holds a cake
+Marinette: Un gâteau au chocolat, ou un yaourt. | A chocolate cake, or a yogurt.
+> Adrien bows
+Adrien: Je prends le gâteau, merci. | I'll have the cake, thank you.
+> Marinette drops
+> wait 2
+
+[grammar]
+grammar: Polite questions with « vous avez » | In everyday French, you can ask a question by keeping the usual subject–verb order and raising your voice at the end. « Vous avez… ? » means “Do you have…?”
+example: Vous avez un plat avec du poisson ? | Do you have a dish with fish?
+example: Vous avez un plat avec du poulet ? | Do you have a dish with chicken?
+
+[quiz]
+quiz: What does Adrien ask about the fish? | Whether it is spicy | Whether it is expensive | Whether it is fresh | A | He asks, « Le poisson est-il épicé ? »
+quiz: What dessert does Adrien choose? | A yogurt | A chocolate cake | A dish with chicken | B | Adrien says, « Je prends le gâteau. »
+quiz: What does “Le poisson est-il épicé ?” mean? | near the checkout | Do you have a dish with fish? | Is the fish spicy? | C | Le poisson est-il épicé ? means “Is the fish spicy?”.
