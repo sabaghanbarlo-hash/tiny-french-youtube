@@ -1,0 +1,64 @@
+1
+00:00:15,876 --> 00:00:20,024
+Regarde ! Il neige !
+Look! It's snowing!
+
+2
+00:00:21,424 --> 00:00:26,316
+C'est magnifique ! Mais... j'ai froid !
+It's beautiful! But... I'm cold!
+
+3
+00:00:27,716 --> 00:00:33,184
+Moi aussi, j'ai froid. J'ai oublié mes gants !
+Me too, I'm cold. I forgot my gloves!
+
+4
+00:00:33,984 --> 00:00:37,508
+Tiens, voici mon écharpe.
+Here, take my scarf.
+
+5
+00:00:40,108 --> 00:00:43,488
+Merci, c'est gentil !
+Thanks, that's kind!
+
+6
+00:00:44,888 --> 00:00:48,412
+Et maintenant, un chocolat chaud ?
+And now, a hot chocolate?
+
+7
+00:00:49,912 --> 00:00:52,836
+Oui, bonne idée !
+Yes, good idea!
+
+8
+00:00:56,789 --> 00:01:02,137
+Bonjour ! Il fait froid dehors, n'est-ce pas ?
+Hello! It's cold outside, isn't it?
+
+9
+00:01:02,237 --> 00:01:07,441
+Oui ! Deux chocolats chauds, s'il vous plaît.
+Yes! Two hot chocolates, please.
+
+10
+00:01:08,241 --> 00:01:13,253
+Voilà ! Attention, c'est très chaud !
+Here you go! Careful, it's very hot!
+
+11
+00:01:18,053 --> 00:01:23,041
+Mmm... maintenant, j'ai chaud !
+Mmm... now I'm warm!
+
+12
+00:01:24,441 --> 00:01:26,813
+Santé !
+Cheers!
+
+13
+00:01:28,213 --> 00:01:30,585
+Santé !
+Cheers!
