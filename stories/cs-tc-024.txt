@@ -1,0 +1,43 @@
+title: Tiny French Conversations · Lesson 24 · Booking a Table
+episode: TC-024
+scene: cafe
+
+[story]
+@scene cafe
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Allô, bonsoir. Je voudrais réserver une table pour deux, s'il vous plaît. | Hello, good evening. I’d like to reserve a table for two, please.
+> Marinette looks confused
+Marinette: Bonsoir. Quand souhaitez-vous réserver ? | Good evening. When would you like to reserve?
+> Adrien nods
+Adrien: Pour demain soir, à sept heures, s'il vous plaît. | For tomorrow evening, at seven, please.
+> Marinette nods
+Marinette: Oui, demain à sept heures, pour deux personnes ? | Yes, tomorrow at seven, for two people?
+> both exit right
+@scene stall
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, merci. Vous avez une table près de la fenêtre ? | Yes, thank you. Do you have a table near the window?
+> Marinette nods
+Marinette: Oui, bien sûr. Je vous réserve une table près de la fenêtre. | Yes, of course. I’ll reserve you a table near the window.
+> Adrien bows
+Adrien: Parfait, merci beaucoup. À demain soir. | Perfect, thank you very much. See you tomorrow evening.
+> Marinette laughs
+Marinette: Avec plaisir, monsieur. Au revoir ! | My pleasure, sir. Goodbye!
+> Adrien cheers
+Adrien: Au revoir ! | Goodbye!
+> wait 2
+
+[grammar]
+grammar: A polite request with « voudrais » | Use « je voudrais » followed by an infinitive to make a polite request. « Voudrais » is a conditional form of vouloir, meaning “would like.”
+example: Je voudrais réserver pour demain. | I’d like to reserve for tomorrow.
+example: Je voudrais parler au serveur. | I’d like to speak to the server.
+
+[quiz]
+quiz: What time does Adrien reserve the table for? | Six o’clock | Seven o’clock | Eight o’clock | B | Adrien asks for a table tomorrow evening at seven.
+quiz: Where does Adrien ask to sit? | By the window | Near the door | Outside | A | He asks for a table near the window.
+quiz: What does “Quand souhaitez-vous réserver ?” mean? | Take it in the morning and in the evening, please. | I’ll reserve you a table near the window. | When would you like to reserve? | C | Quand souhaitez-vous réserver ? means “When would you like to reserve?”.
