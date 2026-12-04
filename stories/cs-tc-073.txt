@@ -1,0 +1,45 @@
+title: Tiny French Conversations · Lesson 73 · Picking Up Medicine
+episode: TC-073
+scene: town
+
+[story]
+@scene town
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+Adrien: Bonjour, madame. Je cherche un médicament pour la toux, s'il vous plaît. | Hello, ma’am. I’m looking for cough medicine, please.
+> Marinette looks confused
+Marinette: Bonjour. Vous avez une toux ou de la fièvre ? | Hello. Do you have a cough or a fever?
+> Adrien nods
+Adrien: J'ai une toux, mais je n'ai pas de fièvre. | I have a cough, but I don’t have a fever.
+> Marinette looks happy
+Marinette: Quand avez-vous commencé à tousser ? | When did you start coughing?
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Hier. | Yesterday.
+> Marinette looks happy
+> Marinette holds a mug
+> Marinette drinks
+Marinette: Vous pouvez prendre un médicament avec de l'eau. | You can take a medicine with water.
+> Adrien looks happy
+Adrien: Comment le prendre ? | How should I take it?
+Marinette: Prenez-le le matin et le soir, s'il vous plaît. | Take it in the morning and in the evening, please.
+> Adrien bows
+Adrien: Merci beaucoup. Au revoir. | Thank you very much. Goodbye.
+> Marinette drops
+> wait 2
+
+[grammar]
+grammar: Pouvoir + infinitive | Use a form of pouvoir followed by an infinitive to say that someone can do something. In the dialogue, vous pouvez prendre means “you can take.”
+example: Vous pouvez prendre un médicament. | You can take a medicine.
+example: Vous pouvez boire de l'eau. | You can drink water.
+
+[quiz]
+quiz: What symptom does Adrien have? | A cough | A fever | A headache | A | Adrien says, “J'ai une toux” (I have a cough).
+quiz: When should Adrien take the medicine? | In the morning and evening | At noon | Only at night | A | Marinette says, “le matin et le soir.”
+quiz: What does “Comment le prendre ?” mean? | How should I take it? | Hello, ma’am. | Do you have a cough or a fever? | A | Comment le prendre ? means “How should I take it?”.
