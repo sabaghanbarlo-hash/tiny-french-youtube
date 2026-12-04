@@ -1,0 +1,47 @@
+title: Tiny French Conversations · Lesson 48 · Lost Luggage
+episode: TC-048
+scene: station
+
+[story]
+@scene station
+@time day
+> Adrien enters left
+& Marinette enters right
+> Adrien waves
+> Adrien holds a book
+Adrien: Bonjour, j’ai perdu mon livre. | Hello, I’ve lost my book.
+> Marinette looks confused
+Marinette: Bonjour. Où est votre livre ? | Hello. Where is your book?
+> Adrien nods
+Adrien: Je ne sais pas. Il est grand et noir. | I don’t know. It’s big and black.
+> Marinette looks happy
+Marinette: Vous avez une photo, s’il vous plaît ? | Do you have a photo, please?
+> Adrien drops
+> both exit right
+@scene town
+@time sunset
+> Adrien enters left
+& Marinette enters right
+> Adrien nods
+Adrien: Oui, voici une photo. | Yes, here is a photo.
+> Marinette bows
+Marinette: Merci. Votre nom, s’il vous plaît ? | Thank you. Your name, please?
+> Adrien looks confused
+> Adrien holds a book
+Adrien: Adrien. Le livre est dans l’avion ? | Adrien. Is the book on the plane?
+> Marinette looks happy
+Marinette: Peut-être. Je vais chercher votre livre maintenant. | Maybe. I’ll look for your book now.
+> Adrien bows
+Adrien: Merci beaucoup. Je suis inquiet. | Thank you very much. I’m worried.
+> Adrien drops
+> wait 2
+
+[grammar]
+grammar: Talking about a completed event | Use the present tense of avoir followed by a past participle to describe a completed event. In « j’ai perdu », « ai » is the form of avoir and « perdu » is the past participle of perdre.
+example: J’ai perdu mon livre. | I’ve lost my book.
+example: Adrien a perdu son livre. | Adrien has lost his book.
+
+[quiz]
+quiz: What does Adrien’s book look like? | Big and black | Small and blue | Big and red | A | Adrien says, « Il est grand et noir. »
+quiz: What does Marinette say she will do? | Look for the book | Take a photo | Call Adrien tomorrow | A | She says, « Je vais chercher votre livre maintenant. »
+quiz: What does “Je ne sais pas.” mean? | I can’t find the key. | I don’t know. | Where is your book? | B | Je ne sais pas. means “I don’t know.”.
