@@ -342,6 +342,12 @@
       "publish_at": "2026-12-11T15:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261211-ice-cream.txt",
+      "publish_at": "2026-12-11T19:00:00Z",
+      "title": "Ordering Ice Cream in French"
+    },
+    {
       "kind": "short",
       "file": "20261211-salt.txt",
       "publish_at": "2026-12-11T23:00:00Z"
@@ -370,6 +376,12 @@
       "kind": "short",
       "file": "20261214-is-it-open.txt",
       "publish_at": "2026-12-14T15:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261214-fruit-at-the-market.txt",
+      "publish_at": "2026-12-14T19:00:00Z",
+      "title": "Buying Fruit at the Market"
     },
     {
       "kind": "short",
@@ -402,6 +414,12 @@
       "publish_at": "2026-12-17T15:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261217-hot-chocolate.txt",
+      "publish_at": "2026-12-17T19:00:00Z",
+      "title": "Hot Chocolate at the Café"
+    },
+    {
       "kind": "short",
       "file": "20261217-awesome.txt",
       "publish_at": "2026-12-17T23:00:00Z"
@@ -430,6 +448,12 @@
       "kind": "short",
       "file": "20261220-snow.txt",
       "publish_at": "2026-12-20T15:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261220-picnic-in-the-park.txt",
+      "publish_at": "2026-12-20T19:00:00Z",
+      "title": "A Picnic in the Park"
     },
     {
       "kind": "short",
@@ -462,6 +486,12 @@
       "publish_at": "2026-12-23T15:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261223-trying-on-a-scarf.txt",
+      "publish_at": "2026-12-23T19:00:00Z",
+      "title": "Trying on a Scarf"
+    },
+    {
       "kind": "short",
       "file": "20261223-bon-courage.txt",
       "publish_at": "2026-12-23T23:00:00Z"
@@ -490,6 +520,12 @@
       "kind": "short",
       "file": "20261226-good-christmas.txt",
       "publish_at": "2026-12-26T15:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20261226-making-soup.txt",
+      "publish_at": "2026-12-26T19:00:00Z",
+      "title": "Making Soup at Home"
     },
     {
       "kind": "short",
@@ -522,6 +558,12 @@
       "publish_at": "2026-12-29T15:00:00Z"
     },
     {
+      "kind": "scene",
+      "file": "20261229-a-rainy-walk.txt",
+      "publish_at": "2026-12-29T19:00:00Z",
+      "title": "A Rainy Walk"
+    },
+    {
       "kind": "short",
       "file": "20261229-bonne-route.txt",
       "publish_at": "2026-12-29T23:00:00Z"
@@ -550,6 +592,12 @@
       "kind": "short",
       "file": "20270101-bonne-annee.txt",
       "publish_at": "2027-01-01T15:00:00Z"
+    },
+    {
+      "kind": "scene",
+      "file": "20270101-at-the-zoo.txt",
+      "publish_at": "2027-01-01T19:00:00Z",
+      "title": "A Day at the Zoo"
     },
     {
       "kind": "short",
