@@ -1,0 +1,63 @@
+title: French Conversation for Beginners: At the Market, Buying Fruit (A1)
+scene: stall
+
+[story]
+@scene stall
+> Marinette enters left
+& Adrien enters right
+> Pierre enters right
+Pierre: Bonjour ! Venez goûter mes pommes ! | Hello! Come and taste my apples!
+> Marinette bows
+Marinette: Bonjour, monsieur. Elles sont à combien ? | Hello, sir. How much are they?
+Pierre: Trois euros le kilo. | Three euros a kilo.
+Marinette: Alors, je voudrais un kilo de pommes, s'il vous plaît. | Then I'd like a kilo of apples, please.
+> Pierre shows
+Pierre: Voilà. Goûtez, elles sont très sucrées ! | Here you go. Taste, they're very sweet!
+> Marinette eats an apple
+> wait 4
+Marinette: Mmm, elles sont délicieuses ! | Mmm, they're delicious!
+> Adrien points right
+Adrien: Et les oranges, elles viennent d'où ? | And the oranges, where are they from?
+Pierre: D'Espagne. Elles sont à deux euros le kilo. | From Spain. They're two euros a kilo.
+Adrien: Je prends deux kilos d'oranges. | I'll take two kilos of oranges.
+> Adrien holds an orange
+Adrien: Et une orange pour goûter, c'est possible ? | And one orange to taste, is that possible?
+> Pierre laughs
+Pierre: Bien sûr ! Servez-vous ! | Of course! Help yourself!
+> Adrien eats an orange
+> wait 4
+Adrien: Elle est très juteuse ! | It's very juicy!
+Marinette: Combien je vous dois ? | How much do I owe you?
+Pierre: Ça fait neuf euros. | That's nine euros.
+> Marinette shows
+Marinette: Voici dix euros. | Here's ten euros.
+> Pierre cheers
+Pierre: Et voilà votre monnaie. Bonne journée ! | And here's your change. Have a nice day!
+
+[vocab]
+vocab: le kilo | the kilo | luh kee-LOH
+example: Un kilo de pommes. | A kilo of apples.
+vocab: sucré(e) | sweet | sew-KRAY
+example: Elles sont très sucrées. | They are very sweet.
+vocab: goûter | to taste | goo-TAY
+example: Je peux goûter ? | Can I taste?
+vocab: combien je vous dois ? | how much do I owe you? | kom-BYAN zhuh voo DWAH
+example: Combien je vous dois ? | How much do I owe you?
+vocab: la monnaie | the change | lah moh-NAY
+example: Voici votre monnaie. | Here's your change.
+
+[grammar]
+grammar: Un kilo de + noun | Use this to buy things by weight
+example: Un kilo de pommes. | A kilo of apples.
+example: Deux kilos d'oranges. | Two kilos of oranges.
+grammar: Elles sont à combien ? | Use this to ask the price of plural things
+example: Elles sont à combien ? | How much are they?
+example: Il est à combien ? | How much is it?
+
+[quiz]
+quiz: How do you say "a kilo of apples"? | un kilo de pommes | un kilo à pommes | une kilo pommes | A | "De" links quantity and food.
+quiz: What does "sucré" mean? | sweet | sour | big | A | "Sucré" means sweet.
+quiz: What does "Combien je vous dois ?" mean? | How much do I owe you? | Where is the market? | What time is it? | A | "Devoir" means to owe.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,61 @@
+title: French Conversation for Beginners: Buying Train Tickets (A1)
+scene: station
+
+[story]
+@scene station
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Je vous écoute. | Hello! I'm listening.
+> Adrien bows
+Adrien: Bonjour, madame. Deux billets pour Lyon, s'il vous plaît. | Hello, ma'am. Two tickets to Lyon, please.
+Camille: Aller simple ou aller-retour ? | One way or round trip?
+Marinette: Aller-retour, s'il vous plaît. | Round trip, please.
+> Camille thinks
+Camille: Pour quelle date ? | For what date?
+Adrien: Pour demain matin, et retour dimanche soir. | For tomorrow morning, and back Sunday evening.
+> Camille shows
+Camille: Il y a un train à huit heures quinze. Il part du quai quatre. | There's a train at 8:15. It leaves from platform four.
+Marinette: Parfait. C'est combien ? | Perfect. How much is it?
+Camille: Ça fait quatre-vingt-quatre euros pour les deux. | That's eighty-four euros for the two.
+> Adrien looks worried
+Adrien: Je peux payer par carte ? | Can I pay by card?
+Camille: Oui, bien sûr. Voici vos billets. | Yes, of course. Here are your tickets.
+> Marinette holds a ticket
+> Adrien holds a ticket
+Marinette: Le train part à quelle heure, déjà ? | What time does the train leave again?
+Camille: À huit heures quinze, du quai quatre. | At 8:15, from platform four.
+> Adrien looks smirking
+Adrien: N'oublie pas : huit heures quinze ! | Don't forget: 8:15!
+> Marinette laughs
+Marinette: Je ne vais pas être en retard, cette fois ! | I won't be late this time!
+> Camille waves
+Camille: Bon voyage ! | Have a good trip!
+
+[vocab]
+vocab: un billet | a ticket | uhn bee-YAY
+example: Deux billets, s'il vous plaît. | Two tickets, please.
+vocab: aller simple | one way | a-LAY SAMPL
+example: Un aller simple pour Paris. | A one-way ticket to Paris.
+vocab: aller-retour | round trip | a-LAY ruh-TOOR
+example: Un aller-retour pour Lyon. | A round trip to Lyon.
+vocab: le quai | the platform | luh KAY
+example: Le train part du quai quatre. | The train leaves from platform four.
+vocab: bon voyage | have a good trip | bohn vwa-YAZH
+example: Merci, bon voyage ! | Thanks, have a good trip!
+
+[grammar]
+grammar: Un billet pour + city | Use this to ask for a ticket to a place
+example: Un billet pour Lyon, s'il vous plaît. | A ticket to Lyon, please.
+example: Deux billets pour Nice. | Two tickets to Nice.
+grammar: Aller simple ou aller-retour ? | Use this question and answer to choose the kind of ticket
+example: Aller-retour, s'il vous plaît. | Round trip, please.
+example: Aller simple, merci. | One way, thank you.
+
+[quiz]
+quiz: What does "aller simple" mean? | one way | round trip | first class | A | "Aller simple" is a one-way ticket.
+quiz: How do you ask for a ticket to Lyon? | Un billet pour Lyon | Un billet de Lyon | Un billet Lyon à | A | "Pour" means to / for.
+quiz: What does "le quai" mean? | the platform | the ticket | the train | A | "Le quai" is the platform.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

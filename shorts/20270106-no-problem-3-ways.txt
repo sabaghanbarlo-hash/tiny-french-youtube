@@ -1,0 +1,19 @@
+title: 3 Ways to Say “No Problem” in French
+scene: cafe
+
+[story]
+Adrien: Merci pour le café ! | Thanks for the coffee!
+Marinette: De rien ! | You're welcome! (no problem)
+Adrien: Désolé, je suis en retard. | Sorry, I'm late.
+Marinette: Pas de souci ! | No worries!
+Adrien: Je peux m'asseoir ici ? | Can I sit here?
+Marinette: Aucun problème ! | No problem at all!
+
+[vocab]
+vocab: de rien | you're welcome
+example: Merci ! De rien ! | Thanks! You're welcome!
+vocab: pas de souci | no worries
+example: Pas de souci, ce n'est pas grave. | No worries, it's not serious.
+
+[quiz]
+quiz: Which one means "no worries"? | Pas de souci | Bonne nuit | Au revoir | A | "Pas de souci" is casual and friendly.

@@ -1,0 +1,60 @@
+title: French Greetings for Beginners: Bonjour, Salut, Ça va? (A1)
+scene: town
+
+[story]
+@scene town
+> Marinette enters left
+& Adrien enters right
+> Bernard enters right
+> Marinette waves
+Marinette: Bonjour, monsieur Bernard ! Comment allez-vous ? | Hello, Mr. Bernard! How are you?
+Bernard: Très bien, merci. Et vous ? | Very well, thank you. And you?
+> Adrien looks curious
+Adrien: Pourquoi tu dis « vous » à monsieur Bernard ? | Why do you say "vous" to Mr. Bernard?
+Marinette: Parce que je ne le connais pas bien. C'est plus poli. | Because I don't know him well. It's more polite.
+> Marinette points right
+Marinette: Avec un ami, on dit « tu » : Salut ! Ça va ? | With a friend, we say "tu": Hi! How's it going?
+> Adrien waves
+Adrien: Salut Marinette ! Ça va ? | Hi Marinette! How's it going?
+Marinette: Ça va bien, et toi ? | I'm doing well, and you?
+> Pierre enters right
+Pierre: Bonjour tout le monde ! | Hello everyone!
+> Adrien looks surprised
+Adrien: Et si je veux dire au revoir ? | And if I want to say goodbye?
+Marinette: Au revoir, à demain, à bientôt, ça dépend ! | Goodbye, see you tomorrow, see you soon, it depends!
+> Bernard bows
+Bernard: Bonne journée, les enfants ! | Have a nice day, kids!
+> Bernard exits right
+> Pierre exits right
+> Marinette laughs
+Marinette: Et le soir, on dit « bonsoir » ! | And in the evening, we say "bonsoir"!
+> Adrien cheers
+Adrien: Bonsoir ! À demain, Marinette ! | Good evening! See you tomorrow, Marinette!
+
+[vocab]
+vocab: bonjour / bonsoir | hello (day) / good evening | bon-ZHOOR / bon-SWAR
+example: Bonjour, madame ! | Hello, ma'am!
+vocab: salut | hi / bye (casual) | sa-LU
+example: Salut, ça va ? | Hi, how's it going?
+vocab: comment allez-vous ? | how are you? (polite) | ko-mahn tal-ay VOO
+example: Comment allez-vous ? | How are you?
+vocab: ça va ? | how's it going? | sa VA
+example: Ça va bien, merci. | I'm doing well, thanks.
+vocab: à demain / à bientôt | see you tomorrow / see you soon | ah duh-MAN / ah byan-TOH
+example: À demain ! | See you tomorrow!
+
+[grammar]
+grammar: Vous = polite, tu = friends | Use "vous" with people you don't know well and "tu" with friends
+example: Comment allez-vous ? | How are you? (polite)
+example: Comment vas-tu ? | How are you? (friends)
+grammar: Bonjour (day) vs bonsoir (evening) | Use bonjour until the afternoon and bonsoir in the evening
+example: Bonjour, monsieur. | Hello, sir.
+example: Bonsoir, madame. | Good evening, ma'am.
+
+[quiz]
+quiz: Which one is casual? | Salut | Bonjour | Comment allez-vous | A | "Salut" is for friends.
+quiz: Which do you use with a stranger? | vous | tu | toi | A | "Vous" is polite.
+quiz: What do you say in the evening? | bonsoir | bonjour | bonne nuit | A | "Bonsoir" is hello in the evening.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

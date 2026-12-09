@@ -1,0 +1,19 @@
+title: “Je suis plein” is Wrong! Say This After a Big Meal
+scene: restaurant
+
+[story]
+Adrien: Ouf ! Je suis plein ! | Phew! I'm full!
+Marinette: Oh là là ! Ne dis pas ça ! | Oh dear! Don't say that!
+Adrien: Pourquoi ? | Why?
+Marinette: « Je suis plein » ne se dit pas pour une personne. | "Je suis plein" is not said about a person.
+Marinette: Dis : « Je n'ai plus faim » ou « J'ai bien mangé ». | Say: "I'm not hungry anymore" or "I ate well".
+Adrien: J'ai bien mangé, merci ! | I ate well, thank you!
+
+[vocab]
+vocab: je n'ai plus faim | I'm not hungry anymore
+example: Merci, je n'ai plus faim. | Thanks, I'm not hungry anymore.
+vocab: j'ai bien mangé | I ate well
+example: J'ai très bien mangé. | I ate very well.
+
+[quiz]
+quiz: What do you say when you are full? | Je n'ai plus faim | Je suis plein | Je suis fini | A | "Je n'ai plus faim" is the natural way.

@@ -1,0 +1,19 @@
+title: Polite vs Rude: Ask for the Bill in French
+scene: restaurant
+
+[story]
+Adrien: Donne-moi l'addition ! | Give me the bill!
+Marinette: Chut ! Ce n'est pas poli ! | Shh! That's not polite!
+Adrien: Alors, comment je dis ? | So how do I say it?
+Marinette: L'addition, s'il vous plaît. | The bill, please.
+Adrien: Excusez-moi, l'addition, s'il vous plaît. | Excuse me, the bill, please.
+Marinette: Parfait, tu parles comme un Français ! | Perfect, you speak like a Frenchman!
+
+[vocab]
+vocab: l'addition, s'il vous plaît | the bill, please
+example: L'addition, s'il vous plaît. | The bill, please.
+vocab: donne-moi | give me (too direct)
+example: Donne-moi de l'eau. | Give me water. (too direct)
+
+[quiz]
+quiz: Which is more polite? | Donne-moi l'addition | L'addition, s'il vous plaît | L'addition maintenant | B | "S'il vous plaît" makes a request polite.

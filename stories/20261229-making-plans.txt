@@ -1,0 +1,59 @@
+title: French Conversation for Beginners: Making Plans With a Friend (A1)
+scene: cafe
+
+[story]
+@scene cafe
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Qu'est-ce que je vous sers ? | Hello! What can I get you?
+Marinette: Un chocolat chaud pour moi, s'il vous plaît. | A hot chocolate for me, please.
+Adrien: Et un thé, merci. | And a tea, thank you.
+> Camille exits right
+> Marinette looks curious
+Marinette: Adrien, tu es libre samedi ? | Adrien, are you free on Saturday?
+> Adrien thinks
+Adrien: Samedi ? Oui, je suis libre toute la journée. | Saturday? Yes, I'm free all day.
+Marinette: On va au cinéma ? Il y a un nouveau film. | Shall we go to the cinema? There's a new movie.
+> Adrien looks excited
+Adrien: Bonne idée ! C'est à quelle heure ? | Good idea! What time is it?
+Marinette: La séance est à huit heures. | The showing is at eight o'clock.
+Adrien: On se retrouve où ? | Where shall we meet?
+Marinette: Devant le cinéma, à sept heures et demie. | In front of the cinema, at seven thirty.
+> Camille enters right
+> Marinette holds a mug
+> Adrien holds a mug
+Camille: Voilà un chocolat chaud et un thé. | Here's a hot chocolate and a tea.
+> Marinette drinks
+> Adrien drinks
+Adrien: Super ! Alors, rendez-vous samedi ! | Great! So, see you Saturday!
+> Marinette cheers
+Marinette: À samedi ! | See you Saturday!
+
+[vocab]
+vocab: libre | free (not busy) | LEEBR
+example: Tu es libre samedi ? | Are you free on Saturday?
+vocab: le cinéma | the cinema | luh see-nay-MA
+example: On va au cinéma. | We're going to the cinema.
+vocab: devant | in front of | duh-VAHN
+example: Devant le cinéma. | In front of the cinema.
+vocab: la séance | the showing | lah say-AHNS
+example: La séance est à huit heures. | The showing is at eight.
+vocab: rendez-vous | meeting / see you there | rahn-day-VOO
+example: Rendez-vous samedi ! | See you Saturday!
+
+[grammar]
+grammar: Tu es libre + day ? | Use this to ask if someone is free
+example: Tu es libre samedi ? | Are you free on Saturday?
+example: Tu es libre demain ? | Are you free tomorrow?
+grammar: On va + place ? | Use this to suggest going somewhere
+example: On va au cinéma ? | Shall we go to the cinema?
+example: On va au parc ? | Shall we go to the park?
+
+[quiz]
+quiz: What does "libre" mean here? | free (not busy) | cheap | late | A | "Libre" means free.
+quiz: How do you suggest going to the cinema? | On va au cinéma ? | Je suis cinéma | Il y a cinéma | A | "On va" suggests an outing.
+quiz: What does "devant" mean? | in front of | behind | after | A | "Devant" means in front of.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

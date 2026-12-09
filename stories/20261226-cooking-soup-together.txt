@@ -1,0 +1,62 @@
+title: French Conversation for Beginners: Cooking a Soup Together (A1)
+scene: kitchen
+
+[story]
+@scene kitchen
+> Marinette enters left
+& Adrien enters right
+> Marinette looks excited
+Marinette: Aujourd'hui, nous préparons une soupe de légumes ! | Today we're making a vegetable soup!
+> Adrien looks worried
+Adrien: Je ne sais pas cuisiner... | I don't know how to cook...
+> Marinette shows
+Marinette: Pas de problème ! Je t'explique. | No problem! I'll explain.
+> Marinette chops carrots for 7
+Marinette: D'abord, on coupe les carottes. | First, we cut the carrots.
+Adrien: Je les coupe en gros morceaux ? | Do I cut them in big pieces?
+Marinette: Non, en petits morceaux, c'est mieux. | No, in small pieces, it's better.
+> Adrien chops onions for 6
+Adrien: Et les oignons ? J'ai les larmes aux yeux ! | And the onions? I have tears in my eyes!
+> Marinette laughs
+Marinette: Ensuite, on met tout dans la casserole avec de l'eau. | Then we put everything in the pot with water.
+> Adrien stirs the soup for 7
+Adrien: Je remue combien de temps ? | How long do I stir?
+Marinette: Pendant dix minutes. Il faut aussi ajouter du sel. | For ten minutes. We also need to add salt.
+> Adrien looks happy
+Adrien: Ça sent très bon ! | It smells really good!
+> Marinette holds a mug
+> Adrien holds a mug
+Marinette: Enfin, on goûte ! | Finally, we taste!
+> Marinette drinks
+> Adrien drinks
+Adrien: Elle est délicieuse ! Je suis un vrai cuisinier ! | It's delicious! I'm a real cook!
+> Marinette shrugs
+Marinette: C'est moi la chef, mais bravo ! | I'm the chef, but well done!
+
+[vocab]
+vocab: la soupe | the soup | lah SOOP
+example: Je prépare une soupe. | I'm making a soup.
+vocab: couper | to cut | koo-PAY
+example: Je coupe les carottes. | I cut the carrots.
+vocab: remuer | to stir | ruh-MWAY
+example: Je remue la soupe. | I stir the soup.
+vocab: la casserole | the pot | lah kas-ROL
+example: Mets l'eau dans la casserole. | Put the water in the pot.
+vocab: goûter | to taste | goo-TAY
+example: Goûte la soupe ! | Taste the soup!
+
+[grammar]
+grammar: D'abord / Ensuite / Enfin | Use these to give steps in order: first, then, finally
+example: D'abord, on coupe les légumes. | First, we cut the vegetables.
+example: Enfin, on goûte. | Finally, we taste.
+grammar: Il faut + infinitive | Use this to say what you must do
+example: Il faut ajouter du sel. | You need to add salt.
+example: Il faut remuer. | You need to stir.
+
+[quiz]
+quiz: What does "d'abord" mean? | first | finally | later | A | "D'abord" means first.
+quiz: What does "remuer" mean? | to stir | to cut | to taste | A | "Remuer" is to stir.
+quiz: How do you say "You need to add salt"? | Il faut ajouter du sel | Il y a du sel | Je suis du sel | A | "Il faut" expresses necessity.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

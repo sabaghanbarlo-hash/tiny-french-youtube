@@ -1,0 +1,19 @@
+title: Adrien Said “Je suis délicieux”! Say This Instead
+scene: restaurant
+
+[story]
+Adrien: Ce plat est vraiment bon. Je suis délicieux ! | This dish is really good. I am delicious!
+Marinette: Haha ! Tu es délicieux ? | Haha! You are delicious?
+Adrien: Quoi ? | What?
+Marinette: Pour la nourriture, dis : « C'est délicieux ! » | For food, say: "It's delicious!"
+Adrien: C'est délicieux ! | It's delicious!
+Marinette: Voilà, maintenant c'est le plat qui est délicieux ! | There, now the dish is the delicious one!
+
+[vocab]
+vocab: c'est délicieux | it's delicious
+example: Le gâteau ? C'est délicieux ! | The cake? It's delicious!
+vocab: je suis | I am (a person, not the food)
+example: Je suis content. | I am happy.
+
+[quiz]
+quiz: How do you say the food is delicious? | C'est délicieux | Je suis délicieux | Tu es délicieux | A | Use "c'est" for things.

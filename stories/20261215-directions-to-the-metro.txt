@@ -1,0 +1,59 @@
+title: French Conversation for Beginners: Asking for Directions to the Metro (A1)
+scene: town
+
+[story]
+@scene town
+> Marinette enters left
+& Adrien enters right
+> Marinette looks worried
+Marinette: Excusez-moi ! Nous cherchons la station de métro. | Excuse me! We're looking for the metro station.
+> Bernard enters right
+Bernard: La station de métro ? C'est facile ! | The metro station? It's easy!
+> Bernard points right
+Bernard: Allez tout droit jusqu'au feu rouge. | Go straight to the traffic light.
+Bernard: Ensuite, tournez à droite. | Then turn right.
+> Adrien nods
+Adrien: Tout droit, puis à droite. C'est loin ? | Straight, then right. Is it far?
+Bernard: Non, c'est à cinq minutes à pied. | No, it's five minutes on foot.
+> Marinette looks curious
+Marinette: Et la boulangerie ? Elle est près du métro ? | And the bakery? Is it near the metro?
+Bernard: Oui, elle est juste en face de la station. | Yes, it's right across from the station.
+> Marinette bows
+Marinette: Merci beaucoup, monsieur ! | Thank you very much, sir!
+Bernard: De rien ! Bonne journée ! | You're welcome! Have a nice day!
+> Bernard exits right
+> both walk to 80
+> Adrien looks happy
+Adrien: Regarde, le feu rouge ! | Look, the red light!
+> Marinette points right
+Marinette: On tourne à droite, comme il a dit ! | We turn right, as he said!
+> Marinette cheers
+Marinette: Je vois le métro ! | I can see the metro!
+
+[vocab]
+vocab: la station de métro | the metro station | lah sta-SYON duh may-TROH
+example: Où est la station de métro ? | Where is the metro station?
+vocab: tout droit | straight ahead | too DRWAH
+example: Allez tout droit. | Go straight ahead.
+vocab: à droite / à gauche | to the right / to the left | ah DRWAHT / ah GOHSH
+example: Tournez à gauche. | Turn left.
+vocab: en face de | across from | ahn FAS duh
+example: En face de la station. | Across from the station.
+vocab: à pied | on foot | ah PYAY
+example: C'est à cinq minutes à pied. | It's five minutes on foot.
+
+[grammar]
+grammar: Nous cherchons + noun | Use this to say what you are looking for
+example: Nous cherchons la gare. | We're looking for the station.
+example: Je cherche une pharmacie. | I'm looking for a pharmacy.
+grammar: C'est à + time + à pied | Use this to say how far something is on foot
+example: C'est à dix minutes à pied. | It's ten minutes on foot.
+example: C'est à deux minutes. | It's two minutes away.
+
+[quiz]
+quiz: What does "tout droit" mean? | straight ahead | to the left | very right | A | "Tout droit" means straight ahead.
+quiz: What does "à gauche" mean? | to the left | to the right | behind | A | "Gauche" is left.
+quiz: How do you say "five minutes on foot"? | cinq minutes à pied | cinq minutes en pied | cinq minutes de pied | A | "À pied" means on foot.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

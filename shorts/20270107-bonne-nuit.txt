@@ -1,0 +1,19 @@
+title: Never Say “Bonne nuit” at 8 PM in France!
+scene: street
+
+[story]
+Adrien: Bonne nuit, madame ! | Good night, ma'am!
+Marinette: Il est huit heures du soir ! | It's eight in the evening!
+Adrien: Je ne vais pas dormir ? | I'm not going to sleep?
+Marinette: « Bonne nuit », c'est avant de dormir. | "Bonne nuit" is before sleeping.
+Marinette: Le soir, on dit « Bonne soirée ». | In the evening, we say "Bonne soirée".
+Adrien: Bonne soirée, madame ! | Have a nice evening, ma'am!
+
+[vocab]
+vocab: bonne soirée | have a good evening
+example: Bonne soirée à tous ! | Have a good evening, everyone!
+vocab: bonne nuit | good night (before bed)
+example: Bonne nuit, à demain ! | Good night, see you tomorrow!
+
+[quiz]
+quiz: What do you say to a shopkeeper at 8 PM? | Bonne soirée | Bonne nuit | Bon matin | A | "Bonne soirée" is for the evening.

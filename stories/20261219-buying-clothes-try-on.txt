@@ -1,0 +1,64 @@
+title: French Conversation for Beginners: Buying Clothes and Trying Them On (A1)
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Je peux vous aider ? | Hello! Can I help you?
+> Marinette looks excited
+Marinette: Je cherche une robe pour la fête. | I'm looking for a dress for the party.
+> Camille shows
+Camille: Quelle taille faites-vous ? | What size are you?
+Marinette: Je fais du trente-huit. | I'm a 38.
+Camille: Voici une robe rose. Elle est très jolie. | Here is a pink dress. It's very pretty.
+Marinette: Je peux l'essayer ? | Can I try it on?
+Camille: Bien sûr. La cabine d'essayage est là-bas. | Of course. The fitting room is over there.
+> Marinette changes into a pink dress
+> wait 2
+Adrien: Elle te va très bien ! | It looks great on you!
+> Marinette looks shy
+Marinette: Hmm... elle est un peu longue. | Hmm... it's a bit long.
+Marinette: Vous avez une autre couleur ? | Do you have another color?
+Camille: Oui, nous l'avons en jaune. | Yes, we have it in yellow.
+> Marinette changes into a yellow dress
+> wait 2
+> Marinette cheers
+Marinette: Celle-ci est parfaite ! | This one is perfect!
+> Adrien puts on a navy jacket
+> wait 2
+Adrien: Et moi, je prends cette veste. | And I'll take this jacket.
+Marinette: Elle te va bien. C'est combien ? | It suits you. How much is it?
+Camille: La robe fait quarante euros et la veste soixante. | The dress is forty euros and the jacket sixty.
+Adrien: Cent euros en tout. Je paie par carte. | A hundred euros in total. I'm paying by card.
+> Camille bows
+Camille: Merci, bonne journée ! | Thank you, have a nice day!
+
+[vocab]
+vocab: la robe | the dress | lah ROB
+example: J'aime cette robe. | I like this dress.
+vocab: la veste | the jacket | lah VEST
+example: Je prends cette veste. | I'll take this jacket.
+vocab: essayer | to try on | ay-say-YAY
+example: Je peux essayer ? | Can I try it on?
+vocab: la cabine d'essayage | the fitting room | lah ka-BEEN day-say-AZH
+example: La cabine est là-bas. | The fitting room is over there.
+vocab: elle te va bien | it looks good on you | el tuh va BYAN
+example: Elle te va très bien ! | It looks great on you!
+
+[grammar]
+grammar: Je fais du + size | Use this to say your clothing size
+example: Je fais du trente-huit. | I'm a size 38.
+example: Je fais du M. | I'm a medium.
+grammar: Vous avez une autre couleur ? | Use this to ask for another color
+example: Vous avez une autre couleur ? | Do you have another color?
+example: Vous l'avez en bleu ? | Do you have it in blue?
+
+[quiz]
+quiz: What does "essayer" mean? | to try on | to buy | to pay | A | "Essayer" means to try (on).
+quiz: How do you ask "Do you have another color?" | Vous avez une autre couleur ? | Où est la couleur ? | C'est quelle couleur ? | A | "Autre" means other.
+quiz: What does "Elle te va bien" mean? | It looks good on you | It is expensive | It is too long | A | "Aller bien" means to suit.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

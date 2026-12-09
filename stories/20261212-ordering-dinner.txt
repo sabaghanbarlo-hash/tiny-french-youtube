@@ -1,0 +1,63 @@
+title: French Conversation for Beginners: Ordering Dinner at a Restaurant (A1)
+scene: restaurant
+
+[story]
+@scene restaurant
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonsoir ! Vous avez réservé ? | Good evening! Do you have a reservation?
+Adrien: Oui, au nom de Dupont, pour deux personnes. | Yes, under Dupont, for two people.
+> Camille shows
+Camille: Parfait. Suivez-moi, s'il vous plaît. Voici la carte. | Perfect. Follow me, please. Here is the menu.
+> Marinette looks curious
+Marinette: Qu'est-ce que vous recommandez ? | What do you recommend?
+Camille: Le poulet avec du riz est excellent, et le gâteau au chocolat aussi ! | The chicken with rice is excellent, and the chocolate cake too!
+Marinette: Alors, je prends le poulet avec du riz. | Then I'll have the chicken with rice.
+Adrien: Moi, je voudrais seulement le gâteau au chocolat ! | Me, I'd just like the chocolate cake!
+> Camille laughs
+Camille: Vous voulez du vin ou de l'eau ? | Would you like wine or water?
+Marinette: De l'eau, s'il vous plaît. | Water, please.
+Camille: Très bien. Je vous apporte ça tout de suite. | Very good. I'll bring that right away.
+> Camille exits right
+> Marinette eats rice for 8
+> Adrien eats cake for 8
+Marinette: Mmm, c'est délicieux ! | Mmm, it's delicious!
+Adrien: Le gâteau est incroyable ! | The cake is incredible!
+Marinette: Tu veux goûter mon poulet ? | Do you want to taste my chicken?
+Adrien: Non, merci. J'ai tout mon gâteau ! | No, thanks. I have my whole cake!
+> wait 3
+> Camille enters right
+Adrien: L'addition, s'il vous plaît ! | The check, please!
+Camille: Voilà. Ça fait trente-deux euros. | Here you go. That's thirty-two euros.
+Adrien: Vous acceptez les cartes ? | Do you accept cards?
+> Camille bows
+Camille: Oui, bien sûr. Merci et bonne soirée ! | Yes, of course. Thank you and have a good evening!
+
+[vocab]
+vocab: la carte | the menu | lah KART
+example: Voici la carte. | Here is the menu.
+vocab: réserver | to book | ray-zehr-VAY
+example: J'ai réservé une table. | I booked a table.
+vocab: je prends | I'll have | zhuh PRAHN
+example: Je prends le poulet. | I'll have the chicken.
+vocab: l'addition | the check | la-dee-SYON
+example: L'addition, s'il vous plaît. | The check, please.
+vocab: bonne soirée | have a good evening | bun swah-RAY
+example: Merci, bonne soirée ! | Thanks, have a good evening!
+
+[grammar]
+grammar: Qu'est-ce que vous recommandez ? | Use this to ask for a recommendation
+example: Qu'est-ce que vous recommandez ? | What do you recommend?
+example: Qu'est-ce que vous conseillez ? | What do you suggest?
+grammar: Vous acceptez les cartes ? | Use this to ask if you can pay by card
+example: Vous acceptez les cartes ? | Do you accept cards?
+example: Je peux payer par carte ? | Can I pay by card?
+
+[quiz]
+quiz: What does "l'addition" mean? | the menu | the check | the table | B | "L'addition" is the bill.
+quiz: How do you say "I'll have the chicken"? | Je prends le poulet | Je suis le poulet | Il y a le poulet | A | "Je prends" is used to order.
+quiz: What does "Vous avez réservé ?" mean? | Do you have a reservation? | Are you hungry? | Do you want water? | A | "Réserver" means to book.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

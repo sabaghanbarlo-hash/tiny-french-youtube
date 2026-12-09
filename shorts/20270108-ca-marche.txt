@@ -1,0 +1,19 @@
+title: “Ça marche” vs “D'accord”: Which Sounds More Natural?
+scene: cafe
+
+[story]
+Marinette: On se retrouve à huit heures ? | Shall we meet at eight?
+Adrien: Ça marche ! | Works for me!
+Marinette: Tu peux aussi dire « D'accord ». | You can also say "D'accord".
+Adrien: Quelle est la différence ? | What's the difference?
+Marinette: « D'accord », c'est neutre. « Ça marche », c'est plus décontracté. | "D'accord" is neutral. "Ça marche" is more relaxed.
+Adrien: Ça marche, alors ! | Works for me, then!
+
+[vocab]
+vocab: ça marche | works for me (casual)
+example: Demain, dix heures ? Ça marche ! | Tomorrow, ten o'clock? Works for me!
+vocab: d'accord | okay / agreed
+example: D'accord, à demain. | Okay, see you tomorrow.
+
+[quiz]
+quiz: Which one is more relaxed? | Ça marche | D'accord | Bonjour | A | "Ça marche" is casual.
