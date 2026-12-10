@@ -1,0 +1,89 @@
+1
+00:00:21,645 --> 00:00:26,033
+Bonsoir ! Vous avez réservé ?
+Good evening! Do you have a reservation?
+
+2
+00:00:26,133 --> 00:00:30,593
+Oui, au nom de Dupont, pour deux personnes.
+Yes, under Dupont, for two people.
+
+3
+00:00:31,393 --> 00:00:38,373
+Parfait. Suivez-moi, s'il vous plaît. Voici la carte.
+Perfect. Follow me, please. Here is the menu.
+
+4
+00:00:39,773 --> 00:00:42,769
+Qu'est-ce que vous recommandez ?
+What do you recommend?
+
+5
+00:00:42,869 --> 00:00:48,409
+Le poulet avec du riz est excellent, et le gâteau au chocolat aussi !
+The chicken with rice is excellent, and the chocolate cake too!
+
+6
+00:00:48,509 --> 00:00:52,633
+Alors, je prends le poulet avec du riz.
+Then I'll have the chicken with rice.
+
+7
+00:00:52,733 --> 00:00:57,121
+Moi, je voudrais seulement le gâteau au chocolat !
+Me, I'd just like the chocolate cake!
+
+8
+00:00:58,521 --> 00:01:01,853
+Vous voulez du vin ou de l'eau ?
+Would you like wine or water?
+
+9
+00:01:01,953 --> 00:01:05,021
+De l'eau, s'il vous plaît.
+Water, please.
+
+10
+00:01:05,121 --> 00:01:10,133
+Très bien. Je vous apporte ça tout de suite.
+Very good. I'll bring that right away.
+
+11
+00:01:15,685 --> 00:01:19,041
+Mmm, c'est délicieux !
+Mmm, it's delicious!
+
+12
+00:01:19,141 --> 00:01:22,305
+Le gâteau est incroyable !
+The cake is incredible!
+
+13
+00:01:22,405 --> 00:01:25,305
+Tu veux goûter mon poulet ?
+Do you want to taste my chicken?
+
+14
+00:01:25,405 --> 00:01:30,321
+Non, merci. J'ai tout mon gâteau !
+No, thanks. I have my whole cake!
+
+15
+00:01:37,274 --> 00:01:40,726
+L'addition, s'il vous plaît !
+The check, please!
+
+16
+00:01:40,826 --> 00:01:45,286
+Voilà. Ça fait trente-deux euros.
+Here you go. That's thirty-two euros.
+
+17
+00:01:45,386 --> 00:01:48,358
+Vous acceptez les cartes ?
+Do you accept cards?
+
+18
+00:01:49,958 --> 00:01:55,450
+Oui, bien sûr. Merci et bonne soirée !
+Yes, of course. Thank you and have a good evening!
