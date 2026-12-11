@@ -150,3 +150,9 @@ quiz: Which one means "fun"? | haut | amusant | sucré | B | "Amusant" means fun
 ```
 
 Now wait for my story idea. If it is missing a place, a lesson goal or a length, make a sensible choice instead of asking questions.
+
+NEW SETS & EVENTS (use them so scenes feel like an open-world game, not a flat line):
+- Open with an establishing shot: @scene paris street (a car can drive by: "> a car arrives"), then cut inside with @scene boulangerie.
+- Use the door: "> the door opens", "> the door closes". In a new scene let someone speak first, then do the door and entrances.
+- Stage staff behind the counter (spots counter left / counter / counter right) and customers in front of it (entrance, window, oven).
+- Use extra cast (Colette, Julien, Margaux, Louis) so rooms have 3-4 people, plus phones, bags and bows so everyone has something to do.

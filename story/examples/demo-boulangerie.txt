@@ -1,0 +1,47 @@
+title: Two Baguettes, Please
+episode: 1
+scene: paris street
+
+[story]
+@time day
+> Marinette looks happy
+Marinette: Quelle belle rue ! | What a beautiful street!
+> Adrien looks happy
+> a car arrives
+Adrien: Regarde, une voiture jaune ! | Look, a yellow car!
+Marinette: J'ai faim. Allons à la boulangerie ! | I'm hungry. Let's go to the bakery!
+> both exit left
+@scene boulangerie
+Colette: Bonjour ! Qui est le prochain ? | Hello! Who is next?
+> Colette looks happy
+> the door opens
+> both enter left to entrance
+> the door closes
+> Marinette looks happy
+Marinette: Bonjour, madame ! Je voudrais deux baguettes, s'il vous plaît. | Hello, madam! I would like two baguettes, please.
+> Colette bows
+Colette: Bien sûr ! Voilà. | Of course! Here you go.
+> Julien enters right to oven
+Adrien: Et moi, un croissant, s'il vous plaît. | And for me, a croissant, please.
+> Adrien looks excited
+Julien: Il est tout chaud ! | It's still warm!
+> Adrien nods
+Adrien: Merci beaucoup ! | Thank you very much!
+
+[vocab]
+vocab: une baguette | a baguette | oon ba-GET
+example: Je voudrais une baguette. | I would like a baguette.
+vocab: un croissant | a croissant | uhn krwa-SAHN
+example: Un croissant, s'il vous plaît. | A croissant, please.
+
+[grammar]
+grammar: Je voudrais + noun | Use this to order politely
+example: Je voudrais deux baguettes. | I would like two baguettes.
+example: Je voudrais un café. | I would like a coffee.
+
+[quiz]
+quiz: What does "je voudrais" mean? | I would like | I am hungry | I have | A | "Je voudrais" is a polite way to ask for something.
+quiz: How do you say "a croissant, please"? | Un croissant, s'il vous plaît | Un croissant, merci | Un croissant, bonjour | A | "S'il vous plaît" means please.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

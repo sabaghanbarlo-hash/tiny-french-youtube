@@ -172,3 +172,16 @@ Whatever the characters are doing in the story, the video must **show it**, not 
 
 If a needed action does not exist yet, ask for it to be added instead of leaving it out. Check every new script with Actions > **Check stories (no video)** before it is scheduled.
 
+
+
+## Rich sets (story/sets.py) - shops with depth, doors, cars, a bigger cast
+
+New places, drawn in code with a back layer and a FRONT layer (things characters stand behind):
+`boulangerie` (bakery interior, glass-fronted counter, oven) and `paris street` (Haussmann street, bakery shopfront, road).
+Spots: boulangerie = entrance, window, counter left, counter, counter right, oven, back door. paris street = bakery, lamp, tree, curb.
+
+- Anyone standing between counter left and counter right is hidden below the counter top (behind the counter). Stand outside that range to be in front.
+- Set events (no character name needed): `> the door opens`, `> the door closes` (boulangerie), `> a car arrives`, `> the car leaves` (paris street). `&` runs them with the next direction.
+- Extra cast, off stage until used: Colette (baker), Julien (assistant), Margaux (customer), Louis (older customer).
+- Directions before the first spoken line of a new @scene run in the OLD scene: open the door and enter AFTER someone has spoken in the new scene.
+- Preview without audio/video: python story/preview_frames.py story/examples/demo-boulangerie.txt out --every 2.5  (or run the "Preview story frames" workflow).

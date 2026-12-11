@@ -8,6 +8,7 @@ does not look identical.
 import math, random
 import numpy as np
 from PIL import Image, ImageDraw
+import sets as ST                    # rich layered sets: boulangerie, paris_street (story/sets.py)
 import french_places as FP          # Paris café terrace, Eiffel Tower view, marché
 
 L = None
@@ -17,6 +18,9 @@ def bind(mod):
     global L
     L = mod
     FP.bind(mod)
+    ST.bind(mod)
+    import atmos
+    atmos.OUTDOOR.update(ST.OUTDOOR_NEW)
 
 
 # ------------------------------------------------------------------ palettes, names, spots
@@ -549,6 +553,8 @@ DRAW = {"town": _town, "mountain": _mountain, "river": _river, "train": _train, 
         "apartment": _apartment, "stall": _stall, "sushi": _sushi}
 
 SCENES.update(FP.SCENES); KEYWORDS.update(FP.KEYWORDS); ALIASES.update(FP.ALIASES); LANDMARKS.update(FP.LANDMARKS); DRAW.update(FP.DRAW)
+SCENES.update(ST.SCENES); KEYWORDS.update(ST.KEYWORDS); ALIASES.update(ST.ALIASES); LANDMARKS.update(ST.LANDMARKS)
+RICH = set(ST.BUILD)
 BIRD_SCENES = {"terrace", "eiffel", "market", "park", "sakura", "beach", "town", "mountain", "river", "schoolyard", "shrine"}
 
 
