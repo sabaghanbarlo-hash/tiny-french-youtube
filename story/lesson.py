@@ -41,6 +41,15 @@ CHARS = {
                    long_hair=False, fr=True, trouser=(60, 64, 80), shoe=(60, 50, 44), x=W // 2 - SPRITE_W // 2, extra=True),
     "Camille": dict(voice="fr-FR-DeniseNeural", pitch="+10Hz", hair=(130, 76, 50), skin=(253, 222, 198), top=(156, 196, 170), accent=(110, 160, 130),
                     long_hair=False, fr=True, trouser=(60, 70, 100), shoe=(180, 70, 80), x=W // 2 - SPRITE_W // 2, extra=True),
+    # Boulangerie / street cast (story/sets.py): baker, shop assistant, two customers
+    "Colette": dict(voice="fr-FR-DeniseNeural", pitch="-6Hz", hair=(150, 150, 160), skin=(244, 214, 190), top=(244, 244, 246), accent=(200, 120, 110),
+                    long_hair=False, fr=True, trouser=(70, 74, 92), shoe=(80, 60, 48), x=W // 2 - SPRITE_W // 2, extra=True),
+    "Julien": dict(voice="fr-FR-HenriNeural", pitch="+6Hz", hair=(60, 44, 36), skin=(244, 214, 188), top=(180, 70, 66), accent=(220, 200, 150),
+                   long_hair=False, fr=True, trouser=(54, 60, 80), shoe=(60, 50, 44), x=W // 2 - SPRITE_W // 2, extra=True),
+    "Margaux": dict(voice="fr-FR-DeniseNeural", pitch="+12Hz", hair=(40, 30, 34), skin=(253, 224, 200), top=(236, 196, 120), accent=(200, 90, 100),
+                    long_hair=True, fr=True, trouser=(60, 70, 100), shoe=(150, 60, 70), x=W // 2 - SPRITE_W // 2, extra=True),
+    "Louis": dict(voice="fr-FR-HenriNeural", pitch="-14Hz", hair=(200, 200, 206), skin=(238, 206, 180), top=(96, 120, 100), accent=(150, 130, 100),
+                  long_hair=False, fr=True, trouser=(90, 80, 70), shoe=(70, 56, 46), x=W // 2 - SPRITE_W // 2, extra=True),
 }
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))   # shared modules live in the repo root
 import characters as CH
@@ -200,6 +209,9 @@ def shelves(d, rng, x0, x1, ys, base=(150, 104, 72), books=True):
 
 def make_scene(scene, variant=0):
     """Return (background RGB, foreground table strip RGBA) for a scene, 1920x1080."""
+    if scene in A.SC.RICH:                      # detailed layered sets (story/sets.py): back layer + full-frame front layer
+        _bg, _fg = A.SC.ST.build(scene)
+        return A.SC.variant_grade(_bg, variant), _fg
     sc = SCENES[scene]; rng = random.Random(7 + 31 * variant)
     bg = vgrad(W, H, sc["top"], sc["bot"]); d = ImageDraw.Draw(bg)
     if scene in FP.DRAW:
@@ -769,7 +781,7 @@ class Renderer:
         if seg["kind"] in ("story", "act") and seg["prev_scene"] != name and tt - seg["start"] < 0.5:
             fr = Image.blend(self.scene(seg["prev_scene"])[0], fr, min(1, (tt - seg["start"]) / 0.5))
         A.draw_characters(self, fr, seg, i, tt, who, mouth)
-        fr.paste(fg, (0, FLOOR_Y - 40), fg)
+        fr.paste(fg, (0, 0) if fg.height >= H else (0, FLOOR_Y - 40), fg)
         fr = A.apply_camera(self, fr, seg, tt)          # zoom / pan / close-ups; the subtitle card below stays un-zoomed
         if seg["kind"] == "story":
             ln = seg["line"]
@@ -875,7 +887,7 @@ def thumbnail(R, path):
         if c.get("extra"):
             continue
         s = sprite(nm, 2 if nm == "Marinette" else 1, False); fr.paste(s, (c["x"], CHAR_Y + 70), s)
-    fr.paste(fg, (0, FLOOR_Y - 40), fg)
+    fr.paste(fg, (0, 0) if fg.height >= H else (0, FLOOR_Y - 40), fg)
     d = ImageDraw.Draw(fr, "RGBA"); ep = f"Ep.{R.meta['episode']}" if R.meta.get("episode") else "TINY FRENCH"
     size = 150
     while size > 70 and font(size).getlength(R.meta["title"]) > 1500:
