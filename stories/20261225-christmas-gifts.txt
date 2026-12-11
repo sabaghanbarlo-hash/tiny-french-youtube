@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: Exchanging Christmas Gifts (A1) | Day 15
+scene: apartment
+
+[story]
+@scene apartment
+> Marinette enters left
+& Adrien enters right
+Marinette: Joyeux Noël, Adrien ! Voici ton cadeau. | Merry Christmas, Adrien! Here is your gift. |
+> Marinette shows
+Adrien: Merci ! Je peux l'ouvrir ? | Thanks! Can I open it? |
+Marinette: Bien sûr ! | Of course! |
+Adrien: Oh, une écharpe ! Elle est magnifique ! | Oh, a scarf! It's magnificent! |
+> Adrien puts on a red scarf
+> wait 2
+Marinette: Elle te va très bien. La couleur est parfaite. | It looks great on you. The color is perfect. |
+Adrien: J'ai aussi un cadeau pour toi. | I have a gift for you too. |
+> Adrien shows
+Adrien: Tiens, des gants. | Here, gloves. |
+> Marinette looks happy
+Marinette: Ils sont superbes ! Merci mille fois ! | They're superb! Thanks a thousand times! |
+
+[vocab]
+vocab: un cadeau | a gift | uhn ka-DOH
+example: Voici ton cadeau. | Here is your gift.
+vocab: une écharpe | a scarf | oon ay-SHARP
+example: Une écharpe rouge. | A red scarf.
+vocab: des gants | gloves | day GAHN
+example: Des gants chauds. | Warm gloves.
+vocab: ouvrir | to open | oo-VREER
+example: Tu peux l'ouvrir. | You can open it.
+
+[grammar]
+grammar: Je peux + infinitive ? | Use this to ask permission
+example: Je peux ouvrir ? | Can I open it?
+
+[quiz]
+quiz: What does "un cadeau" mean? | a gift | a card | a tree | A | "Cadeau" is gift.
+quiz: What does "des gants" mean? | gloves | hats | shoes | A | "Gants" are gloves.
+quiz: How do you ask "Can I open it?" | Je peux l'ouvrir ? | Je suis ouvrir ? | Il ouvre ? | A | "Je peux" asks permission.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

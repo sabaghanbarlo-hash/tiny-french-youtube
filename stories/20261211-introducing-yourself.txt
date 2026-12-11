@@ -1,0 +1,44 @@
+title: French Conversation for Beginners: Introducing Yourself (A1) | Day 1
+scene: cafe
+
+[story]
+@scene cafe
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Vous êtes nouveaux ici ? | Hello! Are you new here? |
+Marinette: Oui, nous venons d'arriver. Je m'appelle Marinette. | Yes, we just arrived. My name is Marinette. |
+Adrien: Et moi, c'est Adrien. Enchanté ! | And I'm Adrien. Nice to meet you! |
+Camille: Enchantée ! Moi, c'est Camille. Vous êtes d'où ? | Nice to meet you! I'm Camille. Where are you from? |
+Marinette: Nous sommes de Paris, mais nous habitons maintenant ici. | We're from Paris, but we now live here. |
+Camille: Et qu'est-ce que vous faites dans la vie ? | And what do you do for a living? |
+Adrien: Je suis étudiant. Marinette est designer. | I'm a student. Marinette is a designer. |
+> Camille laughs
+Camille: Quel beau métier ! Vous voulez un café ? | What a nice job! Would you like a coffee? |
+> Marinette holds a mug
+> Adrien holds a mug
+> Marinette drinks
+> Adrien drinks
+Marinette: Avec plaisir, merci ! | With pleasure, thank you! |
+
+[vocab]
+vocab: je m'appelle | my name is | zhuh ma-PEL
+example: Je m'appelle Marinette. | My name is Marinette.
+vocab: enchanté(e) | nice to meet you | ahn-shahn-TAY
+example: Enchantée ! | Nice to meet you!
+vocab: je suis étudiant | I'm a student | zhuh swee zay-too-DYAHN
+example: Je suis étudiant. | I'm a student.
+vocab: vous êtes d'où ? | where are you from? | voo zet DOO
+example: Vous êtes d'où ? | Where are you from?
+
+[grammar]
+grammar: Je suis + job | Use this to say your job
+example: Je suis designer. | I'm a designer.
+
+[quiz]
+quiz: How do you say "My name is Marinette"? | Je m'appelle Marinette | Je suis Marinette nom | Mon nom est appelle | A | "Je m'appelle" introduces your name.
+quiz: What does "Vous êtes d'où ?" mean? | Where are you from? | What's your name? | How old are you? | A | "D'où" means from where.
+quiz: What does "enchanté" mean? | nice to meet you | goodbye | thank you | A | It's said when you meet someone.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

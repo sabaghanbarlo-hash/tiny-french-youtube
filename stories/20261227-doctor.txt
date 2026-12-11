@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: At the Doctor (A1) | Day 17
+scene: hospital
+
+[story]
+@scene hospital
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour, asseyez-vous. Qu'est-ce qui ne va pas ? | Hello, sit down. What's wrong? |
+> Adrien looks sad
+Adrien: J'ai mal à la gorge et j'ai de la fièvre. | I have a sore throat and a fever. |
+Camille: Depuis quand ? | Since when? |
+Adrien: Depuis deux jours. | For two days. |
+> Camille thinks
+Camille: Ouvrez la bouche, s'il vous plaît. Dites « ah ». | Open your mouth, please. Say "ah". |
+Adrien: Ahhh... | Ahhh... |
+Camille: Vous avez une angine. Je vous prescris des médicaments. | You have a throat infection. I'm prescribing medicine. |
+> Camille shows
+Camille: Prenez-les trois fois par jour et buvez beaucoup d'eau. | Take them three times a day and drink a lot of water. |
+Marinette: Merci, docteur. | Thank you, doctor. |
+
+[vocab]
+vocab: la gorge | the throat | lah GORZH
+example: J'ai mal à la gorge. | I have a sore throat.
+vocab: la fièvre | the fever | lah FYEH-vruh
+example: J'ai de la fièvre. | I have a fever.
+vocab: depuis quand ? | since when? | duh-PWEE KAHN
+example: Depuis quand ? | Since when?
+vocab: trois fois par jour | three times a day | trwah fwah par ZHOOR
+example: Trois fois par jour. | Three times a day.
+
+[grammar]
+grammar: J'ai mal à + body part | Use this to say what hurts
+example: J'ai mal à la tête. | I have a headache.
+
+[quiz]
+quiz: What does "la fièvre" mean? | the fever | the cough | the pain | A | "Fièvre" is fever.
+quiz: What does "depuis quand ?" mean? | since when? | where? | why? | A | "Depuis" is since.
+quiz: How do you say "I have a sore throat"? | J'ai mal à la gorge | Je suis gorge | J'ai gorge mal | A | "Avoir mal à".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

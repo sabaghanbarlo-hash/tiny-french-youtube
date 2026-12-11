@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: Taking a Taxi (A1) | Day 11
+scene: street
+
+[story]
+@scene street
+> Marinette enters left
+& Adrien enters right
+> Bernard enters right
+Bernard: Bonjour ! Vous allez où ? | Hello! Where are you going? |
+Adrien: À la gare de Lyon, s'il vous plaît. | To Gare de Lyon, please. |
+Bernard: D'accord. Vous avez des valises ? | Okay. Do you have suitcases? |
+Marinette: Oui, deux grandes valises. | Yes, two big suitcases. |
+Bernard: Pas de problème, je les mets dans le coffre. | No problem, I'll put them in the trunk. |
+Adrien: Combien de temps pour y aller ? | How long to get there? |
+Bernard: Vingt minutes, s'il n'y a pas de circulation. | Twenty minutes, if there's no traffic. |
+Marinette: Notre train part dans une heure. On a le temps ! | Our train leaves in an hour. We have time! |
+> Bernard nods
+Bernard: Voilà, nous sommes arrivés. Ça fait vingt-cinq euros. | Here we are. That's twenty-five euros. |
+> Adrien shows
+Adrien: Tenez, gardez la monnaie. | Here, keep the change. |
+
+[vocab]
+vocab: une valise | a suitcase | oon va-LEEZ
+example: Deux valises. | Two suitcases.
+vocab: la circulation | traffic | lah seer-kew-la-SYON
+example: Il y a beaucoup de circulation. | There's a lot of traffic.
+vocab: arriver | to arrive | a-ree-VAY
+example: Nous sommes arrivés. | We have arrived.
+vocab: garder la monnaie | to keep the change | gar-DAY lah moh-NAY
+example: Gardez la monnaie. | Keep the change.
+
+[grammar]
+grammar: Vous allez où ? | Use this to ask where someone is going
+example: Vous allez où ? | Where are you going?
+
+[quiz]
+quiz: What does "une valise" mean? | a suitcase | a ticket | a taxi | A | "Valise" is suitcase.
+quiz: What does "la circulation" mean? | traffic | the road | the station | A | "Circulation" is traffic.
+quiz: What does "Gardez la monnaie" mean? | Keep the change | Give me change | Pay now | A | "Garder" is keep.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

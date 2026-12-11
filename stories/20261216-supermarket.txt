@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: Shopping at the Supermarket (A1) | Day 6
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+> Marinette holds a bag
+& Adrien enters right
+Marinette: Alors, de quoi avons-nous besoin pour ce soir ? | So, what do we need for tonight? |
+Adrien: Du pain, du fromage, du lait et des œufs. | Bread, cheese, milk and eggs. |
+> Camille enters right
+Marinette: Excusez-moi, où est le rayon des produits laitiers ? | Excuse me, where is the dairy aisle? |
+Camille: Au fond du magasin, à gauche. | At the back of the store, on the left. |
+Adrien: Et le pain, c'est où ? | And the bread, where is it? |
+Camille: Le pain est à l'entrée, à côté des caisses. | The bread is at the entrance, next to the checkouts. |
+> Camille points right
+Marinette: Merci ! Il y a une promotion sur le fromage ? | Thanks! Is there a promotion on the cheese? |
+Camille: Oui, deux fromages pour le prix d'un. | Yes, two cheeses for the price of one. |
+> Marinette cheers
+Marinette: Génial ! On en prend deux. | Great! We'll take two. |
+
+[vocab]
+vocab: le rayon | the aisle / section | luh ray-YON
+example: Où est le rayon pain ? | Where is the bread section?
+vocab: le fromage | the cheese | luh froh-MAHZH
+example: Un fromage français. | A French cheese.
+vocab: la caisse | the checkout | lah KES
+example: La caisse est là-bas. | The checkout is over there.
+vocab: une promotion | a special offer | oon pro-mo-SYON
+example: C'est en promotion. | It's on sale.
+
+[grammar]
+grammar: Où est + noun ? | Use this to ask where something is
+example: Où est le pain ? | Where is the bread?
+
+[quiz]
+quiz: What does "la caisse" mean? | the checkout | the entrance | the cheese | A | "Caisse" is the cash register.
+quiz: How do you ask where the bread is? | Où est le pain ? | Qui est le pain ? | Quand est le pain ? | A | "Où" means where.
+quiz: What does "une promotion" mean? | a special offer | a problem | a bag | A | "Promotion" is a sale.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: At the Post Office (A1) | Day 7
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+> Marinette holds a box
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour, je peux vous aider ? | Hello, can I help you? |
+Marinette: Oui, je voudrais envoyer ce colis aux États-Unis. | Yes, I'd like to send this package to the United States. |
+Camille: Très bien. Il pèse deux kilos. Vous voulez l'envoyer en urgent ? | Very well. It weighs two kilos. Do you want to send it express? |
+Marinette: Combien de temps ça prend en urgent ? | How long does express take? |
+Camille: Quatre jours. En normal, dix jours. | Four days. Normal takes ten days. |
+Adrien: Pour Noël, il vaut mieux l'envoyer en urgent. | For Christmas, it's better to send it express. |
+Marinette: Alors en urgent, s'il vous plaît. Ça coûte combien ? | Then express, please. How much is it? |
+Camille: Trente-cinq euros. Vous voulez aussi des timbres pour vos cartes ? | Thirty-five euros. Do you also want stamps for your cards? |
+Marinette: Oui, cinq timbres, s'il vous plaît. | Yes, five stamps, please. |
+> Camille shows
+Camille: Voilà. Joyeux Noël ! | Here you go. Merry Christmas! |
+
+[vocab]
+vocab: un colis | a package | uhn ko-LEE
+example: J'envoie un colis. | I'm sending a package.
+vocab: envoyer | to send | ahn-vwa-YAY
+example: Je voudrais envoyer une lettre. | I'd like to send a letter.
+vocab: un timbre | a stamp | uhn TAN-bruh
+example: Cinq timbres, s'il vous plaît. | Five stamps, please.
+vocab: en urgent | express | ahn ur-ZHAHN
+example: En urgent, s'il vous plaît. | Express, please.
+
+[grammar]
+grammar: Je voudrais + infinitive | Use this to say what you would like to do
+example: Je voudrais envoyer ce colis. | I'd like to send this package.
+
+[quiz]
+quiz: What does "un timbre" mean? | a stamp | a letter | a box | A | "Timbre" is stamp.
+quiz: How do you say "I'd like to send this package"? | Je voudrais envoyer ce colis | Je suis envoyer colis | Il y a ce colis | A | "Je voudrais" + verb.
+quiz: What does "en urgent" mean? | express | free | slow | A | "Urgent" means fast.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

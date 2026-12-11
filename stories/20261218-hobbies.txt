@@ -1,0 +1,40 @@
+title: French Conversation for Beginners: Talking About Your Hobbies (A1) | Day 8
+scene: park
+
+[story]
+@scene park
+> Marinette enters left
+& Adrien enters right
+> Bernard enters left
+Bernard: Bonjour les jeunes ! Qu'est-ce que vous faites de beau ? | Hello, young ones! What are you up to? |
+Marinette: Nous nous promenons. J'adore marcher dans le parc. | We're taking a walk. I love walking in the park. |
+Bernard: Moi aussi ! Quels sont vos loisirs ? | Me too! What are your hobbies? |
+Adrien: J'aime jouer de la guitare et faire du sport. | I like playing the guitar and doing sports. |
+Marinette: Moi, je préfère lire et dessiner. | Me, I prefer reading and drawing. |
+Bernard: Très bien ! Moi, je fais du vélo tous les dimanches. | Very good! I ride my bike every Sunday. |
+Adrien: Vous roulez longtemps ? | Do you ride for long? |
+Bernard: Deux heures, par tous les temps ! | Two hours, in any weather! |
+> Bernard laughs
+Marinette: Quelle énergie ! | What energy! |
+
+[vocab]
+vocab: les loisirs | hobbies | lay lwa-ZEER
+example: Quels sont vos loisirs ? | What are your hobbies?
+vocab: jouer de la guitare | to play the guitar | zhoo-AY duh lah gee-TAR
+example: J'aime jouer de la guitare. | I like playing the guitar.
+vocab: faire du vélo | to ride a bike | fair dew vay-LOH
+example: Je fais du vélo. | I ride a bike.
+vocab: tous les dimanches | every Sunday | too lay dee-MAHNSH
+example: Je marche tous les dimanches. | I walk every Sunday.
+
+[grammar]
+grammar: J'aime + infinitive | Use this to say what you like doing
+example: J'aime lire. | I like reading.
+
+[quiz]
+quiz: What does "les loisirs" mean? | hobbies | weekends | friends | A | "Loisirs" is free-time activities.
+quiz: How do you say "I like reading"? | J'aime lire | Je suis lire | Il lit | A | "J'aime" + infinitive.
+quiz: What does "faire du vélo" mean? | to ride a bike | to cook | to swim | A | "Vélo" is bike.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

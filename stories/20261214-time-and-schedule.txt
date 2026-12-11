@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: Telling the Time and Your Schedule (A1) | Day 4
+scene: cafe
+
+[story]
+@scene cafe
+> Marinette enters left
+& Adrien enters right
+Marinette: Adrien, quelle heure est-il ? | Adrien, what time is it? |
+Adrien: Il est dix heures et demie. | It's ten thirty. |
+Marinette: Oh là là, mon cours commence à onze heures ! | Oh dear, my class starts at eleven! |
+Adrien: Tu as le temps. Il est seulement dix heures et demie. | You have time. It's only ten thirty. |
+Marinette: Et toi, tu travailles à quelle heure ? | And you, what time do you work? |
+Adrien: Je travaille à treize heures, jusqu'à dix-sept heures. | I work at one p.m., until five p.m. |
+> Marinette holds a mug
+> Adrien holds a mug
+> Marinette drinks
+> Adrien drinks
+Marinette: Alors, on se retrouve ce soir à dix-neuf heures ? | So, shall we meet tonight at seven? |
+Adrien: D'accord ! Au restaurant à côté de la gare. | Okay! At the restaurant next to the station. |
+Marinette: Parfait, à ce soir ! | Perfect, see you tonight! |
+
+[vocab]
+vocab: quelle heure est-il ? | what time is it? | kel UR eh-TEEL
+example: Quelle heure est-il ? | What time is it?
+vocab: et demie | half past | ay duh-MEE
+example: Il est dix heures et demie. | It's half past ten.
+vocab: commencer | to start | ko-mahn-SAY
+example: Le cours commence à onze heures. | Class starts at eleven.
+vocab: à ce soir | see you tonight | ah suh SWAR
+example: À ce soir ! | See you tonight!
+
+[grammar]
+grammar: Il est + heure | Use this to tell the time
+example: Il est midi. | It's noon.
+
+[quiz]
+quiz: How do you ask the time? | Quelle heure est-il ? | Où est l'heure ? | Qui est l'heure ? | A | "Quelle heure est-il ?".
+quiz: What does "et demie" mean? | half past | quarter past | o'clock | A | "Demie" is half.
+quiz: What does "à ce soir" mean? | see you tonight | good morning | good night | A | "Soir" is evening.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

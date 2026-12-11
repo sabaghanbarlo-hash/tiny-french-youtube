@@ -1,0 +1,40 @@
+title: French Conversation for Beginners: Preparing Christmas Dinner (A1) | Day 13
+scene: kitchen
+
+[story]
+@scene kitchen
+> Marinette enters left
+& Adrien enters right
+Marinette: Demain, c'est le réveillon de Noël ! On prépare le dîner ? | Tomorrow is Christmas Eve! Shall we prepare dinner? |
+Adrien: Oui ! Qu'est-ce qu'on mange ? | Yes! What do we eat? |
+Marinette: Une soupe de potiron, un poulet rôti et une bûche de Noël. | A pumpkin soup, a roast chicken and a Yule log. |
+> Marinette chops carrots for 6
+Marinette: D'abord, je coupe les légumes. | First, I cut the vegetables. |
+Adrien: Moi, je fais la soupe. | I'll make the soup. |
+> Adrien stirs the soup for 6
+Adrien: Elle sent bon ! | It smells good! |
+Marinette: Il faut ajouter un peu de sel. | We need to add a bit of salt. |
+> Adrien looks happy
+Adrien: Voilà ! Et pour le dessert, j'achète la bûche. | There! And for dessert, I'll buy the Yule log. |
+
+[vocab]
+vocab: le réveillon | Christmas Eve dinner | luh ray-vay-YON
+example: Le réveillon est demain. | The Christmas Eve dinner is tomorrow.
+vocab: la soupe de potiron | pumpkin soup | lah soop duh po-tee-RON
+example: Une soupe de potiron. | A pumpkin soup.
+vocab: la bûche de Noël | Yule log cake | lah BUSH duh no-EL
+example: La bûche est au chocolat. | The Yule log is chocolate.
+vocab: ajouter | to add | a-zhoo-TAY
+example: Ajoute du sel. | Add salt.
+
+[grammar]
+grammar: On + verb | Use this for "we" in everyday French
+example: On prépare le dîner. | We're preparing dinner.
+
+[quiz]
+quiz: What does "le réveillon" mean? | Christmas Eve dinner | breakfast | a gift | A | "Réveillon" is the festive dinner.
+quiz: What does "ajouter" mean? | to add | to cut | to taste | A | "Ajouter" is add.
+quiz: How do you say "we are preparing dinner"? | On prépare le dîner | On est dîner | Il prépare dîner | A | "On" means we.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: Christmas Eve Dinner With Friends (A1) | Day 14
+scene: apartment
+
+[story]
+@scene apartment
+> Marinette enters left
+& Adrien enters right
+> Bernard enters right
+> Bernard holds a cake
+Bernard: Joyeux Noël ! Je vous ai apporté une bûche. | Merry Christmas! I brought you a Yule log. |
+Marinette: Oh, merci Bernard ! Entrez, installez-vous. | Oh, thank you Bernard! Come in, make yourself at home. |
+Adrien: Voulez-vous une boisson ? Du jus d'orange ou du vin chaud ? | Would you like a drink? Orange juice or mulled wine? |
+Bernard: Un vin chaud, avec plaisir. | A mulled wine, with pleasure. |
+> Bernard holds a mug
+> Bernard drinks
+Bernard: Mmm, c'est délicieux ! | Mmm, it's delicious! |
+Marinette: À table ! Le dîner est prêt. | Come to the table! Dinner is ready. |
+> Adrien eats cake for 8
+Adrien: La bûche est incroyable ! Merci encore ! | The Yule log is amazing! Thanks again! |
+Bernard: Joyeux Noël à tous ! | Merry Christmas, everyone! |
+
+[vocab]
+vocab: joyeux Noël | Merry Christmas | zhwa-YUH no-EL
+example: Joyeux Noël ! | Merry Christmas!
+vocab: installez-vous | make yourself at home | an-sta-lay VOO
+example: Entrez, installez-vous. | Come in, sit down.
+vocab: à table | dinner is ready | ah TABL
+example: À table ! | Come and eat!
+vocab: le vin chaud | mulled wine | luh van SHOH
+example: Un vin chaud. | A mulled wine.
+
+[grammar]
+grammar: Je vous ai apporté + noun | Use this to say what you brought
+example: Je vous ai apporté un gâteau. | I brought you a cake.
+
+[quiz]
+quiz: What does "à table" mean? | dinner is ready | goodbye | thank you | A | It's a call to eat.
+quiz: What does "joyeux Noël" mean? | Merry Christmas | Happy New Year | Good night | A | "Joyeux" is merry.
+quiz: What does "installez-vous" mean? | make yourself at home | go away | wait here | A | "S'installer" is to settle in.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

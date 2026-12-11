@@ -1,0 +1,41 @@
+title: French Conversation for Beginners: Talking About the Weather (A1) | Day 10
+scene: busstop
+
+[story]
+@scene busstop
+> Marinette enters left
+& Adrien enters right
+Marinette: Brr ! Il fait très froid aujourd'hui ! | Brr! It's very cold today! |
+Adrien: Oui, il fait zéro degré. | Yes, it's zero degrees. |
+Marinette: La météo annonce de la neige pour demain. | The forecast says snow for tomorrow. |
+Adrien: Vraiment ? J'adore la neige ! | Really? I love snow! |
+> Marinette holds a mug
+> Marinette drinks
+Marinette: Un chocolat chaud, ça réchauffe ! | A hot chocolate warms you up! |
+> Adrien puts on a blue coat
+> wait 2
+Marinette: Beau manteau ! Il est chaud ? | Nice coat! Is it warm? |
+Adrien: Très chaud. Je l'ai acheté hier. | Very warm. I bought it yesterday. |
+Marinette: Regarde, le bus arrive ! | Look, the bus is coming! |
+
+[vocab]
+vocab: il fait froid | it's cold | eel fay FRWAH
+example: Il fait froid ce matin. | It's cold this morning.
+vocab: la neige | the snow | lah NEZH
+example: La neige tombe. | The snow is falling.
+vocab: la météo | the weather forecast | lah may-tay-OH
+example: La météo annonce de la pluie. | The forecast says rain.
+vocab: un manteau | a coat | uhn mahn-TOH
+example: Un manteau chaud. | A warm coat.
+
+[grammar]
+grammar: Il fait + adjective | Use this to describe the weather
+example: Il fait chaud. | It's hot.
+
+[quiz]
+quiz: What does "il fait froid" mean? | it's cold | it's hot | it's raining | A | "Froid" is cold.
+quiz: What does "la météo" mean? | the weather forecast | the news | the snow | A | "Météo" is weather forecast.
+quiz: What does "un manteau" mean? | a coat | a hat | a bag | A | "Manteau" is coat.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

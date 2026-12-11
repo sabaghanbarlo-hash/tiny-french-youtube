@@ -1,0 +1,44 @@
+title: French Conversation for Beginners: Checking Into a Hotel (A1) | Day 3
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour, bienvenue à l'hôtel ! Vous avez une réservation ? | Hello, welcome to the hotel! Do you have a reservation? |
+Adrien: Oui, au nom de Martin, pour deux nuits. | Yes, under Martin, for two nights. |
+> Camille thinks
+Camille: Oui, une chambre double avec salle de bain. C'est bien ça ? | Yes, a double room with a bathroom. Is that right? |
+Marinette: Oui, c'est ça. | Yes, that's right. |
+Camille: Voici votre clé. Vous êtes à la chambre douze, au deuxième étage. | Here is your key. You're in room twelve, on the second floor. |
+> Camille shows
+Adrien: Le petit-déjeuner est à quelle heure ? | What time is breakfast? |
+Camille: De sept heures à dix heures, au rez-de-chaussée. | From seven to ten, on the ground floor. |
+Marinette: Il y a un ascenseur ? | Is there an elevator? |
+Camille: Oui, à droite, derrière la réception. | Yes, on the right, behind the reception. |
+> Marinette bows
+Marinette: Merci beaucoup, madame ! | Thank you very much, ma'am! |
+Camille: Bon séjour ! | Enjoy your stay! |
+
+[vocab]
+vocab: une réservation | a reservation | oon ray-zehr-va-SYON
+example: J'ai une réservation. | I have a reservation.
+vocab: une chambre | a room | oon SHAHN-bruh
+example: Une chambre double. | A double room.
+vocab: la clé | the key | lah KLAY
+example: Voici votre clé. | Here is your key.
+vocab: le petit-déjeuner | breakfast | luh puh-tee day-zhuh-NAY
+example: Le petit-déjeuner est inclus. | Breakfast is included.
+
+[grammar]
+grammar: À quelle heure est + noun ? | Use this to ask when something is
+example: À quelle heure est le petit-déjeuner ? | What time is breakfast?
+
+[quiz]
+quiz: What does "une clé" mean? | a key | a room | a floor | A | "Clé" is key.
+quiz: How do you ask when breakfast is? | Le petit-déjeuner est à quelle heure ? | Où est le petit-déjeuner ? | Qui est le petit-déjeuner ? | A | "À quelle heure" asks about time.
+quiz: What does "Bon séjour !" mean? | Enjoy your stay! | Good morning! | See you! | A | "Séjour" is stay.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
