@@ -1,0 +1,54 @@
+1
+00:00:22,125 --> 00:00:28,361
+Bonjour, bienvenue à l'hôtel ! Vous avez une réservation ?
+Hello, welcome to the hotel! Do you have a reservation?
+
+2
+00:00:28,461 --> 00:00:32,633
+Oui, au nom de Martin, pour deux nuits.
+Yes, under Martin, for two nights.
+
+3
+00:00:33,433 --> 00:00:39,597
+Oui, une chambre double avec salle de bain. C'est bien ça ?
+Yes, a double room with a bathroom. Is that right?
+
+4
+00:00:39,697 --> 00:00:42,429
+Oui, c'est ça.
+Yes, that's right.
+
+5
+00:00:42,529 --> 00:00:49,149
+Voici votre clé. Vous êtes à la chambre douze, au deuxième étage.
+Here is your key. You're in room twelve, on the second floor.
+
+6
+00:00:49,949 --> 00:00:53,425
+Le petit-déjeuner est à quelle heure ?
+What time is breakfast?
+
+7
+00:00:53,525 --> 00:00:57,577
+De sept heures à dix heures, au rez-de-chaussée.
+From seven to ten, on the ground floor.
+
+8
+00:00:57,677 --> 00:01:00,625
+Il y a un ascenseur ?
+Is there an elevator?
+
+9
+00:01:00,725 --> 00:01:05,113
+Oui, à droite, derrière la réception.
+Yes, on the right, behind the reception.
+
+10
+00:01:06,713 --> 00:01:10,165
+Merci beaucoup, madame !
+Thank you very much, ma'am!
+
+11
+00:01:10,265 --> 00:01:12,709
+Bon séjour !
+Enjoy your stay!
