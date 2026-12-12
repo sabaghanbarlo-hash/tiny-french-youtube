@@ -1,0 +1,48 @@
+title: The Morning Train to School
+episode: 3
+scene: train car
+
+[story]
+@time day
+> Marinette looks happy
+Marinette: Bonjour, Adrien ! | Good morning, Adrien!
+> Adrien looks happy
+Adrien: Bonjour ! Il fait beau aujourd'hui. | Hello! The weather is nice today.
+> Marinette holds a book
+Marinette: Nous avons un contrôle ce matin. | We have a test this morning.
+> Adrien looks surprised
+Adrien: Quoi ? C'est vrai ? | What? Is that true?
+> the train stops
+> the door opens
+Marinette: On est arrivés ! Dépêchons-nous. | We're here! Let's hurry.
+> both exit right
+@scene school room
+Louis: Bonjour, tout le monde. | Good morning, everyone.
+> Louis looks happy
+> the door opens
+> both enter left to entrance
+> the door closes
+> Adrien bows
+Adrien: Bonjour, monsieur. | Good morning, sir.
+> Louis nods
+Louis: Le contrôle est demain. | The test is tomorrow.
+> Marinette looks happy
+Marinette: Quel soulagement ! | What a relief!
+
+[vocab]
+vocab: un train | a train | uhn tran
+example: Je prends le train. | I take the train.
+vocab: un contrôle | a test | uhn kon-TROHL
+example: Nous avons un contrôle demain. | We have a test tomorrow.
+
+[grammar]
+grammar: Nous avons + noun | Use this to say what "we have"
+example: Nous avons un contrôle. | We have a test.
+example: Nous avons un cours. | We have a class.
+
+[quiz]
+quiz: What does "un contrôle" mean? | a test | a train | a teacher | A | "Un contrôle" is a test at school.
+quiz: How do you say "We have a class"? | Nous avons un cours | Nous sommes un cours | Nous allons un cours | A | "Nous avons" means "we have".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
