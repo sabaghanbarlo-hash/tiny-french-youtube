@@ -1,0 +1,40 @@
+title: French Conversation for Beginners: Describing Your Family (A1) | Day 30
+scene: apartment
+
+[story]
+@scene apartment
+> Marinette enters left
+> Marinette holds a phone
+& Adrien enters right
+> Bernard enters right
+Bernard: Marinette, vous avez une photo de votre famille ? | Marinette, do you have a photo of your family? |
+Marinette: Oui, regardez. Voici ma mère, mon père et ma petite sœur. | Yes, look. Here are my mother, my father and my little sister. |
+Bernard: Comment s'appelle votre sœur ? | What's your sister's name? |
+Marinette: Elle s'appelle Sophie. Elle a douze ans. | Her name is Sophie. She's twelve. |
+Adrien: Moi, j'ai un grand frère. Il travaille à Lyon. | Me, I have an older brother. He works in Lyon. |
+Bernard: Et vos grands-parents ? | And your grandparents? |
+Marinette: Ils habitent en Bretagne. Nous les voyons à Noël. | They live in Brittany. We see them at Christmas. |
+> Bernard laughs
+Bernard: Vous avez une belle famille ! | You have a lovely family! |
+
+[vocab]
+vocab: la famille | the family | lah fa-MEEY
+example: Ma famille est grande. | My family is big.
+vocab: ma petite sœur | my little sister | mah puh-TEET SUR
+example: J'ai une petite sœur. | I have a little sister.
+vocab: un grand frère | an older brother | uhn grahn FRAIR
+example: Mon grand frère travaille. | My older brother works.
+vocab: les grands-parents | grandparents | lay grahn-pa-RAHN
+example: Mes grands-parents habitent ici. | My grandparents live here.
+
+[grammar]
+grammar: J'ai + number + ans | Use this to say your age
+example: J'ai vingt ans. | I'm twenty.
+
+[quiz]
+quiz: What does "les grands-parents" mean? | grandparents | cousins | uncles | A | "Grands-parents".
+quiz: How do you say "She is twelve"? | Elle a douze ans | Elle est douze ans | Elle fait ans douze | A | You "have" years.
+quiz: What does "un grand frère" mean? | an older brother | a little sister | a father | A | "Grand frère".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

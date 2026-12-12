@@ -1,0 +1,39 @@
+title: French Conversation for Beginners: Moving Into a New Apartment (A1) | Day 24
+scene: apartment
+
+[story]
+@scene apartment
+> Marinette enters left
+> Marinette holds a box
+& Adrien enters right
+Adrien: Voilà, nous avons enfin déménagé ! | There, we've finally moved! |
+Marinette: Où est-ce que je pose ce carton ? | Where should I put this box? |
+Adrien: Dans la chambre, à côté du lit. | In the bedroom, next to the bed. |
+> Marinette shows
+Marinette: Et le canapé, on le met devant la fenêtre ? | And the sofa, do we put it in front of the window? |
+Adrien: Oui, c'est mieux. Il y a plus de lumière. | Yes, it's better. There's more light. |
+Marinette: La cuisine est petite, mais elle est jolie. | The kitchen is small, but it's pretty. |
+Adrien: Elle est parfaite pour nous deux. | It's perfect for the two of us. |
+Marinette: C'est un bon début d'année ! | It's a good start to the year! |
+
+[vocab]
+vocab: déménager | to move house | day-may-na-ZHAY
+example: Nous avons déménagé. | We moved.
+vocab: un carton | a box | uhn kar-TON
+example: Un carton lourd. | A heavy box.
+vocab: la fenêtre | the window | lah fuh-NETR
+example: Devant la fenêtre. | In front of the window.
+vocab: le canapé | the sofa | luh ka-na-PAY
+example: Un canapé bleu. | A blue sofa.
+
+[grammar]
+grammar: Où est-ce que + subject + verb ? | Use this to ask where to do something
+example: Où est-ce que je pose ça ? | Where do I put this?
+
+[quiz]
+quiz: What does "déménager" mean? | to move house | to clean | to cook | A | "Déménager" is move.
+quiz: What does "un carton" mean? | a box | a chair | a lamp | A | "Carton" is box.
+quiz: What does "devant" mean? | in front of | behind | next to | A | "Devant" is in front.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

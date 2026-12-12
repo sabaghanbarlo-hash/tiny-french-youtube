@@ -1,0 +1,41 @@
+title: French Conversation for Beginners: At the Hair Salon (A1) | Day 29
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Vous avez rendez-vous ? | Hello! Do you have an appointment? |
+Marinette: Oui, à quatorze heures, au nom de Martin. | Yes, at two p.m., under Martin. |
+Camille: Parfait. Que voulez-vous faire aujourd'hui ? | Perfect. What would you like to do today? |
+Marinette: Je voudrais une coupe, mais pas trop courte. | I'd like a cut, but not too short. |
+Camille: D'accord, juste les pointes ? | Okay, just the ends? |
+Marinette: Oui, juste cinq centimètres. | Yes, just five centimeters. |
+> Camille shows
+Camille: Voilà, c'est fini. Ça vous plaît ? | There, it's done. Do you like it? |
+> Marinette looks happy
+Marinette: Oui, c'est parfait ! Merci ! | Yes, it's perfect! Thank you! |
+Adrien: Tu es très belle ! | You look beautiful! |
+
+[vocab]
+vocab: un rendez-vous | an appointment | uhn rahn-day-VOO
+example: J'ai rendez-vous à quatorze heures. | I have an appointment at two.
+vocab: une coupe | a haircut | oon KOOP
+example: Je voudrais une coupe. | I'd like a haircut.
+vocab: les pointes | the ends (of hair) | lay PWANT
+example: Juste les pointes. | Just the ends.
+vocab: trop court | too short | troh KOOR
+example: Pas trop court. | Not too short.
+
+[grammar]
+grammar: Pas trop + adjective | Use this to say "not too ..."
+example: Pas trop court. | Not too short.
+
+[quiz]
+quiz: What does "une coupe" mean? | a haircut | a coat | a cup | A | "Coupe" is a cut.
+quiz: What does "pas trop court" mean? | not too short | very short | too long | A | "Trop" is too.
+quiz: What does "rendez-vous" mean? | appointment | taxi | dinner | A | It's an appointment.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

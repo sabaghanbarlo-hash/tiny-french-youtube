@@ -1,0 +1,40 @@
+title: French Conversation for Beginners: Back to Work: Chatting With Colleagues (A1) | Day 25
+scene: cafe
+
+[story]
+@scene cafe
+> Marinette enters left
+& Adrien enters right
+Adrien: Bonjour Marinette ! Bonne année ! Tu as passé de bonnes vacances ? | Hello Marinette! Happy New Year! Did you have a good vacation? |
+Marinette: Oui, très bonnes, merci. J'étais chez mes parents. | Yes, very good, thanks. I was at my parents'. |
+Adrien: Moi, je suis resté à la maison. Je me suis bien reposé. | I stayed home. I rested well. |
+> Marinette holds a mug
+> Adrien holds a mug
+> Marinette drinks
+> Adrien drinks
+Marinette: Et maintenant, c'est la reprise. Qu'est-ce qu'on a aujourd'hui ? | And now it's back to work. What do we have today? |
+Adrien: Une réunion à quatorze heures. | A meeting at two p.m. |
+Marinette: Ah oui ! J'ai préparé les documents. | Ah yes! I prepared the documents. |
+Adrien: Alors, bon courage pour cette première journée ! | Then, good luck for this first day! |
+
+[vocab]
+vocab: les vacances | the holidays | lay va-KAHNS
+example: De bonnes vacances. | Good holidays.
+vocab: la réunion | the meeting | lah ray-oo-NYON
+example: Une réunion à quatorze heures. | A meeting at two p.m.
+vocab: la reprise | going back (to work) | lah ruh-PREEZ
+example: C'est la reprise. | We're back.
+vocab: bon courage | good luck / hang in there | bon koo-RAZH
+example: Bon courage ! | Good luck!
+
+[grammar]
+grammar: J'ai + past participle | Use this for the past (passé composé)
+example: J'ai préparé les documents. | I prepared the documents.
+
+[quiz]
+quiz: What does "la réunion" mean? | the meeting | the lunch | the holiday | A | "Réunion" is meeting.
+quiz: What does "bon courage" mean? | good luck | good morning | thank you | A | It's encouragement.
+quiz: What does "les vacances" mean? | the holidays | the weekend | the work | A | "Vacances" is holidays.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

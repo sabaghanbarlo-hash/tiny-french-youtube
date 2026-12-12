@@ -628,6 +628,11 @@
       "publish_at": "2026-12-27T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261228-museum-tickets.txt",
+      "publish_at": "2026-12-28T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261228-favorite-dish.txt",
       "publish_at": "2026-12-28T15:00:00Z"
@@ -659,6 +664,11 @@
       "publish_at": "2026-12-29T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261230-patisserie.txt",
+      "publish_at": "2026-12-30T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261230-tonight.txt",
       "publish_at": "2026-12-30T15:00:00Z"
@@ -669,6 +679,11 @@
       "publish_at": "2026-12-30T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20261231-new-years-eve.txt",
+      "publish_at": "2026-12-31T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261231-saint-sylvestre.txt",
       "publish_at": "2026-12-31T15:00:00Z"
@@ -677,6 +692,11 @@
       "kind": "short",
       "file": "20261231-countdown.txt",
       "publish_at": "2026-12-31T23:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20270101-bonne-annee-story.txt",
+      "publish_at": "2027-01-01T12:00:00Z"
     },
     {
       "kind": "short",
@@ -710,6 +730,11 @@
       "publish_at": "2027-01-02T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20270103-moving-in.txt",
+      "publish_at": "2027-01-03T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270103-try-on.txt",
       "publish_at": "2027-01-03T15:00:00Z"
@@ -718,6 +743,11 @@
       "kind": "short",
       "file": "20270103-ca-va.txt",
       "publish_at": "2027-01-03T23:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20270104-back-to-work.txt",
+      "publish_at": "2027-01-04T12:00:00Z"
     },
     {
       "kind": "short",
@@ -745,6 +775,11 @@
       "publish_at": "2027-01-05T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20270106-galette-des-rois.txt",
+      "publish_at": "2027-01-06T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270106-je-suis-plein.txt",
       "publish_at": "2027-01-06T15:00:00Z"
@@ -753,6 +788,11 @@
       "kind": "short",
       "file": "20270106-no-problem-3-ways.txt",
       "publish_at": "2027-01-06T23:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20270107-lost-and-found.txt",
+      "publish_at": "2027-01-07T12:00:00Z"
     },
     {
       "kind": "short",
@@ -765,6 +805,11 @@
       "publish_at": "2027-01-07T23:00:00Z"
     },
     {
+      "kind": "story",
+      "file": "20270108-hair-salon.txt",
+      "publish_at": "2027-01-08T12:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270108-je-suis-delicieux.txt",
       "publish_at": "2027-01-08T15:00:00Z"
@@ -773,6 +818,16 @@
       "kind": "short",
       "file": "20270108-ca-marche.txt",
       "publish_at": "2027-01-08T23:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20270109-my-family.txt",
+      "publish_at": "2027-01-09T12:00:00Z"
+    },
+    {
+      "kind": "story",
+      "file": "20270110-zoo.txt",
+      "publish_at": "2027-01-10T12:00:00Z"
     }
   ],
   "held_items": [

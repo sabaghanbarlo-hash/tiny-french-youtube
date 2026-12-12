@@ -1,0 +1,39 @@
+title: French Conversation for Beginners: A Day at the Zoo (A1) | Day 31
+scene: zoo
+
+[story]
+@scene zoo
+> Marinette enters left
+& Adrien enters right
+> Marinette holds a ticket
+> Adrien holds a ticket
+Marinette: Nous avons nos billets. On commence par les girafes ? | We have our tickets. Shall we start with the giraffes? |
+Adrien: Oui ! Regarde comme elles sont grandes ! | Yes! Look how tall they are! |
+Marinette: Et là-bas, les éléphants ! Ils sont énormes ! | And over there, the elephants! They're huge! |
+> Adrien looks excited
+Adrien: J'adore les singes. Ils sont si drôles. | I love monkeys. They're so funny. |
+Marinette: Et le zoo ferme à dix-sept heures. On a le temps. | And the zoo closes at five. We have time. |
+Adrien: On prend une photo avec les pingouins ? | Shall we take a photo with the penguins? |
+Marinette: Bonne idée ! Souris ! | Good idea! Smile! |
+
+[vocab]
+vocab: la girafe | the giraffe | lah zhee-RAF
+example: La girafe est grande. | The giraffe is tall.
+vocab: l'éléphant | the elephant | lay-lay-FAHN
+example: L'éléphant est énorme. | The elephant is huge.
+vocab: le singe | the monkey | luh SANZH
+example: Le singe est drôle. | The monkey is funny.
+vocab: le pingouin | the penguin | luh pan-GWAN
+example: Un pingouin noir et blanc. | A black and white penguin.
+
+[grammar]
+grammar: Regarde comme + adjective ! | Use this to point out how something is
+example: Regarde comme elle est grande ! | Look how tall she is!
+
+[quiz]
+quiz: What does "le singe" mean? | the monkey | the giraffe | the bird | A | "Singe" is monkey.
+quiz: What does "énorme" mean? | huge | tiny | quick | A | "Énorme" is huge.
+quiz: What does "le zoo ferme à dix-sept heures" mean? | the zoo closes at five | the zoo opens at ten | the zoo is free | A | "Ferme" is closes.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

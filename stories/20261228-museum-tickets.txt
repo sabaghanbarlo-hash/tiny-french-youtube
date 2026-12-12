@@ -1,0 +1,41 @@
+title: French Conversation for Beginners: Buying Museum Tickets (A1) | Day 18
+scene: store
+
+[story]
+@scene store
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+Camille: Bonjour ! Combien de personnes ? | Hello! How many people? |
+Adrien: Deux adultes, s'il vous plaît. | Two adults, please. |
+Camille: Voulez-vous le tarif normal ou le tarif réduit ? | Do you want the regular rate or the reduced rate? |
+Marinette: Je suis étudiante. J'ai une carte. | I'm a student. I have a card. |
+> Marinette shows
+Camille: Alors, un tarif normal et un tarif réduit. Ça fait quinze euros. | Then one regular and one reduced. That's fifteen euros. |
+Adrien: Le musée ferme à quelle heure ? | What time does the museum close? |
+Camille: À dix-huit heures. Les audioguides sont à gauche. | At six p.m. The audio guides are on the left. |
+> Camille points right
+Marinette: Merci ! Les photos sont autorisées ? | Thanks! Are photos allowed? |
+Camille: Oui, mais sans flash. Bonne visite ! | Yes, but without flash. Enjoy your visit! |
+
+[vocab]
+vocab: un billet | a ticket | uhn bee-YAY
+example: Deux billets, s'il vous plaît. | Two tickets, please.
+vocab: le tarif réduit | reduced rate | luh ta-REEF ray-DWEE
+example: Un tarif réduit pour étudiant. | A reduced rate for students.
+vocab: fermer | to close | fer-MAY
+example: Il ferme à dix-huit heures. | It closes at six.
+vocab: sans flash | without flash | sahn FLASH
+example: Photos sans flash. | Photos without flash.
+
+[grammar]
+grammar: Combien de + plural noun ? | Use this to ask how many
+example: Combien de personnes ? | How many people?
+
+[quiz]
+quiz: What does "le tarif réduit" mean? | reduced rate | full price | free entry | A | "Réduit" is reduced.
+quiz: What does "fermer" mean? | to close | to open | to buy | A | "Fermer" is close.
+quiz: How do you ask "How many people?" | Combien de personnes ? | Qui sont les personnes ? | Où sont personnes ? | A | "Combien de".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

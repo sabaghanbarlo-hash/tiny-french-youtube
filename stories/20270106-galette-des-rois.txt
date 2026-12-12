@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: The Galette des Rois (A1) | Day 27
+scene: kitchen
+
+[story]
+@scene kitchen
+> Marinette enters left
+> Marinette holds a cake
+& Adrien enters right
+Marinette: Aujourd'hui, c'est l'Épiphanie. On mange la galette des rois ! | Today is Epiphany. We eat the galette des rois! |
+Adrien: Qu'est-ce qu'il y a dedans ? | What's inside? |
+Marinette: De la frangipane. Et une fève cachée ! | Almond cream. And a hidden charm! |
+Adrien: Une fève ? Celui qui la trouve est le roi ! | A charm? Whoever finds it is the king! |
+> Marinette shows
+Marinette: Voilà ta part. Fais attention à tes dents ! | Here's your slice. Careful with your teeth! |
+> Adrien eats cake for 8
+> Marinette eats cake for 8
+Adrien: Mmm, délicieux ! Oh, j'ai quelque chose de dur ! | Mmm, delicious! Oh, I have something hard! |
+> Adrien cheers
+Adrien: La fève ! Je suis le roi ! | The charm! I'm the king! |
+Marinette: Vive le roi ! Voici ta couronne. | Long live the king! Here's your crown. |
+
+[vocab]
+vocab: la galette des rois | king cake | lah ga-LET day RWAH
+example: Nous mangeons la galette. | We eat the king cake.
+vocab: la fève | the hidden charm | lah FEV
+example: Qui a la fève ? | Who has the charm?
+vocab: la couronne | the crown | lah koo-RON
+example: Une couronne en papier. | A paper crown.
+vocab: la part | the slice | lah PAR
+example: Voici ta part. | Here's your slice.
+
+[grammar]
+grammar: Celui qui + verb | Use this to say "the one who ..."
+example: Celui qui trouve la fève est le roi. | The one who finds the charm is king.
+
+[quiz]
+quiz: What does "la fève" mean? | the hidden charm | the king | the cream | A | It is hidden in the cake.
+quiz: What does "la part" mean? | the slice | the plate | the knife | A | "Part" is slice.
+quiz: What does "la couronne" mean? | the crown | the cake | the king | A | "Couronne" is crown.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

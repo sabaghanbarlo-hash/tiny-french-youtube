@@ -1,0 +1,44 @@
+title: French Conversation for Beginners: At the Lost and Found (A1) | Day 28
+scene: station
+
+[story]
+@scene station
+> Marinette enters left
+& Adrien enters right
+> Camille enters right
+> Marinette looks worried
+Marinette: Bonjour, j'ai perdu mon sac dans le train. | Hello, I lost my bag on the train. |
+Camille: Pouvez-vous le décrire ? | Can you describe it? |
+Marinette: Il est noir, avec un porte-clés rouge. | It's black, with a red key ring. |
+Camille: Il y a des objets de valeur à l'intérieur ? | Are there valuables inside? |
+Adrien: Oui, son portefeuille et son téléphone. | Yes, her wallet and her phone. |
+> Camille thinks
+Camille: Un instant, je regarde. | One moment, I'll look. |
+> Camille exits right
+> Camille enters right
+> Camille shows
+Camille: C'est celui-ci ? | Is it this one? |
+> Marinette cheers
+Marinette: Oui, c'est le mien ! Merci beaucoup ! | Yes, it's mine! Thank you so much! |
+
+[vocab]
+vocab: perdre | to lose | PER-druh
+example: J'ai perdu mon sac. | I lost my bag.
+vocab: les objets trouvés | lost and found | lay zob-ZHAY troo-VAY
+example: Les objets trouvés sont là. | The lost and found is there.
+vocab: un porte-clés | a key ring | uhn port-KLAY
+example: Un porte-clés rouge. | A red key ring.
+vocab: un instant | one moment | uhn nan-STAHN
+example: Un instant, s'il vous plaît. | One moment, please.
+
+[grammar]
+grammar: J'ai perdu + noun | Use this to say what you lost
+example: J'ai perdu mon sac. | I lost my bag.
+
+[quiz]
+quiz: What does "perdre" mean? | to lose | to find | to buy | A | "Perdre" is to lose.
+quiz: What does "les objets trouvés" mean? | lost and found | the train | the ticket | A | "Trouvés" is found.
+quiz: How do you say "I lost my bag"? | J'ai perdu mon sac | Je suis perdu sac | Il perd mon sac | A | "J'ai perdu".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,45 @@
+title: French Conversation for Beginners: New Year's Eve Party (A1) | Day 21
+scene: apartment
+
+[story]
+@scene apartment
+> Marinette enters left
+& Adrien enters right
+> Bernard enters right
+Bernard: Bonsoir ! Bonne soirée de réveillon ! | Good evening! Happy New Year's Eve party! |
+Marinette: Bonsoir Bernard ! Entrez, il y a du champagne sans alcool. | Good evening Bernard! Come in, there's non-alcoholic champagne. |
+> Marinette holds a mug
+> Adrien holds a mug
+> Bernard holds a mug
+> Adrien drinks
+> Marinette drinks
+> Bernard drinks
+Adrien: À la santé ! | Cheers! |
+Bernard: Et à la nouvelle année ! | And to the new year! |
+Marinette: Il est presque minuit. On fait le compte à rebours ? | It's almost midnight. Shall we do the countdown? |
+Adrien: Dix, neuf, huit, sept, six... | Ten, nine, eight, seven, six... |
+Marinette: Cinq, quatre, trois, deux, un ! | Five, four, three, two, one! |
+> Marinette cheers
+Bernard: Bonne année ! | Happy New Year! |
+
+[vocab]
+vocab: le réveillon | New Year's Eve party | luh ray-vay-YON
+example: Le réveillon du Nouvel An. | The New Year's Eve party.
+vocab: à la santé | cheers | ah lah sahn-TAY
+example: À la santé ! | Cheers!
+vocab: minuit | midnight | mee-NWEE
+example: Il est minuit. | It's midnight.
+vocab: le compte à rebours | the countdown | luh KONT ah ruh-BOOR
+example: On fait le compte à rebours. | We do the countdown.
+
+[grammar]
+grammar: Bonne année ! | Use this to wish a happy new year
+example: Bonne année et bonne santé ! | Happy New Year and good health!
+
+[quiz]
+quiz: What does "minuit" mean? | midnight | noon | morning | A | "Minuit" is midnight.
+quiz: What does "à la santé" mean? | cheers | good night | thank you | A | It's a toast.
+quiz: What does "le compte à rebours" mean? | the countdown | the party | the clock | A | "Rebours" is backward.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

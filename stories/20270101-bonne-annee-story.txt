@@ -1,0 +1,40 @@
+title: French Conversation for Beginners: Bonne Année: Greetings and Wishes (A1) | Day 22
+scene: town
+
+[story]
+@scene town
+> Marinette enters left
+& Adrien enters right
+> Bernard enters right
+Bernard: Bonne année, les enfants ! | Happy New Year, kids! |
+Marinette: Bonne année, monsieur Bernard ! Meilleurs vœux ! | Happy New Year, Mr. Bernard! Best wishes! |
+Bernard: Merci. Je vous souhaite une bonne santé et beaucoup de bonheur. | Thank you. I wish you good health and lots of happiness. |
+Adrien: Nous vous souhaitons la même chose. | We wish you the same. |
+> Pierre enters right
+Pierre: Bonne année à tous ! | Happy New Year to all! |
+Bernard: Pierre, bonne année ! Tous mes vœux de réussite ! | Pierre, happy New Year! All my wishes for success! |
+> Pierre laughs
+Pierre: Merci ! Et que cette année soit meilleure que l'an dernier ! | Thanks! And may this year be better than last year! |
+Marinette: Et à tous, bonne année, bonne santé ! | And to everyone, happy new year, good health! |
+
+[vocab]
+vocab: bonne année | happy new year | bun a-NAY
+example: Bonne année à tous ! | Happy New Year to all!
+vocab: meilleurs vœux | best wishes | may-YUR VUH
+example: Meilleurs vœux ! | Best wishes!
+vocab: le bonheur | happiness | luh bon-UR
+example: Beaucoup de bonheur. | Lots of happiness.
+vocab: la santé | health | lah sahn-TAY
+example: Bonne santé ! | Good health!
+
+[grammar]
+grammar: Je vous souhaite + noun | Use this to wish someone something
+example: Je vous souhaite du bonheur. | I wish you happiness.
+
+[quiz]
+quiz: What does "meilleurs vœux" mean? | best wishes | good night | see you | A | It's a greeting for the new year.
+quiz: What does "la santé" mean? | health | party | gift | A | "Santé" is health.
+quiz: How do you say "I wish you happiness"? | Je vous souhaite du bonheur | Je suis bonheur | Il y a bonheur | A | "Souhaiter".
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

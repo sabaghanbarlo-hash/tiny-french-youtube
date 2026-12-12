@@ -1,0 +1,42 @@
+title: French Conversation for Beginners: At the Pâtisserie (A1) | Day 20
+scene: stall
+
+[story]
+@scene stall
+> Marinette enters left
+& Adrien enters right
+> Pierre enters right
+Pierre: Bonjour ! Ce matin, les croissants sortent du four ! | Hello! This morning the croissants just came out of the oven! |
+Marinette: Ça sent tellement bon ! Je prends un croissant. | It smells so good! I'll take a croissant. |
+Pierre: Au beurre ou aux amandes ? | Butter or almond? |
+Marinette: Au beurre, s'il vous plaît. | Butter, please. |
+> Marinette eats a croissant
+Adrien: Et moi, je voudrais une tarte au citron. | And I'd like a lemon tart. |
+Pierre: Une petite ou une grande ? | A small or a big one? |
+Adrien: Une petite, pour deux personnes. | A small one, for two people. |
+> Pierre shows
+Pierre: Voilà ! Ça fait neuf euros cinquante. | Here you go! That's nine euros fifty. |
+> wait 4
+Marinette: Mmm, ce croissant est parfait ! | Mmm, this croissant is perfect! |
+
+[vocab]
+vocab: le croissant | the croissant | luh krwah-SAHN
+example: Un croissant au beurre. | A butter croissant.
+vocab: la tarte | the tart / pie | lah TART
+example: Une tarte au citron. | A lemon tart.
+vocab: au beurre | with butter | oh BUR
+example: Au beurre, s'il vous plaît. | With butter, please.
+vocab: le four | the oven | luh FOOR
+example: Ça sort du four. | It's fresh from the oven.
+
+[grammar]
+grammar: Une petite ou une grande ? | Use this to choose between sizes
+example: Une petite, s'il vous plaît. | A small one, please.
+
+[quiz]
+quiz: What does "le four" mean? | the oven | the bakery | the table | A | "Four" is oven.
+quiz: What does "au beurre" mean? | with butter | with sugar | with milk | A | "Beurre" is butter.
+quiz: How do you choose a small tart? | Une petite, s'il vous plaît | Un petit tarte | La petit | A | Feminine: petite.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
