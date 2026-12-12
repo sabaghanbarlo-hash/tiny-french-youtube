@@ -3,8 +3,11 @@ scene: station
 
 [story]
 @scene station
-> Marinette enters left
-& Adrien enters right
+> the door opens
+> Marinette enters left to 18
+& Adrien enters left to 82
+> the door closes
+Julien: Bonjour ! | Hello!
 > Camille enters right
 Camille: Bonjour ! Je vous écoute. | Hello! I'm listening.
 > Adrien bows

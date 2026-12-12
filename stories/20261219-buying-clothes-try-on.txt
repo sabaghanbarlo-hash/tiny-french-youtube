@@ -1,10 +1,13 @@
 title: French Conversation for Beginners: Buying Clothes and Trying Them On (A1) | Day 9
-scene: store
+scene: shop
 
 [story]
-@scene store
-> Marinette enters left
-& Adrien enters right
+@scene shop
+> the door opens
+> Marinette enters left to 18
+& Adrien enters left to 82
+> the door closes
+Julien: Bonjour ! | Hello!
 > Camille enters right
 Camille: Bonjour ! Je peux vous aider ? | Hello! Can I help you?
 > Marinette looks excited
