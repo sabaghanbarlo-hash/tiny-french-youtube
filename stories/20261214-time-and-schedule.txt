@@ -4,12 +4,10 @@ scene: coffee_shop
 [story]
 @scene coffee_shop
 > the door opens
-> Marinette enters left to entrance
-& Adrien enters left to entrance
+> Marinette enters left to 18
+& Adrien enters left to 82
 > the door closes
-> Julien enters right to counter
-> Marinette walks to table
-& Adrien walks to table
+Julien: Bonjour ! | Hello!
 Marinette: Adrien, quelle heure est-il ? | Adrien, what time is it? |
 Adrien: Il est dix heures et demie. | It's ten thirty. |
 Marinette: Oh là là, mon cours commence à onze heures ! | Oh dear, my class starts at eleven! |

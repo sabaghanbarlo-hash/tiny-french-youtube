@@ -4,9 +4,8 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Marinette enters left to entrance
+> Marinette enters left to kitchen left
 > the door closes
-> Marinette walks to kitchen left
 > Marinette holds a cake
 & Adrien enters right
 Marinette: Aujourd'hui, c'est l'Épiphanie. On mange la galette des rois ! | Today is Epiphany. We eat the galette des rois! |

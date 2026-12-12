@@ -4,11 +4,9 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Marinette enters left to entrance
-& Adrien enters left to entrance
+> Marinette enters left to kitchen left
+& Adrien enters left to kitchen right
 > the door closes
-> Marinette walks to kitchen left
-& Adrien walks to kitchen right
 Marinette: Demain, c'est le réveillon de Noël ! On prépare le dîner ? | Tomorrow is Christmas Eve! Shall we prepare dinner? |
 Adrien: Oui ! Qu'est-ce qu'on mange ? | Yes! What do we eat? |
 Marinette: Une soupe de potiron, un poulet rôti et une bûche de Noël. | A pumpkin soup, a roast chicken and a Yule log. |

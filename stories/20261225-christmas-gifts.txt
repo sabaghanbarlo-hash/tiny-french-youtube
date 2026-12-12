@@ -4,11 +4,9 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Marinette enters left to entrance
-& Adrien enters left to entrance
+> Marinette enters left to 18
+& Adrien enters left to 82
 > the door closes
-> Marinette walks to window
-& Adrien walks to window
 Marinette: Joyeux Noël, Adrien ! Voici ton cadeau. | Merry Christmas, Adrien! Here is your gift. |
 > Marinette shows
 Adrien: Merci ! Je peux l'ouvrir ? | Thanks! Can I open it? |

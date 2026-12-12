@@ -4,12 +4,10 @@ scene: coffee_shop
 [story]
 @scene coffee_shop
 > the door opens
-> Marinette enters left to entrance
-& Adrien enters left to entrance
+> Marinette enters left to 18
+& Adrien enters left to 82
 > the door closes
-> Julien enters right to counter
-> Marinette walks to table
-& Adrien walks to table
+Julien: Bonjour ! | Hello!
 > Camille enters right
 Camille: Bonjour ! Qu'est-ce que je vous sers ? | Hello! What can I get you?
 Marinette: Un chocolat chaud pour moi, s'il vous plaît. | A hot chocolate for me, please.

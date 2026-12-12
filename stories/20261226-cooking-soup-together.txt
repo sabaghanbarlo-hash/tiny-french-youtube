@@ -4,11 +4,9 @@ scene: apartment
 [story]
 @scene apartment
 > the door opens
-> Marinette enters left to entrance
-& Adrien enters left to entrance
+> Marinette enters left to kitchen left
+& Adrien enters left to kitchen right
 > the door closes
-> Marinette walks to kitchen left
-& Adrien walks to kitchen right
 > Marinette looks excited
 Marinette: Aujourd'hui, nous préparons une soupe de légumes ! | Today we're making a vegetable soup!
 > Adrien looks worried
