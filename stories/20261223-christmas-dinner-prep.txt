@@ -1,10 +1,14 @@
 title: French Conversation for Beginners: Preparing Christmas Dinner (A1) | Day 13
-scene: kitchen
+scene: apartment
 
 [story]
-@scene kitchen
-> Marinette enters left
-& Adrien enters right
+@scene apartment
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Marinette walks to kitchen left
+& Adrien walks to kitchen right
 Marinette: Demain, c'est le réveillon de Noël ! On prépare le dîner ? | Tomorrow is Christmas Eve! Shall we prepare dinner? |
 Adrien: Oui ! Qu'est-ce qu'on mange ? | Yes! What do we eat? |
 Marinette: Une soupe de potiron, un poulet rôti et une bûche de Noël. | A pumpkin soup, a roast chicken and a Yule log. |

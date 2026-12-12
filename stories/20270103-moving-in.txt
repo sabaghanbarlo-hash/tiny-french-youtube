@@ -3,7 +3,10 @@ scene: apartment
 
 [story]
 @scene apartment
-> Marinette enters left
+> the door opens
+> Marinette enters left to entrance
+> the door closes
+> Marinette walks to window
 > Marinette holds a box
 & Adrien enters right
 Adrien: Voilà, nous avons enfin déménagé ! | There, we've finally moved! |

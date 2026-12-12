@@ -3,8 +3,12 @@ scene: apartment
 
 [story]
 @scene apartment
-> Marinette enters left
-& Adrien enters right
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Marinette walks to window
+& Adrien walks to window
 > Bernard enters right
 Bernard: Bonsoir ! Bonne soirée de réveillon ! | Good evening! Happy New Year's Eve party! |
 Marinette: Bonsoir Bernard ! Entrez, il y a du champagne sans alcool. | Good evening Bernard! Come in, there's non-alcoholic champagne. |

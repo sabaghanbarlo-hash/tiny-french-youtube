@@ -3,8 +3,12 @@ scene: apartment
 
 [story]
 @scene apartment
-> Marinette enters left
-& Adrien enters right
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Marinette walks to window
+& Adrien walks to window
 Marinette: Joyeux Noël, Adrien ! Voici ton cadeau. | Merry Christmas, Adrien! Here is your gift. |
 > Marinette shows
 Adrien: Merci ! Je peux l'ouvrir ? | Thanks! Can I open it? |

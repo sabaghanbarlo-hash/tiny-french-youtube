@@ -1,10 +1,14 @@
 title: French Conversation for Beginners: Cooking a Soup Together (A1) | Day 16
-scene: kitchen
+scene: apartment
 
 [story]
-@scene kitchen
-> Marinette enters left
-& Adrien enters right
+@scene apartment
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Marinette walks to kitchen left
+& Adrien walks to kitchen right
 > Marinette looks excited
 Marinette: Aujourd'hui, nous préparons une soupe de légumes ! | Today we're making a vegetable soup!
 > Adrien looks worried

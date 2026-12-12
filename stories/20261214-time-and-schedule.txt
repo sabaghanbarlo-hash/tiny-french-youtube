@@ -1,10 +1,15 @@
 title: French Conversation for Beginners: Telling the Time and Your Schedule (A1) | Day 4
-scene: cafe
+scene: coffee_shop
 
 [story]
-@scene cafe
-> Marinette enters left
-& Adrien enters right
+@scene coffee_shop
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Julien enters right to counter
+> Marinette walks to table
+& Adrien walks to table
 Marinette: Adrien, quelle heure est-il ? | Adrien, what time is it? |
 Adrien: Il est dix heures et demie. | It's ten thirty. |
 Marinette: Oh là là, mon cours commence à onze heures ! | Oh dear, my class starts at eleven! |

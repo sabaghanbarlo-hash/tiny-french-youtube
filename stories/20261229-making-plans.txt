@@ -1,10 +1,15 @@
 title: French Conversation for Beginners: Making Plans With a Friend (A1) | Day 19
-scene: cafe
+scene: coffee_shop
 
 [story]
-@scene cafe
-> Marinette enters left
-& Adrien enters right
+@scene coffee_shop
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Julien enters right to counter
+> Marinette walks to table
+& Adrien walks to table
 > Camille enters right
 Camille: Bonjour ! Qu'est-ce que je vous sers ? | Hello! What can I get you?
 Marinette: Un chocolat chaud pour moi, s'il vous plaît. | A hot chocolate for me, please.

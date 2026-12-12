@@ -1,10 +1,15 @@
 title: French Conversation for Beginners: Back to Work: Chatting With Colleagues (A1) | Day 25
-scene: cafe
+scene: coffee_shop
 
 [story]
-@scene cafe
-> Marinette enters left
-& Adrien enters right
+@scene coffee_shop
+> the door opens
+> Marinette enters left to entrance
+& Adrien enters left to entrance
+> the door closes
+> Julien enters right to counter
+> Marinette walks to table
+& Adrien walks to table
 Adrien: Bonjour Marinette ! Bonne année ! Tu as passé de bonnes vacances ? | Hello Marinette! Happy New Year! Did you have a good vacation? |
 Marinette: Oui, très bonnes, merci. J'étais chez mes parents. | Yes, very good, thanks. I was at my parents'. |
 Adrien: Moi, je suis resté à la maison. Je me suis bien reposé. | I stayed home. I rested well. |

@@ -1,9 +1,12 @@
 title: French Conversation for Beginners: The Galette des Rois (A1) | Day 27
-scene: kitchen
+scene: apartment
 
 [story]
-@scene kitchen
-> Marinette enters left
+@scene apartment
+> the door opens
+> Marinette enters left to entrance
+> the door closes
+> Marinette walks to kitchen left
 > Marinette holds a cake
 & Adrien enters right
 Marinette: Aujourd'hui, c'est l'Épiphanie. On mange la galette des rois ! | Today is Epiphany. We eat the galette des rois! |
