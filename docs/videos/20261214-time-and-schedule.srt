@@ -1,0 +1,44 @@
+1
+00:00:18,536 --> 00:00:22,108
+Adrien, quelle heure est-il ?
+Adrien, what time is it?
+
+2
+00:00:22,208 --> 00:00:25,036
+Il est dix heures et demie.
+It's ten thirty.
+
+3
+00:00:25,136 --> 00:00:29,284
+Oh là là, mon cours commence à onze heures !
+Oh dear, my class starts at eleven!
+
+4
+00:00:29,384 --> 00:00:34,444
+Tu as le temps. Il est seulement dix heures et demie.
+You have time. It's only ten thirty.
+
+5
+00:00:34,544 --> 00:00:38,332
+Et toi, tu travailles à quelle heure ?
+And you, what time do you work?
+
+6
+00:00:38,432 --> 00:00:42,916
+Je travaille à treize heures, jusqu'à dix-sept heures.
+I work at one p.m., until five p.m.
+
+7
+00:00:46,416 --> 00:00:50,972
+Alors, on se retrouve ce soir à dix-neuf heures ?
+So, shall we meet tonight at seven?
+
+8
+00:00:51,072 --> 00:00:56,324
+D'accord ! Au restaurant à côté de la gare.
+Okay! At the restaurant next to the station.
+
+9
+00:00:56,424 --> 00:00:59,684
+Parfait, à ce soir !
+Perfect, see you tonight!
