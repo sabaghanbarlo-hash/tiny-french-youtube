@@ -447,3 +447,8 @@ def dynamic(Rr, fr, scene, tt, seg):
             sh = Image.new("RGBA", (440, 30), (0, 0, 0, 0)); ImageDraw.Draw(sh).ellipse((0, 4, 440, 26), fill=(30, 30, 40, 90))
             fr.paste(sh, (int(x - 220), 758), sh)
             fr.paste(g, (int(x - 210), 786 - 190 + 10), g)
+
+
+# ---- more rooms (apartment, coffee_shop): story/sets_more.py
+import sets_more as _sets_more
+_sets_more.install()
