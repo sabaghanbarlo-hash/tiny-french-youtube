@@ -434,6 +434,11 @@
       "publish_at": "2026-12-16T15:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261216-pomme-de-terre.txt",
+      "publish_at": "2026-12-16T19:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261216-ca-marche.txt",
       "publish_at": "2026-12-16T23:00:00Z"
@@ -483,6 +488,11 @@
       "kind": "short",
       "file": "20261219-rendez-vous.txt",
       "publish_at": "2026-12-19T15:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20261219-whatsthis-fruits.txt",
+      "publish_at": "2026-12-19T19:00:00Z"
     },
     {
       "kind": "short",
@@ -557,6 +567,11 @@
       "title": "Trying on a Scarf"
     },
     {
+      "kind": "card",
+      "file": "20261223-soixante-dix.txt",
+      "publish_at": "2026-12-23T19:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261223-bon-courage.txt",
       "publish_at": "2026-12-23T23:00:00Z"
@@ -606,6 +621,11 @@
       "file": "20261226-making-soup.txt",
       "publish_at": "2026-12-26T19:00:00Z",
       "title": "Making Soup at Home"
+    },
+    {
+      "kind": "card",
+      "file": "20261226-tire-bouchon.txt",
+      "publish_at": "2026-12-26T19:00:00Z"
     },
     {
       "kind": "short",
@@ -674,6 +694,11 @@
       "publish_at": "2026-12-30T15:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20261230-whatsthis-animals.txt",
+      "publish_at": "2026-12-30T19:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20261230-ca-mest-egal.txt",
       "publish_at": "2026-12-30T23:00:00Z"
@@ -723,6 +748,11 @@
       "kind": "short",
       "file": "20270102-galette.txt",
       "publish_at": "2027-01-02T15:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20270102-quiz-avoir.txt",
+      "publish_at": "2027-01-02T19:00:00Z"
     },
     {
       "kind": "short",
@@ -785,6 +815,11 @@
       "publish_at": "2027-01-06T15:00:00Z"
     },
     {
+      "kind": "card",
+      "file": "20270106-twist-librairie.txt",
+      "publish_at": "2027-01-06T19:00:00Z"
+    },
+    {
       "kind": "short",
       "file": "20270106-no-problem-3-ways.txt",
       "publish_at": "2027-01-06T23:00:00Z"
@@ -823,6 +858,11 @@
       "kind": "story",
       "file": "20270109-my-family.txt",
       "publish_at": "2027-01-09T12:00:00Z"
+    },
+    {
+      "kind": "card",
+      "file": "20270109-grille-pain.txt",
+      "publish_at": "2027-01-09T19:00:00Z"
     },
     {
       "kind": "story",
