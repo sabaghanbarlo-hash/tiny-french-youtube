@@ -1,8 +1,8 @@
 title: French Conversation for Beginners: Taking a Taxi (A1) | Day 11
-scene: street
+scene: paris_street
 
 [story]
-@scene street
+@scene paris_street
 > Marinette enters left
 & Adrien enters right
 > Bernard enters right

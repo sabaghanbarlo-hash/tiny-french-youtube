@@ -1,1 +1,1 @@
-stories/20261222-buying-train-tickets.txt 15 40 fr_buying_train_tickets_preview
+stories/20261230-patisserie.txt 15 40 fr_patisserie_market_preview

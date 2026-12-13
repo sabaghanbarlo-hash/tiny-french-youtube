@@ -1,8 +1,8 @@
 title: French Conversation for Beginners: Bonne Année: Greetings and Wishes (A1) | Day 22
-scene: town
+scene: paris_street
 
 [story]
-@scene town
+@scene paris_street
 > Marinette enters left
 & Adrien enters right
 > Bernard enters right

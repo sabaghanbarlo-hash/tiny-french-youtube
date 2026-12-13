@@ -7,7 +7,6 @@ scene: shop
 > Marinette enters left to 18
 & Adrien enters left to 82
 > the door closes
-Julien: Bonjour ! | Hello!
 > Camille enters right
 Camille: Bonjour ! Je peux vous aider ? | Hello! Can I help you?
 > Marinette looks excited

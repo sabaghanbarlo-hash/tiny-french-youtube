@@ -1,8 +1,8 @@
 title: French Greetings for Beginners: Bonjour, Salut, Ça va? (A1) | Day 26
-scene: town
+scene: paris_street
 
 [story]
-@scene town
+@scene paris_street
 > Marinette enters left
 & Adrien enters right
 > Bernard enters right
