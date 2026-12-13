@@ -6,7 +6,6 @@ scene: shop
 > the door opens
 > Marinette enters left to 18
 > the door closes
-Julien: Bonjour ! | Hello!
 > Marinette holds a box
 & Adrien enters right
 > Camille enters right
