@@ -3,8 +3,10 @@ scene: apartment
 
 [story]
 @scene apartment
-> Marinette enters left
-& Adrien enters right
+> the door opens
+> Marinette enters left to 18
+& Adrien enters left to 82
+> the door closes
 > Bernard enters right
 > Bernard holds a cake
 Bernard: Joyeux Noël ! Je vous ai apporté une bûche. | Merry Christmas! I brought you a Yule log. |

@@ -3,7 +3,9 @@ scene: apartment
 
 [story]
 @scene apartment
-> Marinette enters left
+> the door opens
+> Marinette enters left to 18
+> the door closes
 > Marinette holds a phone
 & Adrien enters right
 > Bernard enters right
