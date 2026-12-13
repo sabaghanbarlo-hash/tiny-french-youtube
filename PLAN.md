@@ -36,3 +36,13 @@ This replaces the Nov 2026 growth-test plan (kept as `PLAN-2026-11-growth-test.m
 - Shorts: aim for a median of at least 60 views (up from 25-46) and at least 55% average viewed.
 - Watch the search share (about 14%): the "Polite vs Rude" and "3 ways to say" formats are the model for more explainers.
 - Ask Claude for a fresh channel analysis any time; it can read the analytics directly.
+
+## Card Shorts (added Dec 13)
+
+A new kind of Short, `kind: card`: a single learning card with the hosts under it. Four types: **compound** (words that join into a new word, e.g. pomme + de + terre = potato), **quiz** (4 questions, think pause, answer), **what's this?** (pictures and their words) and **twist** (the logical guess is wrong, here is the real word).
+
+- **When:** 2 a week, Wed and Sat at 19:00 UTC (20:00 in France), from Dec 16 to Jan 9: 8 cards. They sit between the 15:00 and 23:00 Shorts.
+- **How:** scripts live in `cards/` (same format as the Reels in `tiny-french-story`), `schedule.json` lists them with `"kind": "card"`, and the daily Scheduled publishing run renders them with `tiny-scene-reels/cards` (`--youtube` writes the title, description and thumbnail) and uploads them like every other Short.
+- **Why only 2 a week:** the plan above already runs 2 Shorts a day plus stories, and YouTube allows about 6 uploads a day.
+- **To judge on Jan 8:** do cards beat the median Short (60 views, 55% viewed)? The compound-word and "false friends" ideas also fit the search-style titles that work here.
+- French was written with AI help: have a French speaker check `cards/` before the dates.
