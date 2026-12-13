@@ -1,10 +1,12 @@
 title: French Conversation for Beginners: At the Hair Salon (A1) | Day 29
-scene: store
+scene: salon
 
 [story]
-@scene store
-> Marinette enters left
-& Adrien enters right
+@scene salon
+> the door opens
+> Marinette enters left to 18
+& Adrien enters left to 82
+> the door closes
 > Camille enters right
 Camille: Bonjour ! Vous avez rendez-vous ? | Hello! Do you have an appointment? |
 Marinette: Oui, à quatorze heures, au nom de Martin. | Yes, at two p.m., under Martin. |
