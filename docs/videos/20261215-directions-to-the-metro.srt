@@ -1,0 +1,64 @@
+1
+00:00:20,388 --> 00:00:26,096
+Excusez-moi ! Nous cherchons la station de métro.
+Excuse me! We're looking for the metro station.
+
+2
+00:00:30,049 --> 00:00:34,869
+La station de métro ? C'est facile !
+The metro station? It's easy!
+
+3
+00:00:35,669 --> 00:00:39,145
+Allez tout droit jusqu'au feu rouge.
+Go straight to the traffic light.
+
+4
+00:00:39,245 --> 00:00:42,913
+Ensuite, tournez à droite.
+Then turn right.
+
+5
+00:00:43,913 --> 00:00:48,949
+Tout droit, puis à droite. C'est loin ?
+Straight, then right. Is it far?
+
+6
+00:00:49,049 --> 00:00:52,645
+Non, c'est à cinq minutes à pied.
+No, it's five minutes on foot.
+
+7
+00:00:54,045 --> 00:00:58,889
+Et la boulangerie ? Elle est près du métro ?
+And the bakery? Is it near the metro?
+
+8
+00:00:58,989 --> 00:01:03,137
+Oui, elle est juste en face de la station.
+Yes, it's right across from the station.
+
+9
+00:01:04,737 --> 00:01:08,093
+Merci beaucoup, monsieur !
+Thank you very much, sir!
+
+10
+00:01:08,193 --> 00:01:12,245
+De rien ! Bonne journée !
+You're welcome! Have a nice day!
+
+11
+00:01:20,179 --> 00:01:23,703
+Regarde, le feu rouge !
+Look, the red light!
+
+12
+00:01:24,503 --> 00:01:28,267
+On tourne à droite, comme il a dit !
+We turn right, as he said!
+
+13
+00:01:29,767 --> 00:01:32,571
+Je vois le métro !
+I can see the metro!
