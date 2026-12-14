@@ -1,0 +1,34 @@
+title: Test of the new actions
+episode: 9
+scene: boulangerie
+
+[story]
+@time day
+Colette: Bonjour ! | Hello!
+> Julien sweeps for 4
+> Colette types for 4
+> Julien looks happy
+> Margaux holds a suitcase
+> Margaux enters left to entrance
+> Margaux takes a selfie for 4
+Margaux: Il neige beaucoup ! | It's snowing a lot!
+> Julien wipes the counter for 3
+> Julien pours tea for 4
+Julien: Voulez-vous du thé ? | Would you like some tea?
+> Colette holds a tray
+> Colette walks to oven
+Colette: Prenez votre temps. | Take your time.
+
+[vocab]
+vocab: la neige | snow | la nehzh
+example: Il y a de la neige. | There is snow.
+
+[grammar]
+grammar: Voulez-vous + noun | Offer
+example: Voulez-vous du thé ? | Would you like tea?
+
+[quiz]
+quiz: What does la neige mean? | snow | rain | tea | A | La neige is snow.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
