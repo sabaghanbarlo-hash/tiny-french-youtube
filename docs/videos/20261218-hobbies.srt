@@ -1,0 +1,44 @@
+1
+00:00:22,077 --> 00:00:26,993
+Bonjour les jeunes ! Qu'est-ce que vous faites de beau ?
+Hello, young ones! What are you up to?
+
+2
+00:00:27,093 --> 00:00:32,345
+Nous nous promenons. J'adore marcher dans le parc.
+We're taking a walk. I love walking in the park.
+
+3
+00:00:32,445 --> 00:00:36,929
+Moi aussi ! Quels sont vos loisirs ?
+Me too! What are your hobbies?
+
+4
+00:00:37,029 --> 00:00:41,033
+J'aime jouer de la guitare et faire du sport.
+I like playing the guitar and doing sports.
+
+5
+00:00:41,133 --> 00:00:45,041
+Moi, je préfère lire et dessiner.
+Me, I prefer reading and drawing.
+
+6
+00:00:45,141 --> 00:00:50,873
+Très bien ! Moi, je fais du vélo tous les dimanches.
+Very good! I ride my bike every Sunday.
+
+7
+00:00:50,973 --> 00:00:53,489
+Vous roulez longtemps ?
+Do you ride for long?
+
+8
+00:00:53,589 --> 00:00:57,185
+Deux heures, par tous les temps !
+Two hours, in any weather!
+
+9
+00:00:58,585 --> 00:01:01,197
+Quelle énergie !
+What energy!
