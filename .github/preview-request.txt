@@ -1,3 +1,2 @@
-stories/20270110-zoo.txt 15 30 fr_zoo_preview
-stories/20261228-museum-tickets.txt 15 30 fr_museum_preview
-stories/20270108-hair-salon.txt 15 30 fr_salon_preview
+stories/20261226-cooking-soup-together.txt 15 40 fr_fix_cooking_at_island
+story/examples/demo-story-the-mysterious-cup.txt 15 45 fr_fix_story_spacing

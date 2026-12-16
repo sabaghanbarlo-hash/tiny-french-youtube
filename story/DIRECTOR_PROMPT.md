@@ -102,6 +102,16 @@ Two places are drawn in full detail, with depth (people stand BEHIND the glass-f
 - **Openings:** indoor rich places with a door (apartment, coffee shop, shop, restaurant, station, clinic, school room, museum, salon): use `> the door opens`, then `> Mika enters left to 18` and `& Alex enters left to 82` (Mika on the left, Alex on the right, at least 20% apart), then `> the door closes`. In the kitchen use `kitchen left` and `kitchen right` so both stand behind the island. Outdoor places (market, city park, zoo park, paris street) have no door: keep the plain `> Mika enters left` / `& Alex enters right`.
 - **Staff:** in shops, cafes, restaurants, stations and clinics the first spoken line is the staff greeting, which puts them behind the counter at once (Julien unless the script already has its own shopkeeper such as Camille or Pierre; never both). For a market stall the vendor is the staff.
 
+# Make it a real story, not a conversation (follow this for every new script)
+The channel is judged against animated shows where everyone is *doing* something all the time. A script where two people stand still and talk is a failure. Write every script like this:
+1. **A small plot.** Every story has a want or a problem, a complication, and an ending hook or twist (a mystery, a surprise, a funny misunderstanding). The lesson (vocabulary and grammar) must come out of the plot, not replace it. Two or three places, 3-4 characters.
+2. **An action for every line.** Never put more than two spoken lines in a row without a direction. Each line should come with a gesture, a move, a prop or a reaction (the listener reacts, the speaker does something). Non-speaking characters keep busy (see Business below).
+3. **Business for everyone.** Staff and guests always have something to do while others talk. New actions you can use: `> Julien sweeps for 4`, `> Colette types for 6`, `> Julien wipes the counter for 3`, `> Julien pours tea for 5`, `> Margaux takes a selfie for 4` (peace sign and flash), `> Margaux holds a suitcase` (rolling suitcase beside her), `> Julien holds a tray`, plus phones, mugs, books, bags, boxes, brooms, cooking (chops, stirs, fries) and eating. Use `for N` to set seconds; the action keeps going while the next line is spoken. Hand things over with `> Margaux gives suitcase to Julien`.
+4. **Movement.** People walk to the place where something happens (`> Julien walks to 20`, `walks to desk`), arrive through doors (`> the door opens`), and use the whole room, not one spot. Staff stand outside the front-layer range when they need to be fully seen (sweeping), and behind it when serving.
+5. **Camera.** Start with `@camera wide` (establishing shot), use `@camera close on <name>` for emotional or funny lines and reveals, `@camera medium on <name>` when someone is busy, `@camera two shot` for dialogue, and go back to `@camera wide` when people move or a new place starts. At least six camera changes per story.
+6. **Open and close like a show.** Open outside (street, exterior) with an arrival (`> a car arrives`, a door opens), cut inside, and end on a hook line in a close-up.
+7. **Short lines.** One idea per line, spoken naturally, the way people really talk.
+
 # Exact format of the last three sections (the studio is strict about this)
 - Every line is ONE line. No numbering, no bullets, no bold, no blank lines inside a section.
 - `[vocab]`: `vocab: mot | meaning | pronunciation` (pronunciation optional) then, on the next line, `example: French | English`.
@@ -220,6 +230,82 @@ example: Je voudrais un café. | I would like a coffee.
 [quiz]
 quiz: What does "je voudrais" mean? | I would like | I am hungry | I have | A | "Je voudrais" is a polite way to ask for something.
 quiz: How do you say "a croissant, please"? | Un croissant, s'il vous plaît | Un croissant, merci | Un croissant, bonjour | A | "S'il vous plaît" means please.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
+```
+
+# Example 3 (a real story: establishing shot, camera cuts, business for everyone, a twist)
+```
+title: The Mysterious Cup
+episode: 4
+scene: paris street
+
+[story]
+@weather snow
+@time sunset
+@camera wide
+> a car arrives
+> Margaux holds a suitcase
+> Margaux enters left to 30
+@camera close on Margaux
+> Margaux takes a selfie for 4
+Margaux: Enfin à Paris ! Quelle belle boulangerie ! | At last in Paris! What a beautiful bakery!
+@camera wide
+> Margaux walks to bakery
+@scene boulangerie
+Julien: Zut ! Seulement douze « j'aime »… | Darn! Only twelve "likes"... 
+> Julien walks to 20
+@camera medium on Julien
+> Julien sweeps for 4
+Colette: Julien, c'est aussi du travail ! | Julien, that is work too!
+@camera two shot
+> Colette types for 6
+> Julien looks worried
+> the door opens
+> Margaux enters left to entrance
+> the door closes
+Margaux: Bonjour ! J'ai réservé une table. Je m'appelle Margaux. | Hello! I booked a table. My name is Margaux.
+> Colette bows
+Colette: Bienvenue. Je suis Colette, la boulangère. | Welcome. I am Colette, the baker.
+> Julien walks to entrance
+Julien: Je porte votre valise. | I'll carry your suitcase.
+> Margaux gives suitcase to Julien
+> Julien holds a suitcase
+@camera close on Margaux
+Margaux: Puis-je prendre une photo ? | May I take a photo?
+@camera wide
+> Colette nods
+Colette: Bien sûr, allez-y. | Of course, go ahead.
+> Margaux takes a selfie for 4
+> Julien pours tea for 5
+Margaux: Waouh, c'est vieux et si joli ! | Wow, it's so old and so pretty!
+@camera close on Julien
+Julien: Un thé, s'il vous plaît. | A tea, please.
+> Julien holds a tray
+@camera two shot
+> Margaux looks confused
+Margaux: Tiens ? Il y a deux tasses… ? | Huh? There are two cups...?
+> Julien looks happy
+Julien: L'une est déjà entamée. Goûtez, s'il vous plaît. | One is already half-drunk. Please have a taste.
+@camera close on Margaux
+> Margaux looks worried
+Margaux: …À qui est cette tasse ? | ...Whose cup is it?
+
+[vocab]
+vocab: la valise | the suitcase | la va-LEEZ
+example: Je porte votre valise. | I'll carry your suitcase.
+vocab: entamé | already started (half-drunk) | an-ta-MAY
+example: Cette tasse est déjà entamée. | This cup is already started.
+
+[grammar]
+grammar: Puis-je + infinitive ? | Use this to ask "May I...?" politely
+example: Puis-je prendre une photo ? | May I take a photo?
+example: Puis-je m'asseoir ici ? | May I sit here?
+
+[quiz]
+quiz: How do you politely ask "May I take a photo?" | Puis-je prendre une photo ? | Je prends une photo | Une photo, merci | A | "Puis-je" is a polite way to ask permission.
+quiz: What does "entamé" mean here? | already started | brand new | very hot | A | "Entamé" describes something already partly used.
 
 [ending]
 Marinette and Adrien: À bientôt ! | See you soon!
