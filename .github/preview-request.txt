@@ -1,2 +1,2 @@
-story/examples/demo-story-the-mysterious-cup.txt 15 45 fr_cup_story_part1
-story/examples/demo-story-the-mysterious-cup.txt 62 45 fr_cup_story_part2
+stories/20261226-cooking-soup-together.txt 15 40 fr_fix_cooking_at_island
+story/examples/demo-story-the-mysterious-cup.txt 15 45 fr_fix_story_spacing
