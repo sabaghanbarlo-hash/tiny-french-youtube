@@ -1,0 +1,49 @@
+1
+00:00:25,825 --> 00:00:29,373
+Bonjour, je peux vous aider ?
+Hello, can I help you?
+
+2
+00:00:29,473 --> 00:00:34,245
+Oui, je voudrais envoyer ce colis aux États-Unis.
+Yes, I'd like to send this package to the United States.
+
+3
+00:00:34,345 --> 00:00:41,565
+Très bien. Il pèse deux kilos. Vous voulez l'envoyer en urgent ?
+Very well. It weighs two kilos. Do you want to send it express?
+
+4
+00:00:41,665 --> 00:00:45,333
+Combien de temps ça prend en urgent ?
+How long does express take?
+
+5
+00:00:45,433 --> 00:00:50,517
+Quatre jours. En normal, dix jours.
+Four days. Normal takes ten days.
+
+6
+00:00:50,617 --> 00:00:54,885
+Pour Noël, il vaut mieux l'envoyer en urgent.
+For Christmas, it's better to send it express.
+
+7
+00:00:54,985 --> 00:01:00,693
+Alors en urgent, s'il vous plaît. Ça coûte combien ?
+Then express, please. How much is it?
+
+8
+00:01:00,793 --> 00:01:06,813
+Trente-cinq euros. Vous voulez aussi des timbres pour vos cartes ?
+Thirty-five euros. Do you also want stamps for your cards?
+
+9
+00:01:06,913 --> 00:01:10,845
+Oui, cinq timbres, s'il vous plaît.
+Yes, five stamps, please.
+
+10
+00:01:11,645 --> 00:01:15,697
+Voilà. Joyeux Noël !
+Here you go. Merry Christmas!
