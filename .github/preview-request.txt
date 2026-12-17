@@ -1,2 +1,3 @@
-stories/20261226-cooking-soup-together.txt 15 40 fr_fix_cooking_at_island
-story/examples/demo-story-the-mysterious-cup.txt 15 45 fr_fix_story_spacing
+stories/20270104-back-to-work.txt 15 45 fr_dp_cafe_exterior
+stories/20261228-museum-tickets.txt 15 45 fr_dp_museum
+stories/20261226-cooking-soup-together.txt 15 45 fr_dp_kitchen
