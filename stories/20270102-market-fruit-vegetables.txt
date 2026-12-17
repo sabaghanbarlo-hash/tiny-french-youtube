@@ -2,37 +2,58 @@ title: French Conversation for Beginners: At the Market, Buying Fruit (A1) | Day
 scene: market
 
 [story]
+@camera wide
 @scene market
 > Marinette enters left
 & Adrien enters right
 > Pierre enters right
 Pierre: Bonjour ! Venez goûter mes pommes ! | Hello! Come and taste my apples!
 > Marinette bows
+@camera close on Marinette
 Marinette: Bonjour, monsieur. Elles sont à combien ? | Hello, sir. How much are they?
+> Adrien nods
+@camera two shot
 Pierre: Trois euros le kilo. | Three euros a kilo.
 Marinette: Alors, je voudrais un kilo de pommes, s'il vous plaît. | Then I'd like a kilo of apples, please.
+> Adrien nods
 > Pierre shows
 Pierre: Voilà. Goûtez, elles sont très sucrées ! | Here you go. Taste, they're very sweet!
 > Marinette eats an apple
 > wait 4
 Marinette: Mmm, elles sont délicieuses ! | Mmm, they're delicious!
+> Pierre wipes the counter for 4
 > Adrien points right
 Adrien: Et les oranges, elles viennent d'où ? | And the oranges, where are they from?
+@camera medium on Pierre
 Pierre: D'Espagne. Elles sont à deux euros le kilo. | From Spain. They're two euros a kilo.
+> Adrien nods
+@camera two shot
 Adrien: Je prends deux kilos d'oranges. | I'll take two kilos of oranges.
+> Pierre wipes the counter for 4
 > Adrien holds an orange
+@camera close on Adrien
 Adrien: Et une orange pour goûter, c'est possible ? | And one orange to taste, is that possible?
+> Marinette nods
 > Pierre laughs
+@camera two shot
 Pierre: Bien sûr ! Servez-vous ! | Of course! Help yourself!
 > Adrien eats an orange
 > wait 4
 Adrien: Elle est très juteuse ! | It's very juicy!
+> Marinette looks happy
+> Pierre wipes the counter for 4
 Marinette: Combien je vous dois ? | How much do I owe you?
+@camera medium on Pierre
 Pierre: Ça fait neuf euros. | That's nine euros.
 > Marinette shows
+@camera two shot
 Marinette: Voici dix euros. | Here's ten euros.
 > Pierre cheers
+@camera close on Pierre
 Pierre: Et voilà votre monnaie. Bonne journée ! | And here's your change. Have a nice day!
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: le kilo | the kilo | luh kee-LOH

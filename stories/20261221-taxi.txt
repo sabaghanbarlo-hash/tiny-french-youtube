@@ -2,22 +2,34 @@ title: French Conversation for Beginners: Taking a Taxi (A1) | Day 11
 scene: paris_street
 
 [story]
+@camera wide
 @scene paris_street
 > Marinette enters left
 & Adrien enters right
 > Bernard enters right
 Bernard: Bonjour ! Vous allez où ? | Hello! Where are you going? |
 Adrien: À la gare de Lyon, s'il vous plaît. | To Gare de Lyon, please. |
+> Marinette nods
+@camera two shot
 Bernard: D'accord. Vous avez des valises ? | Okay. Do you have suitcases? |
 Marinette: Oui, deux grandes valises. | Yes, two big suitcases. |
+> Adrien nods
 Bernard: Pas de problème, je les mets dans le coffre. | No problem, I'll put them in the trunk. |
+@camera close on Adrien
 Adrien: Combien de temps pour y aller ? | How long to get there? |
+> Marinette nods
+@camera two shot
 Bernard: Vingt minutes, s'il n'y a pas de circulation. | Twenty minutes, if there's no traffic. |
 Marinette: Notre train part dans une heure. On a le temps ! | Our train leaves in an hour. We have time! |
+> Adrien looks happy
 > Bernard nods
 Bernard: Voilà, nous sommes arrivés. Ça fait vingt-cinq euros. | Here we are. That's twenty-five euros. |
 > Adrien shows
+@camera close on Adrien
 Adrien: Tenez, gardez la monnaie. | Here, keep the change. |
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: une valise | a suitcase | oon va-LEEZ

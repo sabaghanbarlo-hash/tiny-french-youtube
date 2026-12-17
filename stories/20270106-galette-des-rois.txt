@@ -2,6 +2,7 @@ title: French Conversation for Beginners: The Galette des Rois (A1) | Day 27
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to kitchen left
@@ -9,17 +10,30 @@ scene: apartment
 > Marinette holds a cake
 & Adrien enters right
 Marinette: Aujourd'hui, c'est l'Épiphanie. On mange la galette des rois ! | Today is Epiphany. We eat the galette des rois! |
+@camera close on Adrien
 Adrien: Qu'est-ce qu'il y a dedans ? | What's inside? |
+> Marinette nods
+@camera two shot
 Marinette: De la frangipane. Et une fève cachée ! | Almond cream. And a hidden charm! |
+@camera close on Adrien
 Adrien: Une fève ? Celui qui la trouve est le roi ! | A charm? Whoever finds it is the king! |
 > Marinette shows
+@camera two shot
 Marinette: Voilà ta part. Fais attention à tes dents ! | Here's your slice. Careful with your teeth! |
 > Adrien eats cake for 8
 > Marinette eats cake for 8
 Adrien: Mmm, délicieux ! Oh, j'ai quelque chose de dur ! | Mmm, delicious! Oh, I have something hard! |
+> Marinette looks happy
 > Adrien cheers
+@camera close on Adrien
 Adrien: La fève ! Je suis le roi ! | The charm! I'm the king! |
+@camera close on Marinette
 Marinette: Vive le roi ! Voici ta couronne. | Long live the king! Here's your crown. |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: la galette des rois | king cake | lah ga-LET day RWAH

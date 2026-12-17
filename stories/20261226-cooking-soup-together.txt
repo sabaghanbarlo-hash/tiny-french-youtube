@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Cooking a Soup Together (A1) | Day 16
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to kitchen left
@@ -12,16 +13,20 @@ Marinette: Aujourd'hui, nous préparons une soupe de légumes ! | Today we're ma
 > Adrien looks worried
 Adrien: Je ne sais pas cuisiner... | I don't know how to cook...
 > Marinette shows
+@camera two shot
 Marinette: Pas de problème ! Je t'explique. | No problem! I'll explain.
 > Marinette chops carrots for 7
 Marinette: D'abord, on coupe les carottes. | First, we cut the carrots.
+> Adrien nods
 Adrien: Je les coupe en gros morceaux ? | Do I cut them in big pieces?
 Marinette: Non, en petits morceaux, c'est mieux. | No, in small pieces, it's better.
 > Adrien chops onions for 6
+@camera close on Adrien
 Adrien: Et les oignons ? J'ai les larmes aux yeux ! | And the onions? I have tears in my eyes!
 > Marinette laughs
 Marinette: Ensuite, on met tout dans la casserole avec de l'eau. | Then we put everything in the pot with water.
 > Adrien stirs the soup for 7
+@camera two shot
 Adrien: Je remue combien de temps ? | How long do I stir?
 Marinette: Pendant dix minutes. Il faut aussi ajouter du sel. | For ten minutes. We also need to add salt.
 > Adrien looks happy
@@ -31,9 +36,16 @@ Adrien: Ça sent très bon ! | It smells really good!
 Marinette: Enfin, on goûte ! | Finally, we taste!
 > Marinette drinks
 > Adrien drinks
+@camera close on Adrien
 Adrien: Elle est délicieuse ! Je suis un vrai cuisinier ! | It's delicious! I'm a real cook!
 > Marinette shrugs
+@camera close on Marinette
 Marinette: C'est moi la chef, mais bravo ! | I'm the chef, but well done!
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: la soupe | the soup | lah SOOP

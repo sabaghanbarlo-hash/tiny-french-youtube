@@ -2,20 +2,30 @@ title: French Conversation for Beginners: Talking About Your Hobbies (A1) | Day 
 scene: city_park
 
 [story]
+@camera wide
 @scene city_park
 > Marinette enters left
 & Adrien enters right
 > Bernard enters left
 Bernard: Bonjour les jeunes ! Qu'est-ce que vous faites de beau ? | Hello, young ones! What are you up to? |
 Marinette: Nous nous promenons. J'adore marcher dans le parc. | We're taking a walk. I love walking in the park. |
+> Adrien nods
+@camera two shot
 Bernard: Moi aussi ! Quels sont vos loisirs ? | Me too! What are your hobbies? |
 Adrien: J'aime jouer de la guitare et faire du sport. | I like playing the guitar and doing sports. |
+> Marinette nods
 Marinette: Moi, je préfère lire et dessiner. | Me, I prefer reading and drawing. |
 Bernard: Très bien ! Moi, je fais du vélo tous les dimanches. | Very good! I ride my bike every Sunday. |
+> Marinette looks happy
 Adrien: Vous roulez longtemps ? | Do you ride for long? |
 Bernard: Deux heures, par tous les temps ! | Two hours, in any weather! |
+> Adrien looks happy
 > Bernard laughs
+@camera close on Marinette
 Marinette: Quelle énergie ! | What energy! |
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: les loisirs | hobbies | lay lwa-ZEER

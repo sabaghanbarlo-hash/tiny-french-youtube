@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Buying Train Tickets (A1) | Day 12
 scene: station
 
 [story]
+@camera wide
 @scene station
 > the door opens
 > Marinette enters left to 18
@@ -11,28 +12,49 @@ scene: station
 Camille: Bonjour ! Je vous écoute. | Hello! I'm listening.
 > Adrien bows
 Adrien: Bonjour, madame. Deux billets pour Lyon, s'il vous plaît. | Hello, ma'am. Two tickets to Lyon, please.
+> Marinette nods
+@camera two shot
 Camille: Aller simple ou aller-retour ? | One way or round trip?
 Marinette: Aller-retour, s'il vous plaît. | Round trip, please.
+> Adrien nods
 > Camille thinks
 Camille: Pour quelle date ? | For what date?
 Adrien: Pour demain matin, et retour dimanche soir. | For tomorrow morning, and back Sunday evening.
+> Marinette nods
 > Camille shows
 Camille: Il y a un train à huit heures quinze. Il part du quai quatre. | There's a train at 8:15. It leaves from platform four.
+@camera close on Marinette
 Marinette: Parfait. C'est combien ? | Perfect. How much is it?
+> Adrien nods
+@camera two shot
 Camille: Ça fait quatre-vingt-quatre euros pour les deux. | That's eighty-four euros for the two.
 > Adrien looks worried
+@camera close on Adrien
 Adrien: Je peux payer par carte ? | Can I pay by card?
+> Marinette nods
+@camera two shot
+> Camille points
 Camille: Oui, bien sûr. Voici vos billets. | Yes, of course. Here are your tickets.
 > Marinette holds a ticket
 > Adrien holds a ticket
+@camera close on Marinette
 Marinette: Le train part à quelle heure, déjà ? | What time does the train leave again?
+> Adrien nods
+@camera two shot
 Camille: À huit heures quinze, du quai quatre. | At 8:15, from platform four.
 > Adrien looks smirking
 Adrien: N'oublie pas : huit heures quinze ! | Don't forget: 8:15!
+> Camille types for 5
 > Marinette laughs
 Marinette: Je ne vais pas être en retard, cette fois ! | I won't be late this time!
 > Camille waves
+@camera close on Camille
 Camille: Bon voyage ! | Have a good trip!
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: un billet | a ticket | uhn bee-YAY

@@ -2,22 +2,34 @@ title: French Conversation for Beginners: Preparing Christmas Dinner (A1) | Day 
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to kitchen left
 & Adrien enters left to kitchen right
 > the door closes
 Marinette: Demain, c'est le réveillon de Noël ! On prépare le dîner ? | Tomorrow is Christmas Eve! Shall we prepare dinner? |
+@camera close on Adrien
 Adrien: Oui ! Qu'est-ce qu'on mange ? | Yes! What do we eat? |
+> Marinette looks happy
+@camera two shot
 Marinette: Une soupe de potiron, un poulet rôti et une bûche de Noël. | A pumpkin soup, a roast chicken and a Yule log. |
 > Marinette chops carrots for 6
 Marinette: D'abord, je coupe les légumes. | First, I cut the vegetables. |
+> Adrien nods
 Adrien: Moi, je fais la soupe. | I'll make the soup. |
 > Adrien stirs the soup for 6
 Adrien: Elle sent bon ! | It smells good! |
+> Marinette looks happy
 Marinette: Il faut ajouter un peu de sel. | We need to add a bit of salt. |
 > Adrien looks happy
+@camera close on Adrien
 Adrien: Voilà ! Et pour le dessert, j'achète la bûche. | There! And for dessert, I'll buy the Yule log. |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: le réveillon | Christmas Eve dinner | luh ray-vay-YON

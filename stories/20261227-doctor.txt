@@ -2,6 +2,7 @@ title: French Conversation for Beginners: At the Doctor (A1) | Day 17
 scene: clinic
 
 [story]
+@camera wide
 @scene clinic
 > the door opens
 > Marinette enters left to 18
@@ -11,15 +12,27 @@ scene: clinic
 Camille: Bonjour, asseyez-vous. Qu'est-ce qui ne va pas ? | Hello, sit down. What's wrong? |
 > Adrien looks sad
 Adrien: J'ai mal à la gorge et j'ai de la fièvre. | I have a sore throat and a fever. |
+> Marinette nods
+@camera two shot
 Camille: Depuis quand ? | Since when? |
 Adrien: Depuis deux jours. | For two days. |
+> Marinette nods
 > Camille thinks
 Camille: Ouvrez la bouche, s'il vous plaît. Dites « ah ». | Open your mouth, please. Say "ah". |
 Adrien: Ahhh... | Ahhh... |
+> Marinette nods
 Camille: Vous avez une angine. Je vous prescris des médicaments. | You have a throat infection. I'm prescribing medicine. |
 > Camille shows
+@camera medium on Camille
 Camille: Prenez-les trois fois par jour et buvez beaucoup d'eau. | Take them three times a day and drink a lot of water. |
+@camera close on Marinette
+> Marinette bows
 Marinette: Merci, docteur. | Thank you, doctor. |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: la gorge | the throat | lah GORZH

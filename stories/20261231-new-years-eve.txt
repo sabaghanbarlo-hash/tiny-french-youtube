@@ -2,6 +2,7 @@ title: French Conversation for Beginners: New Year's Eve Party (A1) | Day 21
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to 18
@@ -16,13 +17,25 @@ Marinette: Bonsoir Bernard ! Entrez, il y a du champagne sans alcool. | Good eve
 > Adrien drinks
 > Marinette drinks
 > Bernard drinks
+@camera two shot
 Adrien: À la santé ! | Cheers! |
+@camera close on Bernard
 Bernard: Et à la nouvelle année ! | And to the new year! |
+> Adrien looks happy
+@camera two shot
 Marinette: Il est presque minuit. On fait le compte à rebours ? | It's almost midnight. Shall we do the countdown? |
 Adrien: Dix, neuf, huit, sept, six... | Ten, nine, eight, seven, six... |
+> Marinette nods
+@camera close on Marinette
 Marinette: Cinq, quatre, trois, deux, un ! | Five, four, three, two, one! |
 > Marinette cheers
+@camera close on Bernard
 Bernard: Bonne année ! | Happy New Year! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: le réveillon | New Year's Eve party | luh ray-vay-YON
