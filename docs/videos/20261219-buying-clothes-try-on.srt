@@ -1,0 +1,84 @@
+1
+00:00:27,490 --> 00:00:31,926
+Bonjour ! Je peux vous aider ?
+Hello! Can I help you?
+
+2
+00:00:33,326 --> 00:00:36,922
+Je cherche une robe pour la fête.
+I'm looking for a dress for the party.
+
+3
+00:00:38,622 --> 00:00:41,234
+Quelle taille faites-vous ?
+What size are you?
+
+4
+00:00:41,334 --> 00:00:44,306
+Je fais du trente-huit.
+I'm a 38.
+
+5
+00:00:46,006 --> 00:00:51,066
+Voici une robe rose. Elle est très jolie.
+Here is a pink dress. It's very pretty.
+
+6
+00:00:51,166 --> 00:00:53,850
+Je peux l'essayer ?
+Can I try it on?
+
+7
+00:00:54,850 --> 00:01:00,006
+Bien sûr. La cabine d'essayage est là-bas.
+Of course. The fitting room is over there.
+
+8
+00:01:03,306 --> 00:01:06,062
+Elle te va très bien !
+It looks great on you!
+
+9
+00:01:08,262 --> 00:01:12,506
+Hmm... elle est un peu longue.
+Hmm... it's a bit long.
+
+10
+00:01:12,606 --> 00:01:15,698
+Vous avez une autre couleur ?
+Do you have another color?
+
+11
+00:01:16,698 --> 00:01:20,078
+Oui, nous l'avons en jaune.
+Yes, we have it in yellow.
+
+12
+00:01:24,778 --> 00:01:27,846
+Celle-ci est parfaite !
+This one is perfect!
+
+13
+00:01:31,946 --> 00:01:35,614
+Et moi, je prends cette veste.
+And I'll take this jacket.
+
+14
+00:01:35,714 --> 00:01:39,958
+Elle te va bien. C'est combien ?
+It suits you. How much is it?
+
+15
+00:01:40,958 --> 00:01:45,418
+La robe fait quarante euros et la veste soixante.
+The dress is forty euros and the jacket sixty.
+
+16
+00:01:45,518 --> 00:01:50,314
+Cent euros en tout. Je paie par carte.
+A hundred euros in total. I'm paying by card.
+
+17
+00:01:52,814 --> 00:01:56,146
+Merci, bonne journée !
+Thank you, have a nice day!
