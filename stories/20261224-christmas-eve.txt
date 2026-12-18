@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Christmas Eve Dinner With Friends (A1)
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to 18
@@ -11,15 +12,25 @@ scene: apartment
 > Bernard holds a cake
 Bernard: Joyeux Noël ! Je vous ai apporté une bûche. | Merry Christmas! I brought you a Yule log. |
 Marinette: Oh, merci Bernard ! Entrez, installez-vous. | Oh, thank you Bernard! Come in, make yourself at home. |
+> Adrien looks happy
+@camera two shot
 Adrien: Voulez-vous une boisson ? Du jus d'orange ou du vin chaud ? | Would you like a drink? Orange juice or mulled wine? |
 Bernard: Un vin chaud, avec plaisir. | A mulled wine, with pleasure. |
+> Adrien nods
 > Bernard holds a mug
 > Bernard drinks
 Bernard: Mmm, c'est délicieux ! | Mmm, it's delicious! |
 Marinette: À table ! Le dîner est prêt. | Come to the table! Dinner is ready. |
 > Adrien eats cake for 8
+@camera close on Adrien
 Adrien: La bûche est incroyable ! Merci encore ! | The Yule log is amazing! Thanks again! |
+@camera close on Bernard
 Bernard: Joyeux Noël à tous ! | Merry Christmas, everyone! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: joyeux Noël | Merry Christmas | zhwa-YUH no-EL

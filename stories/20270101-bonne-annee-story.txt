@@ -2,20 +2,31 @@ title: French Conversation for Beginners: Bonne Année: Greetings and Wishes (A1
 scene: paris_street
 
 [story]
+@camera wide
 @scene paris_street
 > Marinette enters left
 & Adrien enters right
 > Bernard enters right
 Bernard: Bonne année, les enfants ! | Happy New Year, kids! |
 Marinette: Bonne année, monsieur Bernard ! Meilleurs vœux ! | Happy New Year, Mr. Bernard! Best wishes! |
+> Adrien looks happy
+@camera two shot
+> Bernard bows
 Bernard: Merci. Je vous souhaite une bonne santé et beaucoup de bonheur. | Thank you. I wish you good health and lots of happiness. |
 Adrien: Nous vous souhaitons la même chose. | We wish you the same. |
+> Marinette nods
 > Pierre enters right
+@camera wide
 Pierre: Bonne année à tous ! | Happy New Year to all! |
 Bernard: Pierre, bonne année ! Tous mes vœux de réussite ! | Pierre, happy New Year! All my wishes for success! |
 > Pierre laughs
+@camera close on Pierre
 Pierre: Merci ! Et que cette année soit meilleure que l'an dernier ! | Thanks! And may this year be better than last year! |
+@camera close on Marinette
 Marinette: Et à tous, bonne année, bonne santé ! | And to everyone, happy new year, good health! |
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: bonne année | happy new year | bun a-NAY

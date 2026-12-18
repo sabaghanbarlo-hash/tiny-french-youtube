@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Buying Museum Tickets (A1) | Day 18
 scene: museum
 
 [story]
+@camera wide
 @scene museum
 > the door opens
 > Marinette enters left to 18
@@ -10,15 +11,29 @@ scene: museum
 > Camille enters right
 Camille: Bonjour ! Combien de personnes ? | Hello! How many people? |
 Adrien: Deux adultes, s'il vous plaît. | Two adults, please. |
+> Marinette nods
+@camera two shot
 Camille: Voulez-vous le tarif normal ou le tarif réduit ? | Do you want the regular rate or the reduced rate? |
 Marinette: Je suis étudiante. J'ai une carte. | I'm a student. I have a card. |
+> Adrien nods
 > Marinette shows
 Camille: Alors, un tarif normal et un tarif réduit. Ça fait quinze euros. | Then one regular and one reduced. That's fifteen euros. |
+@camera close on Adrien
 Adrien: Le musée ferme à quelle heure ? | What time does the museum close? |
+> Marinette nods
+@camera two shot
 Camille: À dix-huit heures. Les audioguides sont à gauche. | At six p.m. The audio guides are on the left. |
 > Camille points right
+@camera close on Marinette
 Marinette: Merci ! Les photos sont autorisées ? | Thanks! Are photos allowed? |
+> Adrien looks happy
+@camera close on Camille
 Camille: Oui, mais sans flash. Bonne visite ! | Yes, but without flash. Enjoy your visit! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: un billet | a ticket | uhn bee-YAY

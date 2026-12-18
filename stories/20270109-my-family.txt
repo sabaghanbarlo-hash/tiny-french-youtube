@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Describing Your Family (A1) | Day 30
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to 18
@@ -11,13 +12,25 @@ scene: apartment
 > Bernard enters right
 Bernard: Marinette, vous avez une photo de votre famille ? | Marinette, do you have a photo of your family? |
 Marinette: Oui, regardez. Voici ma mère, mon père et ma petite sœur. | Yes, look. Here are my mother, my father and my little sister. |
+> Adrien nods
+@camera two shot
 Bernard: Comment s'appelle votre sœur ? | What's your sister's name? |
 Marinette: Elle s'appelle Sophie. Elle a douze ans. | Her name is Sophie. She's twelve. |
+> Adrien nods
 Adrien: Moi, j'ai un grand frère. Il travaille à Lyon. | Me, I have an older brother. He works in Lyon. |
+@camera close on Bernard
 Bernard: Et vos grands-parents ? | And your grandparents? |
+> Adrien nods
+@camera two shot
 Marinette: Ils habitent en Bretagne. Nous les voyons à Noël. | They live in Brittany. We see them at Christmas. |
 > Bernard laughs
+@camera close on Bernard
 Bernard: Vous avez une belle famille ! | You have a lovely family! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: la famille | the family | lah fa-MEEY

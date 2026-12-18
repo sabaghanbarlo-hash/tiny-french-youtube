@@ -2,22 +2,36 @@ title: French Conversation for Beginners: At the Pâtisserie (A1) | Day 20
 scene: market
 
 [story]
+@camera wide
 @scene market
 > Marinette enters left
 & Adrien enters right
 > Pierre enters right
 Pierre: Bonjour ! Ce matin, les croissants sortent du four ! | Hello! This morning the croissants just came out of the oven! |
 Marinette: Ça sent tellement bon ! Je prends un croissant. | It smells so good! I'll take a croissant. |
+> Adrien looks happy
+@camera two shot
 Pierre: Au beurre ou aux amandes ? | Butter or almond? |
 Marinette: Au beurre, s'il vous plaît. | Butter, please. |
+> Adrien nods
+> Pierre wipes the counter for 4
 > Marinette eats a croissant
 Adrien: Et moi, je voudrais une tarte au citron. | And I'd like a lemon tart. |
+@camera close on Pierre
 Pierre: Une petite ou une grande ? | A small or a big one? |
+> Adrien nods
+@camera two shot
 Adrien: Une petite, pour deux personnes. | A small one, for two people. |
 > Pierre shows
+@camera medium on Pierre
 Pierre: Voilà ! Ça fait neuf euros cinquante. | Here you go! That's nine euros fifty. |
+> Adrien looks happy
 > wait 4
+@camera close on Marinette
 Marinette: Mmm, ce croissant est parfait ! | Mmm, this croissant is perfect! |
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: le croissant | the croissant | luh krwah-SAHN

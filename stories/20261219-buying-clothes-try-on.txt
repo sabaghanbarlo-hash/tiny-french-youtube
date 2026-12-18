@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Buying Clothes and Trying Them On (A1)
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Marinette enters left to 18
@@ -11,31 +12,53 @@ scene: shop
 Camille: Bonjour ! Je peux vous aider ? | Hello! Can I help you?
 > Marinette looks excited
 Marinette: Je cherche une robe pour la fête. | I'm looking for a dress for the party.
+> Adrien nods
 > Camille shows
+@camera two shot
 Camille: Quelle taille faites-vous ? | What size are you?
 Marinette: Je fais du trente-huit. | I'm a 38.
+> Adrien nods
+> Camille points
 Camille: Voici une robe rose. Elle est très jolie. | Here is a pink dress. It's very pretty.
+@camera close on Marinette
 Marinette: Je peux l'essayer ? | Can I try it on?
+> Adrien nods
+@camera two shot
 Camille: Bien sûr. La cabine d'essayage est là-bas. | Of course. The fitting room is over there.
 > Marinette changes into a pink dress
 > wait 2
 Adrien: Elle te va très bien ! | It looks great on you!
+> Camille types for 5
 > Marinette looks shy
 Marinette: Hmm... elle est un peu longue. | Hmm... it's a bit long.
+@camera close on Marinette
 Marinette: Vous avez une autre couleur ? | Do you have another color?
+> Adrien nods
+@camera two shot
 Camille: Oui, nous l'avons en jaune. | Yes, we have it in yellow.
 > Marinette changes into a yellow dress
 > wait 2
 > Marinette cheers
 Marinette: Celle-ci est parfaite ! | This one is perfect!
+> Camille wipes the counter for 4
 > Adrien puts on a navy jacket
 > wait 2
 Adrien: Et moi, je prends cette veste. | And I'll take this jacket.
+@camera close on Marinette
 Marinette: Elle te va bien. C'est combien ? | It suits you. How much is it?
+> Adrien nods
+@camera two shot
 Camille: La robe fait quarante euros et la veste soixante. | The dress is forty euros and the jacket sixty.
 Adrien: Cent euros en tout. Je paie par carte. | A hundred euros in total. I'm paying by card.
+> Marinette nods
 > Camille bows
+@camera close on Camille
 Camille: Merci, bonne journée ! | Thank you, have a nice day!
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: la robe | the dress | lah ROB

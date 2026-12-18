@@ -2,6 +2,7 @@ title: French Conversation for Beginners: At the Post Office (A1) | Day 7
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Marinette enters left to 18
@@ -11,15 +12,31 @@ scene: shop
 > Camille enters right
 Camille: Bonjour, je peux vous aider ? | Hello, can I help you? |
 Marinette: Oui, je voudrais envoyer ce colis aux États-Unis. | Yes, I'd like to send this package to the United States. |
+> Adrien nods
+@camera two shot
 Camille: Très bien. Il pèse deux kilos. Vous voulez l'envoyer en urgent ? | Very well. It weighs two kilos. Do you want to send it express? |
+@camera close on Marinette
 Marinette: Combien de temps ça prend en urgent ? | How long does express take? |
+> Adrien nods
+@camera two shot
 Camille: Quatre jours. En normal, dix jours. | Four days. Normal takes ten days. |
 Adrien: Pour Noël, il vaut mieux l'envoyer en urgent. | For Christmas, it's better to send it express. |
+> Marinette nods
+> Camille types for 5
 Marinette: Alors en urgent, s'il vous plaît. Ça coûte combien ? | Then express, please. How much is it? |
+@camera close on Camille
 Camille: Trente-cinq euros. Vous voulez aussi des timbres pour vos cartes ? | Thirty-five euros. Do you also want stamps for your cards? |
+> Marinette nods
+@camera two shot
 Marinette: Oui, cinq timbres, s'il vous plaît. | Yes, five stamps, please. |
 > Camille shows
+@camera close on Camille
 Camille: Voilà. Joyeux Noël ! | Here you go. Merry Christmas! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: un colis | a package | uhn ko-LEE

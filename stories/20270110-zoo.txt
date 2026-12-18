@@ -2,6 +2,7 @@ title: French Conversation for Beginners: A Day at the Zoo (A1) | Day 31
 scene: zoo_park
 
 [story]
+@camera wide
 @scene zoo_park
 > Marinette enters left
 & Adrien enters right
@@ -9,12 +10,21 @@ scene: zoo_park
 > Adrien holds a ticket
 Marinette: Nous avons nos billets. On commence par les girafes ? | We have our tickets. Shall we start with the giraffes? |
 Adrien: Oui ! Regarde comme elles sont grandes ! | Yes! Look how tall they are! |
+> Marinette looks happy
+@camera two shot
 Marinette: Et là-bas, les éléphants ! Ils sont énormes ! | And over there, the elephants! They're huge! |
 > Adrien looks excited
 Adrien: J'adore les singes. Ils sont si drôles. | I love monkeys. They're so funny. |
+> Marinette nods
 Marinette: Et le zoo ferme à dix-sept heures. On a le temps. | And the zoo closes at five. We have time. |
+@camera close on Adrien
 Adrien: On prend une photo avec les pingouins ? | Shall we take a photo with the penguins? |
+> Marinette nods
+@camera close on Marinette
 Marinette: Bonne idée ! Souris ! | Good idea! Smile! |
+@camera wide
+> Marinette waves
+> both exit right
 
 [vocab]
 vocab: la girafe | the giraffe | lah zhee-RAF

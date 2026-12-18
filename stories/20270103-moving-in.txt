@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Moving Into a New Apartment (A1) | Day
 scene: apartment
 
 [story]
+@camera wide
 @scene apartment
 > the door opens
 > Marinette enters left to 18
@@ -9,14 +10,27 @@ scene: apartment
 > Marinette holds a box
 & Adrien enters right
 Adrien: Voilà, nous avons enfin déménagé ! | There, we've finally moved! |
+@camera close on Marinette
 Marinette: Où est-ce que je pose ce carton ? | Where should I put this box? |
+> Adrien nods
+@camera two shot
 Adrien: Dans la chambre, à côté du lit. | In the bedroom, next to the bed. |
 > Marinette shows
+@camera close on Marinette
 Marinette: Et le canapé, on le met devant la fenêtre ? | And the sofa, do we put it in front of the window? |
+> Adrien nods
+@camera two shot
 Adrien: Oui, c'est mieux. Il y a plus de lumière. | Yes, it's better. There's more light. |
 Marinette: La cuisine est petite, mais elle est jolie. | The kitchen is small, but it's pretty. |
+> Adrien nods
 Adrien: Elle est parfaite pour nous deux. | It's perfect for the two of us. |
+@camera close on Marinette
 Marinette: C'est un bon début d'année ! | It's a good start to the year! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: déménager | to move house | day-may-na-ZHAY

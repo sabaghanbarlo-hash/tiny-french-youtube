@@ -2,6 +2,7 @@ title: French Conversation for Beginners: At the Lost and Found (A1) | Day 28
 scene: station
 
 [story]
+@camera wide
 @scene station
 > the door opens
 > Marinette enters left to 18
@@ -10,18 +11,32 @@ scene: station
 > Camille enters right
 > Marinette looks worried
 Marinette: Bonjour, j'ai perdu mon sac dans le train. | Hello, I lost my bag on the train. |
+@camera close on Camille
 Camille: Pouvez-vous le décrire ? | Can you describe it? |
+> Marinette nods
+@camera two shot
 Marinette: Il est noir, avec un porte-clés rouge. | It's black, with a red key ring. |
+@camera close on Camille
 Camille: Il y a des objets de valeur à l'intérieur ? | Are there valuables inside? |
+> Marinette nods
+@camera two shot
 Adrien: Oui, son portefeuille et son téléphone. | Yes, her wallet and her phone. |
 > Camille thinks
 Camille: Un instant, je regarde. | One moment, I'll look. |
+> Adrien nods
 > Camille exits right
 > Camille enters right
 > Camille shows
+@camera wide
 Camille: C'est celui-ci ? | Is it this one? |
 > Marinette cheers
+@camera close on Marinette
 Marinette: Oui, c'est le mien ! Merci beaucoup ! | Yes, it's mine! Thank you so much! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: perdre | to lose | PER-druh

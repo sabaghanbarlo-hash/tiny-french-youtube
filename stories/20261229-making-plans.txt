@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Making Plans With a Friend (A1) | Day 
 scene: coffee_shop
 
 [story]
+@camera wide
 @scene coffee_shop
 > the door opens
 > Marinette enters left to 18
@@ -10,27 +11,45 @@ scene: coffee_shop
 > Camille enters right
 Camille: Bonjour ! Qu'est-ce que je vous sers ? | Hello! What can I get you?
 Marinette: Un chocolat chaud pour moi, s'il vous plaît. | A hot chocolate for me, please.
+> Adrien nods
+> Camille wipes the counter for 4
+@camera two shot
 Adrien: Et un thé, merci. | And a tea, thank you.
 > Camille exits right
 > Marinette looks curious
+@camera wide
 Marinette: Adrien, tu es libre samedi ? | Adrien, are you free on Saturday?
 > Adrien thinks
+@camera two shot
 Adrien: Samedi ? Oui, je suis libre toute la journée. | Saturday? Yes, I'm free all day.
+> Camille pours tea for 5
+@camera close on Marinette
 Marinette: On va au cinéma ? Il y a un nouveau film. | Shall we go to the cinema? There's a new movie.
 > Adrien looks excited
+@camera close on Adrien
 Adrien: Bonne idée ! C'est à quelle heure ? | Good idea! What time is it?
 Marinette: La séance est à huit heures. | The showing is at eight o'clock.
+> Adrien nods
+> Camille types for 5
+@camera two shot
 Adrien: On se retrouve où ? | Where shall we meet?
 Marinette: Devant le cinéma, à sept heures et demie. | In front of the cinema, at seven thirty.
 > Camille enters right
 > Marinette holds a mug
 > Adrien holds a mug
+@camera wide
 Camille: Voilà un chocolat chaud et un thé. | Here's a hot chocolate and a tea.
 > Marinette drinks
 > Adrien drinks
 Adrien: Super ! Alors, rendez-vous samedi ! | Great! So, see you Saturday!
 > Marinette cheers
+@camera close on Marinette
 Marinette: À samedi ! | See you Saturday!
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: libre | free (not busy) | LEEBR

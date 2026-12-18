@@ -2,6 +2,7 @@ title: French Conversation for Beginners: Shopping at the Supermarket (A1) | Day
 scene: shop
 
 [story]
+@camera wide
 @scene shop
 > the door opens
 > Marinette enters left to 18
@@ -10,16 +11,30 @@ scene: shop
 & Adrien enters right
 Marinette: Alors, de quoi avons-nous besoin pour ce soir ? | So, what do we need for tonight? |
 Adrien: Du pain, du fromage, du lait et des œufs. | Bread, cheese, milk and eggs. |
+> Marinette nods
 > Camille enters right
+> Marinette bows
 Marinette: Excusez-moi, où est le rayon des produits laitiers ? | Excuse me, where is the dairy aisle? |
 Camille: Au fond du magasin, à gauche. | At the back of the store, on the left. |
+> Marinette nods
+@camera two shot
 Adrien: Et le pain, c'est où ? | And the bread, where is it? |
 Camille: Le pain est à l'entrée, à côté des caisses. | The bread is at the entrance, next to the checkouts. |
+> Adrien nods
 > Camille points right
+@camera close on Marinette
+> Marinette bows
 Marinette: Merci ! Il y a une promotion sur le fromage ? | Thanks! Is there a promotion on the cheese? |
+@camera medium on Camille
 Camille: Oui, deux fromages pour le prix d'un. | Yes, two cheeses for the price of one. |
 > Marinette cheers
+@camera close on Marinette
 Marinette: Génial ! On en prend deux. | Great! We'll take two. |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: le rayon | the aisle / section | luh ray-YON

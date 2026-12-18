@@ -1,14 +1,25 @@
 title: French Conversation for Beginners: Back to Work: Chatting With Colleagues (A1) | Day 25
-scene: coffee_shop
+scene: paris_street
 
 [story]
+@camera wide
+> a car arrives
+> Marinette enters left to 18
+& Adrien enters left to 82
+Marinette: C'est ici ! | Here it is!
+> both exit left
 @scene coffee_shop
+@camera close on Julien
+Julien: Bonjour ! | Hello!
 > the door opens
 > Marinette enters left to 18
 & Adrien enters left to 82
 > the door closes
-Julien: Bonjour ! | Hello!
+@camera wide
 Adrien: Bonjour Marinette ! Bonne année ! Tu as passé de bonnes vacances ? | Hello Marinette! Happy New Year! Did you have a good vacation? |
+> Marinette looks happy
+> Julien wipes the counter for 4
+@camera two shot
 Marinette: Oui, très bonnes, merci. J'étais chez mes parents. | Yes, very good, thanks. I was at my parents'. |
 Adrien: Moi, je suis resté à la maison. Je me suis bien reposé. | I stayed home. I rested well. |
 > Marinette holds a mug
@@ -16,9 +27,18 @@ Adrien: Moi, je suis resté à la maison. Je me suis bien reposé. | I stayed ho
 > Marinette drinks
 > Adrien drinks
 Marinette: Et maintenant, c'est la reprise. Qu'est-ce qu'on a aujourd'hui ? | And now it's back to work. What do we have today? |
+> Julien pours tea for 5
 Adrien: Une réunion à quatorze heures. | A meeting at two p.m. |
+> Marinette nods
+@camera close on Marinette
 Marinette: Ah oui ! J'ai préparé les documents. | Ah yes! I prepared the documents. |
+@camera close on Adrien
 Adrien: Alors, bon courage pour cette première journée ! | Then, good luck for this first day! |
+@camera wide
+> Marinette waves
+> the door opens
+> both exit left
+> the door closes
 
 [vocab]
 vocab: les vacances | the holidays | lay va-KAHNS
