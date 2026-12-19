@@ -1,0 +1,39 @@
+1
+00:00:18,080 --> 00:00:23,092
+Brr ! Il fait très froid aujourd'hui !
+Brr! It's very cold today!
+
+2
+00:00:23,192 --> 00:00:26,668
+Oui, il fait zéro degré.
+Yes, it's zero degrees.
+
+3
+00:00:27,668 --> 00:00:31,888
+La météo annonce de la neige pour demain.
+The forecast says snow for tomorrow.
+
+4
+00:00:31,988 --> 00:00:36,232
+Vraiment ? J'adore la neige !
+Really? I love snow!
+
+5
+00:00:38,032 --> 00:00:41,676
+Un chocolat chaud, ça réchauffe !
+A hot chocolate warms you up!
+
+6
+00:00:44,976 --> 00:00:49,172
+Beau manteau ! Il est chaud ?
+Nice coat! Is it warm?
+
+7
+00:00:50,572 --> 00:00:55,152
+Très chaud. Je l'ai acheté hier.
+Very warm. I bought it yesterday.
+
+8
+00:00:55,252 --> 00:00:58,800
+Regarde, le bus arrive !
+Look, the bus is coming!
