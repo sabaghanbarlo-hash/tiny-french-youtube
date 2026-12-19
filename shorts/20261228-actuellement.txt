@@ -1,0 +1,24 @@
+title: “Actuellement” Does NOT Mean “Actually”!
+scene: cafe
+
+[story]
+Adrien: « Actuellement », ça veut dire « actually », non ? | "Actuellement" means "actually", right?
+Marinette: Non ! « Actuellement », c'est « right now » ! | No! "Actuellement" is "right now"!
+Adrien: Quoi ?! Pas « actually » ? | What?! Not "actually"?
+Marinette: Non. Pour « actually », on dit « en fait ». | No. For "actually", we say "en fait".
+Adrien: En fait ? Comme « in fact » ? | "En fait"? Like "in fact"?
+Marinette: Oui ! « En fait, j'habite à Lyon. » | Yes! "Actually, I live in Lyon."
+Adrien: Et « actuellement » ? | And "actuellement"?
+Marinette: « Actuellement, il pleut. » | "Right now, it's raining."
+Adrien: Actuellement, je suis perdu ! | Right now, I'm lost!
+
+[vocab]
+vocab: actuellement | right now
+example: Actuellement, il pleut. | Right now, it's raining.
+vocab: en fait | actually
+example: En fait, j'habite à Lyon. | Actually, I live in Lyon.
+vocab: il pleut | it's raining
+example: Il pleut à Paris. | It's raining in Paris.
+
+[quiz]
+quiz: What does “actuellement” mean? | actually | right now | exactly | B | “Actuellement” means right now. Use “en fait” for actually.
