@@ -475,11 +475,6 @@
       "publish_at": "2026-12-18T15:00:00Z"
     },
     {
-      "kind": "short",
-      "file": "20261218-pere-noel.txt",
-      "publish_at": "2026-12-18T23:00:00Z"
-    },
-    {
       "kind": "story",
       "file": "20261219-buying-clothes-try-on.txt",
       "publish_at": "2026-12-19T12:00:00Z"
@@ -532,11 +527,6 @@
     },
     {
       "kind": "short",
-      "file": "20261221-sapin-de-noel.txt",
-      "publish_at": "2026-12-21T17:00:00Z"
-    },
-    {
-      "kind": "short",
       "file": "20261221-quoi.txt",
       "publish_at": "2026-12-21T23:00:00Z"
     },
@@ -549,11 +539,6 @@
       "kind": "short",
       "file": "20261222-gift.txt",
       "publish_at": "2026-12-22T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261222-pere-noel.txt",
-      "publish_at": "2026-12-22T17:00:00Z"
     },
     {
       "kind": "short",
@@ -595,11 +580,6 @@
       "kind": "short",
       "file": "20261224-reveillon.txt",
       "publish_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261224-vive-le-vent.txt",
-      "publish_at": "2026-12-24T17:00:00Z"
     },
     {
       "kind": "short",
@@ -674,11 +654,6 @@
     },
     {
       "kind": "short",
-      "file": "20261228-actuellement.txt",
-      "publish_at": "2026-12-28T17:00:00Z"
-    },
-    {
-      "kind": "short",
       "file": "20261228-new-year-3.txt",
       "publish_at": "2026-12-28T23:00:00Z"
     },
@@ -712,11 +687,6 @@
       "kind": "short",
       "file": "20261230-tonight.txt",
       "publish_at": "2026-12-30T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261230-magasin-not-magazine.txt",
-      "publish_at": "2026-12-30T17:00:00Z"
     },
     {
       "kind": "card",
@@ -793,11 +763,6 @@
       "kind": "short",
       "file": "20270103-try-on.txt",
       "publish_at": "2027-01-03T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270103-attendre-not-attend.txt",
-      "publish_at": "2027-01-03T17:00:00Z"
     },
     {
       "kind": "short",
