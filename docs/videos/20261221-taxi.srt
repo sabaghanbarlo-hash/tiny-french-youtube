@@ -1,0 +1,49 @@
+1
+00:00:21,789 --> 00:00:25,769
+Bonjour ! Vous allez où ?
+Hello! Where are you going?
+
+2
+00:00:25,869 --> 00:00:29,561
+À la gare de Lyon, s'il vous plaît.
+To Gare de Lyon, please.
+
+3
+00:00:30,561 --> 00:00:35,045
+D'accord. Vous avez des valises ?
+Okay. Do you have suitcases?
+
+4
+00:00:35,145 --> 00:00:38,453
+Oui, deux grandes valises.
+Yes, two big suitcases.
+
+5
+00:00:39,453 --> 00:00:43,457
+Pas de problème, je les mets dans le coffre.
+No problem, I'll put them in the trunk.
+
+6
+00:00:43,557 --> 00:00:46,481
+Combien de temps pour y aller ?
+How long to get there?
+
+7
+00:00:47,481 --> 00:00:51,773
+Vingt minutes, s'il n'y a pas de circulation.
+Twenty minutes, if there's no traffic.
+
+8
+00:00:51,873 --> 00:00:56,861
+Notre train part dans une heure. On a le temps !
+Our train leaves in an hour. We have time!
+
+9
+00:00:59,161 --> 00:01:04,917
+Voilà, nous sommes arrivés. Ça fait vingt-cinq euros.
+Here we are. That's twenty-five euros.
+
+10
+00:01:05,717 --> 00:01:09,121
+Tenez, gardez la monnaie.
+Here, keep the change.
