@@ -475,6 +475,11 @@
       "publish_at": "2026-12-18T15:00:00Z"
     },
     {
+      "kind": "short",
+      "file": "20261218-pere-noel.txt",
+      "publish_at": "2026-12-18T23:00:00Z"
+    },
+    {
       "kind": "story",
       "file": "20261219-buying-clothes-try-on.txt",
       "publish_at": "2026-12-19T12:00:00Z"
