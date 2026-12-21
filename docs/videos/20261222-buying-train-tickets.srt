@@ -1,0 +1,79 @@
+1
+00:00:26,866 --> 00:00:31,206
+Bonjour ! Je vous écoute.
+Hello! I'm listening.
+
+2
+00:00:32,806 --> 00:00:39,090
+Bonjour, madame. Deux billets pour Lyon, s'il vous plaît.
+Hello, ma'am. Two tickets to Lyon, please.
+
+3
+00:00:40,090 --> 00:00:43,254
+Aller simple ou aller-retour ?
+One way or round trip?
+
+4
+00:00:43,354 --> 00:00:46,734
+Aller-retour, s'il vous plaît.
+Round trip, please.
+
+5
+00:00:48,434 --> 00:00:51,022
+Pour quelle date ?
+For what date?
+
+6
+00:00:51,122 --> 00:00:55,534
+Pour demain matin, et retour dimanche soir.
+For tomorrow morning, and back Sunday evening.
+
+7
+00:00:57,234 --> 00:01:02,990
+Il y a un train à huit heures quinze. Il part du quai quatre.
+There's a train at 8:15. It leaves from platform four.
+
+8
+00:01:03,090 --> 00:01:07,022
+Parfait. C'est combien ?
+Perfect. How much is it?
+
+9
+00:01:08,022 --> 00:01:11,618
+Ça fait quatre-vingt-quatre euros pour les deux.
+That's eighty-four euros for the two.
+
+10
+00:01:13,018 --> 00:01:16,110
+Je peux payer par carte ?
+Can I pay by card?
+
+11
+00:01:17,810 --> 00:01:22,894
+Oui, bien sûr. Voici vos billets.
+Yes, of course. Here are your tickets.
+
+12
+00:01:24,794 --> 00:01:28,510
+Le train part à quelle heure, déjà ?
+What time does the train leave again?
+
+13
+00:01:29,510 --> 00:01:33,202
+À huit heures quinze, du quai quatre.
+At 8:15, from platform four.
+
+14
+00:01:34,602 --> 00:01:38,246
+N'oublie pas : huit heures quinze !
+Don't forget: 8:15!
+
+15
+00:01:40,446 --> 00:01:44,210
+Je ne vais pas être en retard, cette fois !
+I won't be late this time!
+
+16
+00:01:45,910 --> 00:01:48,426
+Bon voyage !
+Have a good trip!
