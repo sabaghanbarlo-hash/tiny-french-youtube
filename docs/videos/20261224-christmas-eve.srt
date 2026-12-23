@@ -1,0 +1,39 @@
+1
+00:00:28,414 --> 00:00:33,666
+Joyeux Noël ! Je vous ai apporté une bûche.
+Merry Christmas! I brought you a Yule log.
+
+2
+00:00:33,766 --> 00:00:39,570
+Oh, merci Bernard ! Entrez, installez-vous.
+Oh, thank you Bernard! Come in, make yourself at home.
+
+3
+00:00:40,970 --> 00:00:46,366
+Voulez-vous une boisson ? Du jus d'orange ou du vin chaud ?
+Would you like a drink? Orange juice or mulled wine?
+
+4
+00:00:46,466 --> 00:00:50,158
+Un vin chaud, avec plaisir.
+A mulled wine, with pleasure.
+
+5
+00:00:52,858 --> 00:00:56,238
+Mmm, c'est délicieux !
+Mmm, it's delicious!
+
+6
+00:00:56,338 --> 00:01:00,750
+À table ! Le dîner est prêt.
+Come to the table! Dinner is ready.
+
+7
+00:01:02,372 --> 00:01:07,600
+La bûche est incroyable ! Merci encore !
+The Yule log is amazing! Thanks again!
+
+8
+00:01:07,700 --> 00:01:10,768
+Joyeux Noël à tous !
+Merry Christmas, everyone!
