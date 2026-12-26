@@ -1,0 +1,44 @@
+1
+00:00:26,674 --> 00:00:31,926
+Bonjour, asseyez-vous. Qu'est-ce qui ne va pas ?
+Hello, sit down. What's wrong?
+
+2
+00:00:33,326 --> 00:00:37,042
+J'ai mal à la gorge et j'ai de la fièvre.
+I have a sore throat and a fever.
+
+3
+00:00:38,042 --> 00:00:40,486
+Depuis quand ?
+Since when?
+
+4
+00:00:40,586 --> 00:00:43,390
+Depuis deux jours.
+For two days.
+
+5
+00:00:45,090 --> 00:00:50,246
+Ouvrez la bouche, s'il vous plaît. Dites « ah ».
+Open your mouth, please. Say "ah".
+
+6
+00:00:50,346 --> 00:00:52,718
+Ahhh...
+Ahhh...
+
+7
+00:00:53,718 --> 00:00:59,402
+Vous avez une angine. Je vous prescris des médicaments.
+You have a throat infection. I'm prescribing medicine.
+
+8
+00:01:00,202 --> 00:01:04,374
+Prenez-les trois fois par jour et buvez beaucoup d'eau.
+Take them three times a day and drink a lot of water.
+
+9
+00:01:05,974 --> 00:01:09,330
+Merci, docteur.
+Thank you, doctor.
