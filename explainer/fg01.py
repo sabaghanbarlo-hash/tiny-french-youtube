@@ -1,0 +1,16 @@
+from fg_common import *
+BEATS=[
+ B('intro',[n('Salut !'),e('This lesson is about the most important French verb.'),n('Être.'),e('To be. You will learn its forms, when to say tu or vous, and how to choose between two ways of saying he is.')],[[c('être','to be','yellow',2,150)]],wave=True),
+ B('class',[e('Être changes completely with the person, so learn each pair as one little block. First, one person.'),n('Je suis.'),e('I am.'),n('Tu es.'),e('You are.'),n('Il est, elle est.'),e('He is, she is.')],[[c('je suis','I am','green',1),c('tu es','you are','blue',3)],[c('il est','he is','orange',5),c('elle est','she is','pink',5)]],pose='point'),
+ B('class',[e('Now more than one person.'),n('Nous sommes.'),e('We are.'),n('Vous êtes.'),e('You are.'),n('Ils sont, elles sont.'),e('They are.')],[[c('nous sommes','we are','green',1)],[c('vous êtes','you are','blue',3)],[c('ils sont','they are','orange',5),c('elles sont','they are','pink',5)]],pose='point'),
+ B('class',[e('In everyday speech, French people often say on for we. It takes the same form as he.'),n('On est amis.'),e('We are friends.')],[[c('on est = we are','everyday French','yellow',0)],[c('On est amis.','We are friends.','green',1)]]),
+ B('class',[e('A sound tip. The last letters here are silent, so these two sound the same.'),n('Es.'),n('Est.')],[[c('es','you are','blue',1,130),c('=','same sound'),c('est','he is','orange',2,130)]],expr='surprised'),
+ B('street',[e('French has two words for you. Use tu for one person you are close to, or a child.'),n('Tu es mon ami.'),e('Use vous for one person you do not know well, and for any group.'),n('Vous êtes madame Dupont ?'),e('Not sure? Start with vous.')],[[c('tu','friend · family · child','blue',0,100),c('vous','polite · or a group','orange',2,100)],[c('Tu es mon ami.','You are my friend.','blue',1,56)],[c('Vous êtes madame Dupont ?','Are you Mrs Dupont?','orange',3,56)]],friend='Adrien'),
+ B('class',[e('Now a famous trap. When a noun has a little word before it, like a, the, or my, say it this way.'),n('C’est un café.'),n('C’est mon ami.'),e('A name works the same way.'),n('C’est Léa.')],[[c('c’est + un / le / mon + noun','','yellow',0,62)],[c('C’est un café.','It is a café.','green',1)],[c('C’est mon ami.','He is my friend.','green',2)],[c('C’est Léa.','That is Léa.','green',4)]],pose='point'),
+ B('class',[e('But with a describing word, or with a job or nationality on its own, use il est or elle est.'),n('Il est grand.'),n('Elle est étudiante.'),e('And to react to a situation, go back to the first one.'),n('C’est super !')],[[c('il / elle est + adjective, job, nationality','','yellow',0,52)],[c('Il est grand.','He is tall.','orange',1)],[c('Elle est étudiante.','She is a student.','pink',2)],[c('C’est super !','That’s great!','green',4)]],pose='point'),
+ *dialogue('the-verb-etre'),
+ quiz('How do you say: we are friends? Use on.','We are friends.','On est amis.'),
+ quiz('You meet an older woman. How do you ask: are you Mrs Dupont?','Are you Mrs Dupont?','Vous êtes madame Dupont ?'),
+ quiz('How do you say: she is a student?','She is a student.','Elle est étudiante.'),
+ B('intro',[e('Great work! Say the forms aloud once a day until they feel automatic.'),n('À bientôt !')],[[c('À bientôt !','See you soon!','yellow',1,110)]],wave=True,expr='joy'),
+]

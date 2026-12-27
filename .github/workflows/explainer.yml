@@ -1,0 +1,39 @@
+name: Render grammar explainers
+on:
+  push:
+    paths: ['explainer/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: sabaghanbarlo-hash/tiny-french
+          path: site
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk fonts-noto-core fonts-dejavu-core
+      - run: pip install -r requirements.txt
+      - name: Render
+        env:
+          SITE: ${{ github.workspace }}/site
+        run: |
+          mkdir -p out
+          python explainer/engine.py fg01 out/fg-01-the-verb-etre-v2.mp4
+          python explainer/engine.py fg02 out/fg-02-the-verb-avoir-v2.mp4
+      - name: Publish
+        run: |
+          rm -rf site
+          cp out/* docs/videos/
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add docs/videos
+          git commit -m "Grammar explainer videos: etre and avoir"
+          git pull --rebase
+          git push
