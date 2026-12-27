@@ -185,3 +185,12 @@ Every day: Short A at 15:00 UTC (10:00 ET), Short B at 23:00 UTC (18:00 ET). Fir
 
 ### Native-speaker check
 The French is AI-written and not native-verified. Worth a look first: the "je suis plein" script, the "je suis crevé" slang line, the "ça m'est égal" line and the "Meilleurs voeux" New Year line.
+
+## Daily lesson videos (YouTube Shorts)
+
+| Date | Time (UTC) | Video |
+|---|---|---|
+| 2026-12-29 | 21:00 | Day 1: morning routine |
+| 2026-12-30 | 21:00 | Day 2: ordering at a café |
+
+To add more: write a script in tiny-scene-reels/scenes/day/ and add its date to `schedule.json`.
