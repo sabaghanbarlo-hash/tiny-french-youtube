@@ -1,0 +1,44 @@
+1
+00:00:27,202 --> 00:00:31,902
+Bonjour ! Combien de personnes ?
+Hello! How many people?
+
+2
+00:00:32,002 --> 00:00:35,550
+Deux adultes, s'il vous plaît.
+Two adults, please.
+
+3
+00:00:36,550 --> 00:00:41,082
+Voulez-vous le tarif normal ou le tarif réduit ?
+Do you want the regular rate or the reduced rate?
+
+4
+00:00:41,182 --> 00:00:45,978
+Je suis étudiante. J'ai une carte.
+I'm a student. I have a card.
+
+5
+00:00:47,678 --> 00:00:54,682
+Alors, un tarif normal et un tarif réduit. Ça fait quinze euros.
+Then one regular and one reduced. That's fifteen euros.
+
+6
+00:00:54,782 --> 00:00:57,874
+Le musée ferme à quelle heure ?
+What time does the museum close?
+
+7
+00:00:58,874 --> 00:01:04,222
+À dix-huit heures. Les audioguides sont à gauche.
+At six p.m. The audio guides are on the left.
+
+8
+00:01:05,022 --> 00:01:09,938
+Merci ! Les photos sont autorisées ?
+Thanks! Are photos allowed?
+
+9
+00:01:11,338 --> 00:01:16,470
+Oui, mais sans flash. Bonne visite !
+Yes, but without flash. Enjoy your visit!
