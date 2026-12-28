@@ -1,0 +1,44 @@
+1
+00:00:21,861 --> 00:00:27,881
+Bonjour ! Ce matin, les croissants sortent du four !
+Hello! This morning the croissants just came out of the oven!
+
+2
+00:00:27,981 --> 00:00:33,041
+Ça sent tellement bon ! Je prends un croissant.
+It smells so good! I'll take a croissant.
+
+3
+00:00:34,441 --> 00:00:37,269
+Au beurre ou aux amandes ?
+Butter or almond?
+
+4
+00:00:37,369 --> 00:00:40,533
+Au beurre, s'il vous plaît.
+Butter, please.
+
+5
+00:00:43,133 --> 00:00:47,137
+Et moi, je voudrais une tarte au citron.
+And I'd like a lemon tart.
+
+6
+00:00:47,237 --> 00:00:50,233
+Une petite ou une grande ?
+A small or a big one?
+
+7
+00:00:51,233 --> 00:00:54,925
+Une petite, pour deux personnes.
+A small one, for two people.
+
+8
+00:00:55,725 --> 00:01:00,617
+Voilà ! Ça fait neuf euros cinquante.
+Here you go! That's nine euros fifty.
+
+9
+00:01:06,017 --> 00:01:09,877
+Mmm, ce croissant est parfait !
+Mmm, this croissant is perfect!
