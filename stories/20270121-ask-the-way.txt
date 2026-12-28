@@ -1,0 +1,46 @@
+title: French Conversation Practice: Asking the Way | Day 36
+scene: street
+
+[story]
+@camera wide
+@scene street
+@camera two shot
+Marinette: Excusez-moi, où est le musée ? | Excuse me, where is the museum? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Allez tout droit. | Go straight ahead. | 
+> Marinette nods
+@camera two shot
+Marinette: Et après ? | And then? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Tournez à droite. | Turn right. | 
+> Marinette nods
+@camera two shot
+Marinette: C'est loin ? | Is it far? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Non, à cinq minutes. | No, five minutes away. | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: tout droit | straight ahead | too DRWAH
+example: Allez tout droit. | Go straight ahead.
+vocab: à droite | on the right | ah DRWAHT
+example: Allez tout droit. | Go straight ahead.
+vocab: c'est loin | it's far | say LWAN
+example: C'est loin ? | Is it far?
+
+[grammar]
+grammar: Où est + place ? | Ask where something is
+example: Excusez-moi, où est le musée ? | Excuse me, where is the museum?
+
+[quiz]
+quiz: What does tout droit mean? | straight ahead | on the right | it's far | A | tout droit means straight ahead.
+quiz: What does à droite mean? | straight ahead | on the right | it's far | B | à droite means on the right.
+quiz: What does c'est loin mean? | straight ahead | on the right | it's far | C | c'est loin means it's far.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

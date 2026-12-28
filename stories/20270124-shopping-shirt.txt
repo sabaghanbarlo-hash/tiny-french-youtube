@@ -1,0 +1,46 @@
+title: French Conversation Practice: Buying a Shirt | Day 37
+scene: store
+
+[story]
+@camera wide
+@scene store
+@camera two shot
+Marinette: Je peux essayer cette chemise ? | Can I try this shirt? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Bien sûr, quelle taille ? | Of course, what size? | 
+> Marinette nods
+@camera two shot
+Marinette: Une taille moyenne. | A medium size. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Les cabines sont là. | The fitting rooms are there. | 
+> Marinette nods
+@camera two shot
+Marinette: Elle me va bien ? | Does it suit me? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Très bien ! | Very well! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: essayer | to try on | ay-say-YAY
+example: Je peux essayer cette chemise ? | Can I try this shirt?
+vocab: la taille | the size | lah TIE
+example: Bien sûr, quelle taille ? | Of course, what size?
+vocab: les cabines | fitting rooms | lay ka-BEEN
+example: Les cabines sont là. | The fitting rooms are there.
+
+[grammar]
+grammar: Je peux + verb ? | Ask permission
+example: Je peux essayer cette chemise ? | Can I try this shirt?
+
+[quiz]
+quiz: What does essayer mean? | to try on | the size | fitting rooms | A | essayer means to try on.
+quiz: What does la taille mean? | to try on | the size | fitting rooms | B | la taille means the size.
+quiz: What does les cabines mean? | to try on | the size | fitting rooms | C | les cabines means fitting rooms.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,46 @@
+title: French Conversation Practice: The Train Is Late | Day 38
+scene: station
+
+[story]
+@camera wide
+@scene station
+@camera two shot
+Marinette: Le train est en retard ? | Is the train late? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Oui, de dix minutes. | Yes, by ten minutes. | 
+> Marinette nods
+@camera two shot
+Marinette: C'est quel quai ? | Which platform is it? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Le quai numéro deux. | Platform number two. | 
+> Marinette nods
+@camera two shot
+Marinette: On prend un café ? | Shall we get a coffee? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Bonne idée ! | Good idea! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: en retard | late | ahn ruh-TAR
+example: Le train est en retard ? | Is the train late?
+vocab: le quai | the platform | luh KAY
+example: C'est quel quai ? | Which platform is it?
+vocab: bonne idée | good idea | bun ee-DAY
+example: Bonne idée ! | Good idea!
+
+[grammar]
+grammar: On + verb ? | Suggest doing something
+example: Le train est en retard ? | Is the train late?
+
+[quiz]
+quiz: What does en retard mean? | late | the platform | good idea | A | en retard means late.
+quiz: What does le quai mean? | late | the platform | good idea | B | le quai means the platform.
+quiz: What does bonne idée mean? | late | the platform | good idea | C | bonne idée means good idea.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,18 @@
+title: "Beaucoup Des" Is Wrong! Say This
+scene: park
+
+[story]
+Adrien: J'ai beaucoup des amis. | I have lots of friends. (wrong)
+Marinette: Pas « des » ! | Not "des"!
+Marinette: J'ai beaucoup d'amis. | I have lots of friends.
+Adrien: J'ai beaucoup d'amis. | I have lots of friends.
+
+[vocab]
+vocab: J'ai beaucoup d'amis. | I have lots of friends.
+example: J'ai beaucoup d'amis. | I have lots of friends.
+
+[quiz]
+quiz: Which one is right? | J'ai beaucoup des amis. | J'ai beaucoup d'amis. | Pas « des » ! | B | "J'ai beaucoup d'amis." means I have lots of friends.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

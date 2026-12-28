@@ -1,0 +1,18 @@
+title: Never Say "Je Suis Excité" in French!
+scene: cafe
+
+[story]
+Marinette: Je suis très excité ! | I'm very aroused!
+Adrien: Pardon ?! | Excuse me?!
+Adrien: J'ai très hâte ! | I can't wait!
+Marinette: J'ai très hâte ! | I can't wait!
+
+[vocab]
+vocab: J'ai très hâte ! | I can't wait!
+example: J'ai très hâte ! | I can't wait!
+
+[quiz]
+quiz: Which one is right? | Je suis très excité ! | J'ai très hâte ! | Pardon ?! | B | "J'ai très hâte !" means I can't wait!
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

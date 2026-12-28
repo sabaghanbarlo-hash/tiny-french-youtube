@@ -1,0 +1,46 @@
+title: French Conversation Practice: A Cold at the Pharmacy | Day 35
+scene: store
+
+[story]
+@camera wide
+@scene store
+@camera two shot
+Marinette: Bonjour, j'ai mal à la gorge. | Hello, I have a sore throat. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Depuis quand ? | Since when? | 
+> Marinette nods
+@camera two shot
+Marinette: Depuis deux jours. | For two days. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Vous avez de la fièvre ? | Do you have a fever? | 
+> Marinette nods
+@camera two shot
+Marinette: Non, pas de fièvre. | No, no fever. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Voici des pastilles. | Here are some lozenges. | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: la gorge | the throat | lah GORZH
+example: Bonjour, j'ai mal à la gorge. | Hello, I have a sore throat.
+vocab: la fièvre | a fever | lah FYEH-vruh
+example: Vous avez de la fièvre ? | Do you have a fever?
+vocab: des pastilles | lozenges | day pas-TEE-yuh
+example: Non, pas de fièvre. | No, no fever.
+
+[grammar]
+grammar: J'ai mal à + body part | Say what hurts
+example: Bonjour, j'ai mal à la gorge. | Hello, I have a sore throat.
+
+[quiz]
+quiz: What does la gorge mean? | the throat | a fever | lozenges | A | la gorge means the throat.
+quiz: What does la fièvre mean? | the throat | a fever | lozenges | B | la fièvre means a fever.
+quiz: What does des pastilles mean? | the throat | a fever | lozenges | C | des pastilles means lozenges.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

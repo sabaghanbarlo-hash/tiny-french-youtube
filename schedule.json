@@ -1,1042 +1,1282 @@
 {
-  "paused": false,
-  "lookahead_hours": 48,
-  "min_lead_minutes": 20,
-  "timezone_note": "All times are UTC. 15:00Z = 10:00 US Eastern (EST); 23:00Z = 18:00 EST; 22:00Z = 17:00 EST; 16:00Z = 11:00 EST.",
-  "already_uploaded_private": [
-    {
-      "video_id": "4JEhdNZebeY",
-      "title": "Ep.1 A Rainy Day in Paris",
-      "publish_at": "2026-11-01T15:00:00Z"
-    },
-    {
-      "video_id": "E9asTQqOZxc",
-      "title": "3 French Phrases for the Bakery",
-      "publish_at": "2026-11-02T23:00:00Z"
-    }
-  ],
-  "items": [
-    {
-      "kind": "lesson",
-      "file": "20261103-greetings-through-the-day.txt",
-      "publish_at": "2026-11-03T15:00:00Z",
-      "title": "Greetings Through the Day"
-    },
-    {
-      "kind": "short",
-      "file": "20261104-stop-saying-just-merci.txt",
-      "publish_at": "2026-11-04T23:00:00Z",
-      "title": "Stop Saying Just “Merci”! 3 Ways to Say Thank You in French"
-    },
-    {
-      "kind": "short",
-      "file": "20261105-how-to-say-i-dont-understand.txt",
-      "publish_at": "2026-11-05T23:00:00Z",
-      "title": "How to Say “I Don't Understand” in French (3 Useful Phrases)"
-    },
-    {
-      "kind": "short",
-      "file": "20261106-polite-vs-rude-i-want.txt",
-      "publish_at": "2026-11-06T22:00:00Z",
-      "title": "Polite vs Rude: How to Say “I Want” in French (Not Je Veux!)"
-    },
-    {
-      "kind": "short",
-      "file": "20261107-bonjour-or-salut.txt",
-      "publish_at": "2026-11-07T16:00:00Z",
-      "title": "Bonjour or Salut? Don't Say the Wrong Hello in French"
-    },
-    {
-      "kind": "story",
-      "file": "20261108-a-day-at-the-fun-fair.txt",
-      "publish_at": "2026-11-08T15:00:00Z",
-      "title": "A Day at the Fun Fair"
-    },
-    {
-      "kind": "short",
-      "file": "20261109-how-to-say-no.txt",
-      "publish_at": "2026-11-09T23:00:00Z",
-      "title": "How to Say “No” in French Without Sounding Rude"
-    },
-    {
-      "kind": "lesson",
-      "file": "20261110-introducing-yourself.txt",
-      "publish_at": "2026-11-10T15:00:00Z",
-      "title": "Introducing Yourself"
-    },
-    {
-      "kind": "short",
-      "file": "20261111-french-you-hear-at-cafes.txt",
-      "publish_at": "2026-11-11T23:00:00Z",
-      "title": "3 French Phrases You'll Hear at Every Café (Understand Them!)"
-    },
-    {
-      "kind": "short",
-      "file": "20261112-count-to-ten.txt",
-      "publish_at": "2026-11-12T23:00:00Z",
-      "title": "Count to 10 in French in 20 Seconds"
-    },
-    {
-      "kind": "short",
-      "file": "20261113-dont-say-je-suis-chaud.txt",
-      "publish_at": "2026-11-13T22:00:00Z",
-      "title": "Don't Say “Je Suis Chaud”! Say This Instead in French"
-    },
-    {
-      "kind": "short",
-      "file": "20261114-youre-welcome.txt",
-      "publish_at": "2026-11-14T16:00:00Z",
-      "title": "3 Ways to Say “You're Welcome” in French (Not Just De Rien)"
-    },
-    {
-      "kind": "story",
-      "file": "20261115-a-walk-in-paris.txt",
-      "publish_at": "2026-11-15T15:00:00Z",
-      "title": "A Walk in Paris"
-    },
-    {
-      "kind": "short",
-      "file": "20261116-excuse-me.txt",
-      "publish_at": "2026-11-16T23:00:00Z",
-      "title": "3 Ways to Say “Excuse Me” in French (Pardon, Excusez-moi…)"
-    },
-    {
-      "kind": "lesson",
-      "file": "20261117-numbers-and-prices.txt",
-      "publish_at": "2026-11-17T15:00:00Z",
-      "title": "Numbers and Prices"
-    },
-    {
-      "kind": "short",
-      "file": "20261118-i-dont-care-polite-to-rude.txt",
-      "publish_at": "2026-11-18T15:00:00Z",
-      "title": "\"I Don't Care\" in French: From Polite to Rude"
-    },
-    {
-      "kind": "short",
-      "file": "20261118-where-is-the-toilet.txt",
-      "publish_at": "2026-11-18T23:00:00Z",
-      "title": "How to Ask “Where Is the Toilet?” in French (You'll Need It!)"
-    },
-    {
-      "kind": "short",
-      "file": "20261119-ask-for-the-bill-polite-to-rude.txt",
-      "publish_at": "2026-11-19T15:00:00Z",
-      "title": "Ask for the Bill in French: From Polite to Rude"
-    },
-    {
-      "kind": "short",
-      "file": "20261119-introduce-yourself.txt",
-      "publish_at": "2026-11-19T23:00:00Z",
-      "title": "Introduce Yourself in French in 20 Seconds (Beginner Script)"
-    },
-    {
-      "kind": "short",
-      "file": "20261120-no-thanks-polite-to-rude.txt",
-      "publish_at": "2026-11-20T15:00:00Z",
-      "title": "Say \"No Thanks\" in French: From Polite to Rude"
-    },
-    {
-      "kind": "short",
-      "file": "20261120-its-delicious.txt",
-      "publish_at": "2026-11-20T22:00:00Z",
-      "title": "How to Compliment Food in French: “C'est Délicieux !” and More"
-    },
-    {
-      "kind": "short",
-      "file": "20261121-marinettes-suitcase-is-gone.txt",
-      "publish_at": "2026-11-21T15:00:00Z",
-      "title": "Marinette's Suitcase Is Gone at the Airport!"
-    },
-    {
-      "kind": "short",
-      "file": "20261121-better-goodbyes.txt",
-      "publish_at": "2026-11-21T16:00:00Z",
-      "title": "Don't Just Say “Au Revoir”! 3 Better Goodbyes in French"
-    },
-    {
-      "kind": "short",
-      "file": "20261122-the-baker-said-ah-non.txt",
-      "publish_at": "2026-11-22T15:00:00Z",
-      "title": "The Baker Said \"Ah Non!\" What Did Adrien Forget?"
-    },
-    {
-      "kind": "short",
-      "file": "20261123-je-suis-faim-the-waiter-laughed.txt",
-      "publish_at": "2026-11-23T15:00:00Z",
-      "title": "Adrien Said \"Je Suis Faim\" and the Waiter Laughed. Why?"
-    },
-    {
-      "kind": "story",
-      "file": "20261123-au-marche-de-noel.txt",
-      "publish_at": "2026-11-23T19:00:00Z",
-      "title": "Au Marché de Noël"
-    },
-    {
-      "kind": "short",
-      "file": "20261123-bonsoir-or-bonne-nuit.txt",
-      "publish_at": "2026-11-23T23:00:00Z",
-      "title": "Bonsoir or Bonne Nuit? Don't Say Good Night Too Early in French"
-    },
-    {
-      "kind": "short",
-      "file": "20261124-checking-in-at-a-paris-hotel.txt",
-      "publish_at": "2026-11-24T15:00:00Z",
-      "title": "Checking In at a Paris Hotel: French Dialogue for Beginners"
-    },
-    {
-      "kind": "story",
-      "file": "20261124-a-la-pharmacie.txt",
-      "publish_at": "2026-11-24T19:00:00Z",
-      "title": "À la Pharmacie"
-    },
-    {
-      "kind": "short",
-      "file": "20261125-actuellement-does-not-mean-actually.txt",
-      "publish_at": "2026-11-25T15:00:00Z",
-      "title": "\"Actuellement\" Does NOT Mean \"Actually\" in French"
-    },
-    {
-      "kind": "story",
-      "file": "20261125-une-journee-avec-adrien.txt",
-      "publish_at": "2026-11-25T19:00:00Z",
-      "title": "Une Journée avec Adrien"
-    },
-    {
-      "kind": "short",
-      "file": "20261125-tu-or-vous.txt",
-      "publish_at": "2026-11-25T23:00:00Z",
-      "title": "Tu or Vous? The Easy Rule for Saying “You” in French"
-    },
-    {
-      "kind": "story",
-      "file": "20261126-des-vetements-pour-lhiver.txt",
-      "publish_at": "2026-11-26T12:00:00Z",
-      "title": "Des Vêtements pour l'Hiver"
-    },
-    {
-      "kind": "short",
-      "file": "20261126-do-you-speak-english.txt",
-      "publish_at": "2026-11-26T23:00:00Z",
-      "title": "How to Ask “Do You Speak English?” in French (Politely!)"
-    },
-    {
-      "kind": "story",
-      "file": "20261127-ma-famille.txt",
-      "publish_at": "2026-11-27T17:00:00Z",
-      "title": "Ma Famille"
-    },
-    {
-      "kind": "short",
-      "file": "20261127-how-much-is-it.txt",
-      "publish_at": "2026-11-27T22:00:00Z",
-      "title": "How to Ask “How Much Is It?” in French (Too Expensive!)"
-    },
-    {
-      "kind": "short",
-      "file": "20261128-cheers-in-french.txt",
-      "publish_at": "2026-11-28T16:00:00Z",
-      "title": "How to Say “Cheers!” in French (Santé!) and More"
-    },
-    {
-      "kind": "story",
-      "file": "20261128-des-crepes-pour-tout-le-monde.txt",
-      "publish_at": "2026-11-28T20:00:00Z",
-      "title": "Des Crêpes pour Tout le Monde"
-    },
-    {
-      "kind": "story",
-      "file": "20261129-un-pique-nique-au-parc.txt",
-      "publish_at": "2026-11-29T15:00:00Z",
-      "title": "Un Pique-nique au Parc"
-    },
-    {
-      "kind": "story",
-      "file": "20261130-a-la-boulangerie.txt",
-      "publish_at": "2026-11-30T14:00:00Z",
-      "title": "À la Boulangerie"
-    },
-    {
-      "kind": "story",
-      "file": "20261201-le-nouveau-voisin.txt",
-      "publish_at": "2026-12-01T14:00:00Z",
-      "title": "Le Nouveau Voisin"
-    },
-    {
-      "kind": "story",
-      "file": "20261202-un-cafe-sil-vous-plait.txt",
-      "publish_at": "2026-12-02T12:00:00Z",
-      "title": "Un Café, S'il Vous Plaît"
-    },
-    {
-      "kind": "story",
-      "file": "20261203-le-train-de-neuf-heures.txt",
-      "publish_at": "2026-12-03T12:00:00Z",
-      "title": "Le Train de Neuf Heures"
-    },
-    {
-      "kind": "story",
-      "file": "20261204-perdue-dans-paris.txt",
-      "publish_at": "2026-12-04T17:00:00Z",
-      "title": "Perdue dans Paris"
-    },
-    {
-      "kind": "story",
-      "file": "20261205-la-premiere-neige.txt",
-      "publish_at": "2026-12-05T20:00:00Z",
-      "title": "La Première Neige"
-    },
-    {
-      "kind": "short",
-      "file": "20261206-carafe.txt",
-      "publish_at": "2026-12-06T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261206-je-suis-plein.txt",
-      "publish_at": "2026-12-06T23:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261207-un-cafe.txt",
-      "publish_at": "2026-12-07T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261207-je-taime.txt",
-      "publish_at": "2026-12-07T23:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261208-metro.txt",
-      "publish_at": "2026-12-08T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261208-bof.txt",
-      "publish_at": "2026-12-08T23:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261209-lost.txt",
-      "publish_at": "2026-12-09T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261209-zut.txt",
-      "publish_at": "2026-12-09T23:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261210-repeat.txt",
-      "publish_at": "2026-12-10T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261210-a-tes-souhaits.txt",
-      "publish_at": "2026-12-10T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261211-introducing-yourself.txt",
-      "publish_at": "2026-12-11T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261211-slowly.txt",
-      "publish_at": "2026-12-11T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261211-ice-cream.txt",
-      "publish_at": "2026-12-11T19:00:00Z",
-      "title": "Ordering Ice Cream in French"
-    },
-    {
-      "kind": "short",
-      "file": "20261211-salt.txt",
-      "publish_at": "2026-12-11T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261212-ordering-dinner.txt",
-      "publish_at": "2026-12-12T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261212-time.txt",
-      "publish_at": "2026-12-12T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261212-agree.txt",
-      "publish_at": "2026-12-12T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261213-hotel-check-in.txt",
-      "publish_at": "2026-12-13T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261213-envie.txt",
-      "publish_at": "2026-12-13T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261213-je-suis-fini.txt",
-      "publish_at": "2026-12-13T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261214-time-and-schedule.txt",
-      "publish_at": "2026-12-14T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261214-is-it-open.txt",
-      "publish_at": "2026-12-14T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261214-fruit-at-the-market.txt",
-      "publish_at": "2026-12-14T19:00:00Z",
-      "title": "Buying Fruit at the Market"
-    },
-    {
-      "kind": "short",
-      "file": "20261214-ropes.txt",
-      "publish_at": "2026-12-14T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261215-directions-to-the-metro.txt",
-      "publish_at": "2026-12-15T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261215-metro-ticket.txt",
-      "publish_at": "2026-12-15T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261215-la-bise.txt",
-      "publish_at": "2026-12-15T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261216-supermarket.txt",
-      "publish_at": "2026-12-16T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261216-not-sure.txt",
-      "publish_at": "2026-12-16T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261216-pomme-de-terre.txt",
-      "publish_at": "2026-12-16T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261216-ca-marche.txt",
-      "publish_at": "2026-12-16T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261217-post-office.txt",
-      "publish_at": "2026-12-17T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261217-headache.txt",
-      "publish_at": "2026-12-17T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261217-hot-chocolate.txt",
-      "publish_at": "2026-12-17T19:00:00Z",
-      "title": "Hot Chocolate at the Café"
-    },
-    {
-      "kind": "short",
-      "file": "20261217-awesome.txt",
-      "publish_at": "2026-12-17T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261218-hobbies.txt",
-      "publish_at": "2026-12-18T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261218-vegetarian.txt",
-      "publish_at": "2026-12-18T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261218-pere-noel.txt",
-      "publish_at": "2026-12-18T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261219-buying-clothes-try-on.txt",
-      "publish_at": "2026-12-19T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261219-rendez-vous.txt",
-      "publish_at": "2026-12-19T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261219-whatsthis-fruits.txt",
-      "publish_at": "2026-12-19T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261219-hot-chocolate.txt",
-      "publish_at": "2026-12-19T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261220-weather.txt",
-      "publish_at": "2026-12-20T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261220-snow.txt",
-      "publish_at": "2026-12-20T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261220-picnic-in-the-park.txt",
-      "publish_at": "2026-12-20T19:00:00Z",
-      "title": "A Picnic in the Park"
-    },
-    {
-      "kind": "short",
-      "file": "20261220-bonnes-fetes.txt",
-      "publish_at": "2026-12-20T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261221-taxi.txt",
-      "publish_at": "2026-12-21T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261221-opens.txt",
-      "publish_at": "2026-12-21T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261221-glue-sapin.txt",
-      "publish_at": "2026-12-21T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261221-quoi.txt",
-      "publish_at": "2026-12-21T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261222-buying-train-tickets.txt",
-      "publish_at": "2026-12-22T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261222-gift.txt",
-      "publish_at": "2026-12-22T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261222-glue-bonhomme.txt",
-      "publish_at": "2026-12-22T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261222-creve.txt",
-      "publish_at": "2026-12-22T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261223-christmas-dinner-prep.txt",
-      "publish_at": "2026-12-23T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261223-buche.txt",
-      "publish_at": "2026-12-23T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261223-trying-on-a-scarf.txt",
-      "publish_at": "2026-12-23T19:00:00Z",
-      "title": "Trying on a Scarf"
-    },
-    {
-      "kind": "card",
-      "file": "20261223-soixante-dix.txt",
-      "publish_at": "2026-12-23T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261223-bon-courage.txt",
-      "publish_at": "2026-12-23T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261224-christmas-eve.txt",
-      "publish_at": "2026-12-24T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261224-reveillon.txt",
-      "publish_at": "2026-12-24T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261224-glue-ananas.txt",
-      "publish_at": "2026-12-24T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261224-open-gift.txt",
-      "publish_at": "2026-12-24T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261225-christmas-gifts.txt",
-      "publish_at": "2026-12-25T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261225-joyeux-noel.txt",
-      "publish_at": "2026-12-25T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261225-pas-grave.txt",
-      "publish_at": "2026-12-25T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261226-cooking-soup-together.txt",
-      "publish_at": "2026-12-26T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261226-good-christmas.txt",
-      "publish_at": "2026-12-26T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261226-making-soup.txt",
-      "publish_at": "2026-12-26T19:00:00Z",
-      "title": "Making Soup at Home"
-    },
-    {
-      "kind": "card",
-      "file": "20261226-tire-bouchon.txt",
-      "publish_at": "2026-12-26T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261226-rhume.txt",
-      "publish_at": "2026-12-26T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261227-doctor.txt",
-      "publish_at": "2026-12-27T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261227-free.txt",
-      "publish_at": "2026-12-27T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261227-je-dois-y-aller.txt",
-      "publish_at": "2026-12-27T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261228-museum-tickets.txt",
-      "publish_at": "2026-12-28T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261228-favorite-dish.txt",
-      "publish_at": "2026-12-28T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261228-glue-bonjour.txt",
-      "publish_at": "2026-12-28T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261228-new-year-3.txt",
-      "publish_at": "2026-12-28T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261229-making-plans.txt",
-      "publish_at": "2026-12-29T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261229-resolution.txt",
-      "publish_at": "2026-12-29T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20261229-a-rainy-walk.txt",
-      "publish_at": "2026-12-29T19:00:00Z",
-      "title": "A Rainy Walk"
-    },
-    {
-      "kind": "short",
-      "file": "20261229-bonne-route.txt",
-      "publish_at": "2026-12-29T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261230-patisserie.txt",
-      "publish_at": "2026-12-30T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261230-tonight.txt",
-      "publish_at": "2026-12-30T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261230-glue-tournesol.txt",
-      "publish_at": "2026-12-30T17:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20261230-whatsthis-animals.txt",
-      "publish_at": "2026-12-30T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261230-ca-mest-egal.txt",
-      "publish_at": "2026-12-30T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20261231-new-years-eve.txt",
-      "publish_at": "2026-12-31T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261231-saint-sylvestre.txt",
-      "publish_at": "2026-12-31T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20261231-countdown.txt",
-      "publish_at": "2026-12-31T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270101-bonne-annee-story.txt",
-      "publish_at": "2027-01-01T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270101-bonne-annee.txt",
-      "publish_at": "2027-01-01T15:00:00Z"
-    },
-    {
-      "kind": "scene",
-      "file": "20270101-at-the-zoo.txt",
-      "publish_at": "2027-01-01T19:00:00Z",
-      "title": "A Day at the Zoo"
-    },
-    {
-      "kind": "short",
-      "file": "20270101-janvier.txt",
-      "publish_at": "2027-01-01T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270102-market-fruit-vegetables.txt",
-      "publish_at": "2027-01-02T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270102-galette.txt",
-      "publish_at": "2027-01-02T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270102-quiz-avoir.txt",
-      "publish_at": "2027-01-02T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270102-en-vacances.txt",
-      "publish_at": "2027-01-02T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270103-moving-in.txt",
-      "publish_at": "2027-01-03T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270103-try-on.txt",
-      "publish_at": "2027-01-03T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270103-glue-papillon.txt",
-      "publish_at": "2027-01-03T17:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270103-ca-va.txt",
-      "publish_at": "2027-01-03T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270104-back-to-work.txt",
-      "publish_at": "2027-01-04T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270104-book-table.txt",
-      "publish_at": "2027-01-04T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270104-baguette-gender.txt",
-      "publish_at": "2027-01-04T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270105-french-greetings.txt",
-      "publish_at": "2027-01-05T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270105-pharmacy.txt",
-      "publish_at": "2027-01-05T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270105-age.txt",
-      "publish_at": "2027-01-05T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270106-galette-des-rois.txt",
-      "publish_at": "2027-01-06T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270106-je-suis-plein.txt",
-      "publish_at": "2027-01-06T15:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270106-twist-librairie.txt",
-      "publish_at": "2027-01-06T19:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270106-no-problem-3-ways.txt",
-      "publish_at": "2027-01-06T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270107-lost-and-found.txt",
-      "publish_at": "2027-01-07T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270107-bill-polite-rude.txt",
-      "publish_at": "2027-01-07T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270107-bonne-nuit.txt",
-      "publish_at": "2027-01-07T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270108-hair-salon.txt",
-      "publish_at": "2027-01-08T12:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270108-je-suis-delicieux.txt",
-      "publish_at": "2027-01-08T15:00:00Z"
-    },
-    {
-      "kind": "short",
-      "file": "20270108-ca-marche.txt",
-      "publish_at": "2027-01-08T23:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270109-my-family.txt",
-      "publish_at": "2027-01-09T12:00:00Z"
-    },
-    {
-      "kind": "card",
-      "file": "20270109-grille-pain.txt",
-      "publish_at": "2027-01-09T19:00:00Z"
-    },
-    {
-      "kind": "story",
-      "file": "20270110-zoo.txt",
-      "publish_at": "2027-01-10T12:00:00Z"
-    },
-    {
-      "kind": "day",
-      "file": "day-01-morning.txt",
-      "publish_at": "2026-12-29T21:00:00Z"
-    },
-    {
-      "kind": "day",
-      "file": "day-02-cafe.txt",
-      "publish_at": "2026-12-30T21:00:00Z"
-    }
-  ],
-  "held_items": [
-    {
-      "kind": "story",
-      "file": "20261122-a-saturday-in-town.txt",
-      "publish_at": "2026-11-22T15:00:00Z",
-      "title": "A Saturday in Town"
-    },
-    {
-      "kind": "lesson",
-      "file": "20261124-ordering-at-the-cafe.txt",
-      "publish_at": "2026-11-24T15:00:00Z",
-      "title": "Ordering at the Café"
-    },
-    {
-      "kind": "lesson",
-      "file": "fs-01-accents-and-the-alphabet.txt",
-      "publish_at": "2026-11-29T15:00:00Z",
-      "title": "Accents and the Alphabet"
-    },
-    {
-      "kind": "lesson",
-      "file": "fs-02-silent-letters-and-liaison.txt",
-      "publish_at": "2026-11-30T15:00:00Z",
-      "title": "Silent Letters and Liaison"
-    },
-    {
-      "kind": "lesson",
-      "file": "ef-01-days-and-today.txt",
-      "publish_at": "2026-12-01T15:00:00Z",
-      "title": "Days of the Week"
-    },
-    {
-      "kind": "lesson",
-      "file": "ef-02-telling-the-time.txt",
-      "publish_at": "2026-12-02T15:00:00Z",
-      "title": "Telling the Time"
-    },
-    {
-      "kind": "lesson",
-      "file": "fg-02-the-verb-avoir.txt",
-      "publish_at": "2026-12-03T15:00:00Z",
-      "title": "The Verb Avoir (to have)"
-    },
-    {
-      "kind": "lesson",
-      "file": "t1-009.txt",
-      "publish_at": "2026-12-04T15:00:00Z",
-      "title": "Numbers 1 to 10"
-    },
-    {
-      "kind": "lesson",
-      "file": "t1-010.txt",
-      "publish_at": "2026-12-05T15:00:00Z",
-      "title": "Degree Words and Connectors"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-001.txt",
-      "publish_at": "2026-12-06T15:00:00Z",
-      "title": "A First Hello"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-002.txt",
-      "publish_at": "2026-12-07T15:00:00Z",
-      "title": "New Neighbor"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-003.txt",
-      "publish_at": "2026-12-08T15:00:00Z",
-      "title": "Meet My Friend"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-004.txt",
-      "publish_at": "2026-12-09T15:00:00Z",
-      "title": "Where Are You From?"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-005.txt",
-      "publish_at": "2026-12-10T15:00:00Z",
-      "title": "What Languages Do You Speak?"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-006.txt",
-      "publish_at": "2026-12-11T15:00:00Z",
-      "title": "First Day in Class"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-007.txt",
-      "publish_at": "2026-12-12T15:00:00Z",
-      "title": "Meeting the Host"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-008.txt",
-      "publish_at": "2026-12-13T15:00:00Z",
-      "title": "A Friendly Introduction"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-009.txt",
-      "publish_at": "2026-12-14T15:00:00Z",
-      "title": "Saying Goodbye"
-    },
-    {
-      "kind": "lesson",
-      "file": "tc-010.txt",
-      "publish_at": "2026-12-15T15:00:00Z",
-      "title": "Exchanging Numbers"
-    },
-    {
-      "kind": "lesson",
-      "file": "ua-01-my-name-is.txt",
-      "publish_at": "2026-12-16T15:00:00Z",
-      "title": "Hello, My Name Is…"
-    },
-    {
-      "kind": "lesson",
-      "file": "ua-02-nationality-and-home.txt",
-      "publish_at": "2026-12-17T15:00:00Z",
-      "title": "Where Are You From?"
-    }
-  ],
-  "held_note": "Held on 17 Nov 2026 for the growth test (see PLAN.md). scheduler.py ignores this list. To publish one again, move it back into items and set a new publish_at."
+ "paused": false,
+ "lookahead_hours": 48,
+ "min_lead_minutes": 20,
+ "timezone_note": "All times are UTC. 15:00Z = 10:00 US Eastern (EST); 23:00Z = 18:00 EST; 22:00Z = 17:00 EST; 16:00Z = 11:00 EST.",
+ "already_uploaded_private": [
+  {
+   "video_id": "4JEhdNZebeY",
+   "title": "Ep.1 A Rainy Day in Paris",
+   "publish_at": "2026-11-01T15:00:00Z"
+  },
+  {
+   "video_id": "E9asTQqOZxc",
+   "title": "3 French Phrases for the Bakery",
+   "publish_at": "2026-11-02T23:00:00Z"
+  }
+ ],
+ "items": [
+  {
+   "kind": "lesson",
+   "file": "20261103-greetings-through-the-day.txt",
+   "publish_at": "2026-11-03T15:00:00Z",
+   "title": "Greetings Through the Day"
+  },
+  {
+   "kind": "short",
+   "file": "20261104-stop-saying-just-merci.txt",
+   "publish_at": "2026-11-04T23:00:00Z",
+   "title": "Stop Saying Just “Merci”! 3 Ways to Say Thank You in French"
+  },
+  {
+   "kind": "short",
+   "file": "20261105-how-to-say-i-dont-understand.txt",
+   "publish_at": "2026-11-05T23:00:00Z",
+   "title": "How to Say “I Don't Understand” in French (3 Useful Phrases)"
+  },
+  {
+   "kind": "short",
+   "file": "20261106-polite-vs-rude-i-want.txt",
+   "publish_at": "2026-11-06T22:00:00Z",
+   "title": "Polite vs Rude: How to Say “I Want” in French (Not Je Veux!)"
+  },
+  {
+   "kind": "short",
+   "file": "20261107-bonjour-or-salut.txt",
+   "publish_at": "2026-11-07T16:00:00Z",
+   "title": "Bonjour or Salut? Don't Say the Wrong Hello in French"
+  },
+  {
+   "kind": "story",
+   "file": "20261108-a-day-at-the-fun-fair.txt",
+   "publish_at": "2026-11-08T15:00:00Z",
+   "title": "A Day at the Fun Fair"
+  },
+  {
+   "kind": "short",
+   "file": "20261109-how-to-say-no.txt",
+   "publish_at": "2026-11-09T23:00:00Z",
+   "title": "How to Say “No” in French Without Sounding Rude"
+  },
+  {
+   "kind": "lesson",
+   "file": "20261110-introducing-yourself.txt",
+   "publish_at": "2026-11-10T15:00:00Z",
+   "title": "Introducing Yourself"
+  },
+  {
+   "kind": "short",
+   "file": "20261111-french-you-hear-at-cafes.txt",
+   "publish_at": "2026-11-11T23:00:00Z",
+   "title": "3 French Phrases You'll Hear at Every Café (Understand Them!)"
+  },
+  {
+   "kind": "short",
+   "file": "20261112-count-to-ten.txt",
+   "publish_at": "2026-11-12T23:00:00Z",
+   "title": "Count to 10 in French in 20 Seconds"
+  },
+  {
+   "kind": "short",
+   "file": "20261113-dont-say-je-suis-chaud.txt",
+   "publish_at": "2026-11-13T22:00:00Z",
+   "title": "Don't Say “Je Suis Chaud”! Say This Instead in French"
+  },
+  {
+   "kind": "short",
+   "file": "20261114-youre-welcome.txt",
+   "publish_at": "2026-11-14T16:00:00Z",
+   "title": "3 Ways to Say “You're Welcome” in French (Not Just De Rien)"
+  },
+  {
+   "kind": "story",
+   "file": "20261115-a-walk-in-paris.txt",
+   "publish_at": "2026-11-15T15:00:00Z",
+   "title": "A Walk in Paris"
+  },
+  {
+   "kind": "short",
+   "file": "20261116-excuse-me.txt",
+   "publish_at": "2026-11-16T23:00:00Z",
+   "title": "3 Ways to Say “Excuse Me” in French (Pardon, Excusez-moi…)"
+  },
+  {
+   "kind": "lesson",
+   "file": "20261117-numbers-and-prices.txt",
+   "publish_at": "2026-11-17T15:00:00Z",
+   "title": "Numbers and Prices"
+  },
+  {
+   "kind": "short",
+   "file": "20261118-i-dont-care-polite-to-rude.txt",
+   "publish_at": "2026-11-18T15:00:00Z",
+   "title": "\"I Don't Care\" in French: From Polite to Rude"
+  },
+  {
+   "kind": "short",
+   "file": "20261118-where-is-the-toilet.txt",
+   "publish_at": "2026-11-18T23:00:00Z",
+   "title": "How to Ask “Where Is the Toilet?” in French (You'll Need It!)"
+  },
+  {
+   "kind": "short",
+   "file": "20261119-ask-for-the-bill-polite-to-rude.txt",
+   "publish_at": "2026-11-19T15:00:00Z",
+   "title": "Ask for the Bill in French: From Polite to Rude"
+  },
+  {
+   "kind": "short",
+   "file": "20261119-introduce-yourself.txt",
+   "publish_at": "2026-11-19T23:00:00Z",
+   "title": "Introduce Yourself in French in 20 Seconds (Beginner Script)"
+  },
+  {
+   "kind": "short",
+   "file": "20261120-no-thanks-polite-to-rude.txt",
+   "publish_at": "2026-11-20T15:00:00Z",
+   "title": "Say \"No Thanks\" in French: From Polite to Rude"
+  },
+  {
+   "kind": "short",
+   "file": "20261120-its-delicious.txt",
+   "publish_at": "2026-11-20T22:00:00Z",
+   "title": "How to Compliment Food in French: “C'est Délicieux !” and More"
+  },
+  {
+   "kind": "short",
+   "file": "20261121-marinettes-suitcase-is-gone.txt",
+   "publish_at": "2026-11-21T15:00:00Z",
+   "title": "Marinette's Suitcase Is Gone at the Airport!"
+  },
+  {
+   "kind": "short",
+   "file": "20261121-better-goodbyes.txt",
+   "publish_at": "2026-11-21T16:00:00Z",
+   "title": "Don't Just Say “Au Revoir”! 3 Better Goodbyes in French"
+  },
+  {
+   "kind": "short",
+   "file": "20261122-the-baker-said-ah-non.txt",
+   "publish_at": "2026-11-22T15:00:00Z",
+   "title": "The Baker Said \"Ah Non!\" What Did Adrien Forget?"
+  },
+  {
+   "kind": "short",
+   "file": "20261123-je-suis-faim-the-waiter-laughed.txt",
+   "publish_at": "2026-11-23T15:00:00Z",
+   "title": "Adrien Said \"Je Suis Faim\" and the Waiter Laughed. Why?"
+  },
+  {
+   "kind": "story",
+   "file": "20261123-au-marche-de-noel.txt",
+   "publish_at": "2026-11-23T19:00:00Z",
+   "title": "Au Marché de Noël"
+  },
+  {
+   "kind": "short",
+   "file": "20261123-bonsoir-or-bonne-nuit.txt",
+   "publish_at": "2026-11-23T23:00:00Z",
+   "title": "Bonsoir or Bonne Nuit? Don't Say Good Night Too Early in French"
+  },
+  {
+   "kind": "short",
+   "file": "20261124-checking-in-at-a-paris-hotel.txt",
+   "publish_at": "2026-11-24T15:00:00Z",
+   "title": "Checking In at a Paris Hotel: French Dialogue for Beginners"
+  },
+  {
+   "kind": "story",
+   "file": "20261124-a-la-pharmacie.txt",
+   "publish_at": "2026-11-24T19:00:00Z",
+   "title": "À la Pharmacie"
+  },
+  {
+   "kind": "short",
+   "file": "20261125-actuellement-does-not-mean-actually.txt",
+   "publish_at": "2026-11-25T15:00:00Z",
+   "title": "\"Actuellement\" Does NOT Mean \"Actually\" in French"
+  },
+  {
+   "kind": "story",
+   "file": "20261125-une-journee-avec-adrien.txt",
+   "publish_at": "2026-11-25T19:00:00Z",
+   "title": "Une Journée avec Adrien"
+  },
+  {
+   "kind": "short",
+   "file": "20261125-tu-or-vous.txt",
+   "publish_at": "2026-11-25T23:00:00Z",
+   "title": "Tu or Vous? The Easy Rule for Saying “You” in French"
+  },
+  {
+   "kind": "story",
+   "file": "20261126-des-vetements-pour-lhiver.txt",
+   "publish_at": "2026-11-26T12:00:00Z",
+   "title": "Des Vêtements pour l'Hiver"
+  },
+  {
+   "kind": "short",
+   "file": "20261126-do-you-speak-english.txt",
+   "publish_at": "2026-11-26T23:00:00Z",
+   "title": "How to Ask “Do You Speak English?” in French (Politely!)"
+  },
+  {
+   "kind": "story",
+   "file": "20261127-ma-famille.txt",
+   "publish_at": "2026-11-27T17:00:00Z",
+   "title": "Ma Famille"
+  },
+  {
+   "kind": "short",
+   "file": "20261127-how-much-is-it.txt",
+   "publish_at": "2026-11-27T22:00:00Z",
+   "title": "How to Ask “How Much Is It?” in French (Too Expensive!)"
+  },
+  {
+   "kind": "short",
+   "file": "20261128-cheers-in-french.txt",
+   "publish_at": "2026-11-28T16:00:00Z",
+   "title": "How to Say “Cheers!” in French (Santé!) and More"
+  },
+  {
+   "kind": "story",
+   "file": "20261128-des-crepes-pour-tout-le-monde.txt",
+   "publish_at": "2026-11-28T20:00:00Z",
+   "title": "Des Crêpes pour Tout le Monde"
+  },
+  {
+   "kind": "story",
+   "file": "20261129-un-pique-nique-au-parc.txt",
+   "publish_at": "2026-11-29T15:00:00Z",
+   "title": "Un Pique-nique au Parc"
+  },
+  {
+   "kind": "story",
+   "file": "20261130-a-la-boulangerie.txt",
+   "publish_at": "2026-11-30T14:00:00Z",
+   "title": "À la Boulangerie"
+  },
+  {
+   "kind": "story",
+   "file": "20261201-le-nouveau-voisin.txt",
+   "publish_at": "2026-12-01T14:00:00Z",
+   "title": "Le Nouveau Voisin"
+  },
+  {
+   "kind": "story",
+   "file": "20261202-un-cafe-sil-vous-plait.txt",
+   "publish_at": "2026-12-02T12:00:00Z",
+   "title": "Un Café, S'il Vous Plaît"
+  },
+  {
+   "kind": "story",
+   "file": "20261203-le-train-de-neuf-heures.txt",
+   "publish_at": "2026-12-03T12:00:00Z",
+   "title": "Le Train de Neuf Heures"
+  },
+  {
+   "kind": "story",
+   "file": "20261204-perdue-dans-paris.txt",
+   "publish_at": "2026-12-04T17:00:00Z",
+   "title": "Perdue dans Paris"
+  },
+  {
+   "kind": "story",
+   "file": "20261205-la-premiere-neige.txt",
+   "publish_at": "2026-12-05T20:00:00Z",
+   "title": "La Première Neige"
+  },
+  {
+   "kind": "short",
+   "file": "20261206-carafe.txt",
+   "publish_at": "2026-12-06T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261206-je-suis-plein.txt",
+   "publish_at": "2026-12-06T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261207-un-cafe.txt",
+   "publish_at": "2026-12-07T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261207-je-taime.txt",
+   "publish_at": "2026-12-07T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261208-metro.txt",
+   "publish_at": "2026-12-08T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261208-bof.txt",
+   "publish_at": "2026-12-08T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261209-lost.txt",
+   "publish_at": "2026-12-09T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261209-zut.txt",
+   "publish_at": "2026-12-09T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261210-repeat.txt",
+   "publish_at": "2026-12-10T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261210-a-tes-souhaits.txt",
+   "publish_at": "2026-12-10T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261211-introducing-yourself.txt",
+   "publish_at": "2026-12-11T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261211-slowly.txt",
+   "publish_at": "2026-12-11T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261211-ice-cream.txt",
+   "publish_at": "2026-12-11T19:00:00Z",
+   "title": "Ordering Ice Cream in French"
+  },
+  {
+   "kind": "short",
+   "file": "20261211-salt.txt",
+   "publish_at": "2026-12-11T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261212-ordering-dinner.txt",
+   "publish_at": "2026-12-12T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261212-time.txt",
+   "publish_at": "2026-12-12T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261212-agree.txt",
+   "publish_at": "2026-12-12T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261213-hotel-check-in.txt",
+   "publish_at": "2026-12-13T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261213-envie.txt",
+   "publish_at": "2026-12-13T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261213-je-suis-fini.txt",
+   "publish_at": "2026-12-13T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261214-time-and-schedule.txt",
+   "publish_at": "2026-12-14T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261214-is-it-open.txt",
+   "publish_at": "2026-12-14T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261214-fruit-at-the-market.txt",
+   "publish_at": "2026-12-14T19:00:00Z",
+   "title": "Buying Fruit at the Market"
+  },
+  {
+   "kind": "short",
+   "file": "20261214-ropes.txt",
+   "publish_at": "2026-12-14T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261215-directions-to-the-metro.txt",
+   "publish_at": "2026-12-15T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261215-metro-ticket.txt",
+   "publish_at": "2026-12-15T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261215-la-bise.txt",
+   "publish_at": "2026-12-15T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261216-supermarket.txt",
+   "publish_at": "2026-12-16T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261216-not-sure.txt",
+   "publish_at": "2026-12-16T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261216-pomme-de-terre.txt",
+   "publish_at": "2026-12-16T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261216-ca-marche.txt",
+   "publish_at": "2026-12-16T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261217-post-office.txt",
+   "publish_at": "2026-12-17T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261217-headache.txt",
+   "publish_at": "2026-12-17T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261217-hot-chocolate.txt",
+   "publish_at": "2026-12-17T19:00:00Z",
+   "title": "Hot Chocolate at the Café"
+  },
+  {
+   "kind": "short",
+   "file": "20261217-awesome.txt",
+   "publish_at": "2026-12-17T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261218-hobbies.txt",
+   "publish_at": "2026-12-18T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261218-vegetarian.txt",
+   "publish_at": "2026-12-18T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261218-pere-noel.txt",
+   "publish_at": "2026-12-18T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261219-buying-clothes-try-on.txt",
+   "publish_at": "2026-12-19T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261219-rendez-vous.txt",
+   "publish_at": "2026-12-19T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261219-whatsthis-fruits.txt",
+   "publish_at": "2026-12-19T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261219-hot-chocolate.txt",
+   "publish_at": "2026-12-19T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261220-weather.txt",
+   "publish_at": "2026-12-20T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261220-snow.txt",
+   "publish_at": "2026-12-20T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261220-picnic-in-the-park.txt",
+   "publish_at": "2026-12-20T19:00:00Z",
+   "title": "A Picnic in the Park"
+  },
+  {
+   "kind": "short",
+   "file": "20261220-bonnes-fetes.txt",
+   "publish_at": "2026-12-20T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261221-taxi.txt",
+   "publish_at": "2026-12-21T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261221-opens.txt",
+   "publish_at": "2026-12-21T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261221-glue-sapin.txt",
+   "publish_at": "2026-12-21T17:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261221-quoi.txt",
+   "publish_at": "2026-12-21T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261222-buying-train-tickets.txt",
+   "publish_at": "2026-12-22T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261222-gift.txt",
+   "publish_at": "2026-12-22T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261222-glue-bonhomme.txt",
+   "publish_at": "2026-12-22T17:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261222-creve.txt",
+   "publish_at": "2026-12-22T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261223-christmas-dinner-prep.txt",
+   "publish_at": "2026-12-23T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261223-buche.txt",
+   "publish_at": "2026-12-23T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261223-trying-on-a-scarf.txt",
+   "publish_at": "2026-12-23T19:00:00Z",
+   "title": "Trying on a Scarf"
+  },
+  {
+   "kind": "card",
+   "file": "20261223-soixante-dix.txt",
+   "publish_at": "2026-12-23T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261223-bon-courage.txt",
+   "publish_at": "2026-12-23T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261224-christmas-eve.txt",
+   "publish_at": "2026-12-24T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261224-reveillon.txt",
+   "publish_at": "2026-12-24T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261224-glue-ananas.txt",
+   "publish_at": "2026-12-24T17:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261224-open-gift.txt",
+   "publish_at": "2026-12-24T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261225-christmas-gifts.txt",
+   "publish_at": "2026-12-25T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261225-joyeux-noel.txt",
+   "publish_at": "2026-12-25T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261225-pas-grave.txt",
+   "publish_at": "2026-12-25T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261226-cooking-soup-together.txt",
+   "publish_at": "2026-12-26T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261226-good-christmas.txt",
+   "publish_at": "2026-12-26T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261226-making-soup.txt",
+   "publish_at": "2026-12-26T19:00:00Z",
+   "title": "Making Soup at Home"
+  },
+  {
+   "kind": "card",
+   "file": "20261226-tire-bouchon.txt",
+   "publish_at": "2026-12-26T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261226-rhume.txt",
+   "publish_at": "2026-12-26T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261227-doctor.txt",
+   "publish_at": "2026-12-27T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261227-free.txt",
+   "publish_at": "2026-12-27T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261227-je-dois-y-aller.txt",
+   "publish_at": "2026-12-27T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261228-museum-tickets.txt",
+   "publish_at": "2026-12-28T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261228-favorite-dish.txt",
+   "publish_at": "2026-12-28T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261228-glue-bonjour.txt",
+   "publish_at": "2026-12-28T17:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261228-new-year-3.txt",
+   "publish_at": "2026-12-28T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261229-making-plans.txt",
+   "publish_at": "2026-12-29T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261229-resolution.txt",
+   "publish_at": "2026-12-29T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20261229-a-rainy-walk.txt",
+   "publish_at": "2026-12-29T19:00:00Z",
+   "title": "A Rainy Walk"
+  },
+  {
+   "kind": "short",
+   "file": "20261229-bonne-route.txt",
+   "publish_at": "2026-12-29T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261230-patisserie.txt",
+   "publish_at": "2026-12-30T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261230-tonight.txt",
+   "publish_at": "2026-12-30T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261230-glue-tournesol.txt",
+   "publish_at": "2026-12-30T17:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20261230-whatsthis-animals.txt",
+   "publish_at": "2026-12-30T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261230-ca-mest-egal.txt",
+   "publish_at": "2026-12-30T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20261231-new-years-eve.txt",
+   "publish_at": "2026-12-31T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261231-saint-sylvestre.txt",
+   "publish_at": "2026-12-31T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20261231-countdown.txt",
+   "publish_at": "2026-12-31T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270101-bonne-annee-story.txt",
+   "publish_at": "2027-01-01T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270101-bonne-annee.txt",
+   "publish_at": "2027-01-01T15:00:00Z"
+  },
+  {
+   "kind": "scene",
+   "file": "20270101-at-the-zoo.txt",
+   "publish_at": "2027-01-01T19:00:00Z",
+   "title": "A Day at the Zoo"
+  },
+  {
+   "kind": "short",
+   "file": "20270101-janvier.txt",
+   "publish_at": "2027-01-01T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270102-market-fruit-vegetables.txt",
+   "publish_at": "2027-01-02T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270102-galette.txt",
+   "publish_at": "2027-01-02T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270102-quiz-avoir.txt",
+   "publish_at": "2027-01-02T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270102-en-vacances.txt",
+   "publish_at": "2027-01-02T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270103-moving-in.txt",
+   "publish_at": "2027-01-03T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270103-try-on.txt",
+   "publish_at": "2027-01-03T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270103-glue-papillon.txt",
+   "publish_at": "2027-01-03T17:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270103-ca-va.txt",
+   "publish_at": "2027-01-03T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270104-back-to-work.txt",
+   "publish_at": "2027-01-04T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270104-book-table.txt",
+   "publish_at": "2027-01-04T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270104-baguette-gender.txt",
+   "publish_at": "2027-01-04T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270105-french-greetings.txt",
+   "publish_at": "2027-01-05T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270105-pharmacy.txt",
+   "publish_at": "2027-01-05T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270105-age.txt",
+   "publish_at": "2027-01-05T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270106-galette-des-rois.txt",
+   "publish_at": "2027-01-06T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270106-je-suis-plein.txt",
+   "publish_at": "2027-01-06T15:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270106-twist-librairie.txt",
+   "publish_at": "2027-01-06T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270106-no-problem-3-ways.txt",
+   "publish_at": "2027-01-06T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270107-lost-and-found.txt",
+   "publish_at": "2027-01-07T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270107-bill-polite-rude.txt",
+   "publish_at": "2027-01-07T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270107-bonne-nuit.txt",
+   "publish_at": "2027-01-07T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270108-hair-salon.txt",
+   "publish_at": "2027-01-08T12:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270108-je-suis-delicieux.txt",
+   "publish_at": "2027-01-08T15:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270108-ca-marche.txt",
+   "publish_at": "2027-01-08T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270109-my-family.txt",
+   "publish_at": "2027-01-09T12:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270109-grille-pain.txt",
+   "publish_at": "2027-01-09T19:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270110-zoo.txt",
+   "publish_at": "2027-01-10T12:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-01-morning.txt",
+   "publish_at": "2026-12-29T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-02-cafe.txt",
+   "publish_at": "2026-12-30T21:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270112-glue-imper.txt",
+   "publish_at": "2027-01-12T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270114-chauve-souris.txt",
+   "publish_at": "2027-01-14T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270116-fils.txt",
+   "publish_at": "2027-01-16T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270119-sous-marin.txt",
+   "publish_at": "2027-01-19T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270121-glue-etoile.txt",
+   "publish_at": "2027-01-21T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270123-femme.txt",
+   "publish_at": "2027-01-23T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270126-casse-noisette.txt",
+   "publish_at": "2027-01-26T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270128-glue-lunettes.txt",
+   "publish_at": "2027-01-28T19:00:00Z"
+  },
+  {
+   "kind": "card",
+   "file": "20270130-monsieur.txt",
+   "publish_at": "2027-01-30T19:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270110-jai-hate.txt",
+   "publish_at": "2027-01-10T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270111-rendre-visite.txt",
+   "publish_at": "2027-01-11T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270113-beaucoup-de.txt",
+   "publish_at": "2027-01-13T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270115-presenter.txt",
+   "publish_at": "2027-01-15T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270117-poisson.txt",
+   "publish_at": "2027-01-17T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270118-ennuie.txt",
+   "publish_at": "2027-01-18T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270120-a-laise.txt",
+   "publish_at": "2027-01-20T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270122-telephoner.txt",
+   "publish_at": "2027-01-22T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270124-depuis.txt",
+   "publish_at": "2027-01-24T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270125-ecouter.txt",
+   "publish_at": "2027-01-25T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270127-connaitre.txt",
+   "publish_at": "2027-01-27T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270129-argent.txt",
+   "publish_at": "2027-01-29T23:00:00Z"
+  },
+  {
+   "kind": "short",
+   "file": "20270131-a-tes-souhaits.txt",
+   "publish_at": "2027-01-31T23:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270112-bookshop.txt",
+   "publish_at": "2027-01-12T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270114-lunch-invite.txt",
+   "publish_at": "2027-01-14T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270117-weekend-talk.txt",
+   "publish_at": "2027-01-17T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270119-pharmacy-cold.txt",
+   "publish_at": "2027-01-19T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270121-ask-the-way.txt",
+   "publish_at": "2027-01-21T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270124-shopping-shirt.txt",
+   "publish_at": "2027-01-24T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270126-train-late.txt",
+   "publish_at": "2027-01-26T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270128-new-neighbour.txt",
+   "publish_at": "2027-01-28T12:00:00Z"
+  },
+  {
+   "kind": "story",
+   "file": "20270131-birthday-cake.txt",
+   "publish_at": "2027-01-31T12:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-03-le-or-la.txt",
+   "publish_at": "2027-01-01T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-04-un-une-des.txt",
+   "publish_at": "2027-01-03T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-05-ne-pas.txt",
+   "publish_at": "2027-01-04T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-06-age-and-hunger.txt",
+   "publish_at": "2027-01-06T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-07-the-verb-tre.txt",
+   "publish_at": "2027-01-08T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-08-saying-some.txt",
+   "publish_at": "2027-01-10T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-09-verbs-ending-in-er.txt",
+   "publish_at": "2027-01-11T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-10-the-easy-future.txt",
+   "publish_at": "2027-01-13T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-11-easy-questions.txt",
+   "publish_at": "2027-01-15T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-12-where-adjectives-go.txt",
+   "publish_at": "2027-01-17T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-13-petit-and-petite.txt",
+   "publish_at": "2027-01-18T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-14-au-la-aux.txt",
+   "publish_at": "2027-01-20T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-15-the-word-chez.txt",
+   "publish_at": "2027-01-22T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-16-mon-ma-mes.txt",
+   "publish_at": "2027-01-24T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-17-the-past-with-avoir.txt",
+   "publish_at": "2027-01-25T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-18-there-is.txt",
+   "publish_at": "2027-01-27T21:00:00Z"
+  },
+  {
+   "kind": "day",
+   "file": "day-19-c-est-or-il-est.txt",
+   "publish_at": "2027-01-29T21:00:00Z"
+  }
+ ],
+ "held_items": [
+  {
+   "kind": "story",
+   "file": "20261122-a-saturday-in-town.txt",
+   "publish_at": "2026-11-22T15:00:00Z",
+   "title": "A Saturday in Town"
+  },
+  {
+   "kind": "lesson",
+   "file": "20261124-ordering-at-the-cafe.txt",
+   "publish_at": "2026-11-24T15:00:00Z",
+   "title": "Ordering at the Café"
+  },
+  {
+   "kind": "lesson",
+   "file": "fs-01-accents-and-the-alphabet.txt",
+   "publish_at": "2026-11-29T15:00:00Z",
+   "title": "Accents and the Alphabet"
+  },
+  {
+   "kind": "lesson",
+   "file": "fs-02-silent-letters-and-liaison.txt",
+   "publish_at": "2026-11-30T15:00:00Z",
+   "title": "Silent Letters and Liaison"
+  },
+  {
+   "kind": "lesson",
+   "file": "ef-01-days-and-today.txt",
+   "publish_at": "2026-12-01T15:00:00Z",
+   "title": "Days of the Week"
+  },
+  {
+   "kind": "lesson",
+   "file": "ef-02-telling-the-time.txt",
+   "publish_at": "2026-12-02T15:00:00Z",
+   "title": "Telling the Time"
+  },
+  {
+   "kind": "lesson",
+   "file": "fg-02-the-verb-avoir.txt",
+   "publish_at": "2026-12-03T15:00:00Z",
+   "title": "The Verb Avoir (to have)"
+  },
+  {
+   "kind": "lesson",
+   "file": "t1-009.txt",
+   "publish_at": "2026-12-04T15:00:00Z",
+   "title": "Numbers 1 to 10"
+  },
+  {
+   "kind": "lesson",
+   "file": "t1-010.txt",
+   "publish_at": "2026-12-05T15:00:00Z",
+   "title": "Degree Words and Connectors"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-001.txt",
+   "publish_at": "2026-12-06T15:00:00Z",
+   "title": "A First Hello"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-002.txt",
+   "publish_at": "2026-12-07T15:00:00Z",
+   "title": "New Neighbor"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-003.txt",
+   "publish_at": "2026-12-08T15:00:00Z",
+   "title": "Meet My Friend"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-004.txt",
+   "publish_at": "2026-12-09T15:00:00Z",
+   "title": "Where Are You From?"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-005.txt",
+   "publish_at": "2026-12-10T15:00:00Z",
+   "title": "What Languages Do You Speak?"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-006.txt",
+   "publish_at": "2026-12-11T15:00:00Z",
+   "title": "First Day in Class"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-007.txt",
+   "publish_at": "2026-12-12T15:00:00Z",
+   "title": "Meeting the Host"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-008.txt",
+   "publish_at": "2026-12-13T15:00:00Z",
+   "title": "A Friendly Introduction"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-009.txt",
+   "publish_at": "2026-12-14T15:00:00Z",
+   "title": "Saying Goodbye"
+  },
+  {
+   "kind": "lesson",
+   "file": "tc-010.txt",
+   "publish_at": "2026-12-15T15:00:00Z",
+   "title": "Exchanging Numbers"
+  },
+  {
+   "kind": "lesson",
+   "file": "ua-01-my-name-is.txt",
+   "publish_at": "2026-12-16T15:00:00Z",
+   "title": "Hello, My Name Is…"
+  },
+  {
+   "kind": "lesson",
+   "file": "ua-02-nationality-and-home.txt",
+   "publish_at": "2026-12-17T15:00:00Z",
+   "title": "Where Are You From?"
+  }
+ ],
+ "held_note": "Held on 17 Nov 2026 for the growth test (see PLAN.md). scheduler.py ignores this list. To publish one again, move it back into items and set a new publish_at."
 }

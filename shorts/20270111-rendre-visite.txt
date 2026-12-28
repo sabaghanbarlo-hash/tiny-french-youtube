@@ -1,0 +1,18 @@
+title: Don't "Visiter" Your Friend in French
+scene: home
+
+[story]
+Adrien: Je visite mon ami. | I tour my friend.
+Marinette: Ton ami est un musée ? | Is your friend a museum?
+Marinette: Je rends visite à mon ami. | I'm visiting my friend.
+Adrien: Je rends visite à mon ami. | I'm visiting my friend.
+
+[vocab]
+vocab: Je rends visite à mon ami. | I'm visiting my friend.
+example: Je rends visite à mon ami. | I'm visiting my friend.
+
+[quiz]
+quiz: Which one is right? | Je visite mon ami. | Je rends visite à mon ami. | Ton ami est un musée ? | B | "Je rends visite à mon ami." means I'm visiting my friend.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

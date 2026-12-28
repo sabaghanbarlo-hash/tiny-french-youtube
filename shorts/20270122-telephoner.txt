@@ -1,0 +1,18 @@
+title: French Needs One Extra Word to Phone Someone
+scene: street
+
+[story]
+Marinette: Je téléphone mon ami. | I phone my friend. (missing word)
+Adrien: Il manque un mot ! | A word is missing!
+Adrien: Je téléphone à mon ami. | I'm phoning my friend.
+Marinette: Je téléphone à mon ami. | I'm phoning my friend.
+
+[vocab]
+vocab: Je téléphone à mon ami. | I'm phoning my friend.
+example: Je téléphone à mon ami. | I'm phoning my friend.
+
+[quiz]
+quiz: Which one is right? | Je téléphone mon ami. | Je téléphone à mon ami. | Il manque un mot ! | B | "Je téléphone à mon ami." means I'm phoning my friend.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

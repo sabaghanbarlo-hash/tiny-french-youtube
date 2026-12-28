@@ -1,0 +1,46 @@
+title: French Conversation Practice: Making Lunch Plans | Day 33
+scene: classroom
+
+[story]
+@camera wide
+@scene classroom
+@camera two shot
+Marinette: Tu veux déjeuner avec moi ? | Do you want to have lunch with me? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Avec plaisir ! | With pleasure! | 
+> Marinette nods
+@camera two shot
+Marinette: Qu'est-ce que tu veux manger ? | What do you want to eat? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: J'ai envie d'une crêpe. | I feel like a crêpe. | 
+> Marinette nods
+@camera two shot
+Marinette: On y va à midi ? | Shall we go at noon? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Parfait, à tout à l'heure ! | Perfect, see you soon! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: déjeuner | to have lunch | day-zhuh-NAY
+example: Tu veux déjeuner avec moi ? | Do you want to have lunch with me?
+vocab: avec plaisir | with pleasure | ah-VEK play-ZEER
+example: Avec plaisir ! | With pleasure!
+vocab: à midi | at noon | ah mee-DEE
+example: On y va à midi ? | Shall we go at noon?
+
+[grammar]
+grammar: J'ai envie de + noun | Say what you feel like
+example: Tu veux déjeuner avec moi ? | Do you want to have lunch with me?
+
+[quiz]
+quiz: What does déjeuner mean? | to have lunch | with pleasure | at noon | A | déjeuner means to have lunch.
+quiz: What does avec plaisir mean? | to have lunch | with pleasure | at noon | B | avec plaisir means with pleasure.
+quiz: What does à midi mean? | to have lunch | with pleasure | at noon | C | à midi means at noon.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

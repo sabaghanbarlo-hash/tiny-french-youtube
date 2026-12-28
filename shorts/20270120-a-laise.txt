@@ -1,0 +1,18 @@
+title: Never Say "Je Suis Confortable" in French
+scene: home
+
+[story]
+Marinette: Je suis confortable. | (wrong for people)
+Adrien: Comme un canapé ? | Like a sofa?
+Adrien: Je suis à l'aise. | I'm comfortable.
+Marinette: Je suis à l'aise. | I'm comfortable.
+
+[vocab]
+vocab: Je suis à l'aise. | I'm comfortable.
+example: Je suis à l'aise. | I'm comfortable.
+
+[quiz]
+quiz: Which one is right? | Je suis confortable. | Je suis à l'aise. | Comme un canapé ? | B | "Je suis à l'aise." means I'm comfortable.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

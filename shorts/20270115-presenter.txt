@@ -1,0 +1,18 @@
+title: Never "Introduire" a Friend in French!
+scene: cafe
+
+[story]
+Adrien: Je vais introduire mon ami. | I'm going to insert my friend.
+Marinette: Présenter ! | "Présenter"!
+Marinette: Je te présente mon ami. | Let me introduce my friend.
+Adrien: Je te présente mon ami. | Let me introduce my friend.
+
+[vocab]
+vocab: Je te présente mon ami. | Let me introduce my friend.
+example: Je te présente mon ami. | Let me introduce my friend.
+
+[quiz]
+quiz: Which one is right? | Je vais introduire mon ami. | Je te présente mon ami. | Présenter ! | B | "Je te présente mon ami." means Let me introduce my friend.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

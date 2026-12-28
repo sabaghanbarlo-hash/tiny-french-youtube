@@ -1,0 +1,18 @@
+title: Savoir or Connaître? Don't Mix Them Up
+scene: street
+
+[story]
+Adrien: Je sais Paris. | I know Paris. (wrong verb)
+Marinette: Non, non ! | No, no!
+Marinette: Je connais Paris. | I know Paris.
+Adrien: Je connais Paris. | I know Paris.
+
+[vocab]
+vocab: Je connais Paris. | I know Paris.
+example: Je connais Paris. | I know Paris.
+
+[quiz]
+quiz: Which one is right? | Je sais Paris. | Je connais Paris. | Non, non ! | B | "Je connais Paris." means I know Paris.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

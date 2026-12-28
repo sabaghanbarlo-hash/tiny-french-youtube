@@ -1,0 +1,18 @@
+title: "Monnaie" Does NOT Mean Money in French
+scene: store
+
+[story]
+Adrien: Il a beaucoup de monnaie ! | He has lots of change!
+Marinette: Des pièces ? | Coins?
+Marinette: Il a beaucoup d'argent. | He has a lot of money.
+Adrien: Il a beaucoup d'argent. | He has a lot of money.
+
+[vocab]
+vocab: Il a beaucoup d'argent. | He has a lot of money.
+example: Il a beaucoup d'argent. | He has a lot of money.
+
+[quiz]
+quiz: Which one is right? | Il a beaucoup de monnaie ! | Il a beaucoup d'argent. | Des pièces ? | B | "Il a beaucoup d'argent." means He has a lot of money.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,46 @@
+title: French Conversation Practice: How Was Your Weekend? | Day 34
+scene: cafe
+
+[story]
+@camera wide
+@scene cafe
+@camera two shot
+Marinette: Tu as passé un bon week-end ? | Did you have a good weekend? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Oui, je suis allée au parc. | Yes, I went to the park. | 
+> Marinette nods
+@camera two shot
+Marinette: Il faisait beau ? | Was the weather nice? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Non, il faisait froid. | No, it was cold. | 
+> Marinette nods
+@camera two shot
+Marinette: Mais c'était sympa. | But it was fun. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Tant mieux ! | Glad to hear it! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: le week-end | the weekend | luh wee-KEND
+example: Tu as passé un bon week-end ? | Did you have a good weekend?
+vocab: il faisait froid | it was cold | eel fuh-ZEH FRWAH
+example: Non, il faisait froid. | No, it was cold.
+vocab: tant mieux | so much the better | tahn MYUH
+example: Tant mieux ! | Glad to hear it!
+
+[grammar]
+grammar: Je suis allé(e) + place | Say where you went
+example: Tu as passé un bon week-end ? | Did you have a good weekend?
+
+[quiz]
+quiz: What does le week-end mean? | the weekend | it was cold | so much the better | A | le week-end means the weekend.
+quiz: What does il faisait froid mean? | the weekend | it was cold | so much the better | B | il faisait froid means it was cold.
+quiz: What does tant mieux mean? | the weekend | it was cold | so much the better | C | tant mieux means so much the better.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

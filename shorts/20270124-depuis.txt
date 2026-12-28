@@ -1,0 +1,18 @@
+title: "I've Learned French for a Year": Don't Say "Pour"
+scene: classroom
+
+[story]
+Marinette: J'apprends le français pour un an. | I'm learning French for a year (planned).
+Adrien: Depuis quand ? | Since when?
+Adrien: J'apprends le français depuis un an. | I've been learning French for a year.
+Marinette: J'apprends le français depuis un an. | I've been learning French for a year.
+
+[vocab]
+vocab: J'apprends le français depuis un an. | I've been learning French for a year.
+example: J'apprends le français depuis un an. | I've been learning French for a year.
+
+[quiz]
+quiz: Which one is right? | J'apprends le français pour un an. | J'apprends le français depuis un an. | Depuis quand ? | B | "J'apprends le français depuis un an." means I've been learning French for a year.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

@@ -1,0 +1,18 @@
+title: "Je Suis Ennuyeux" Does NOT Mean I'm Bored
+scene: classroom
+
+[story]
+Marinette: Je suis ennuyeux. | I'm boring.
+Adrien: Mais non ! | No you're not!
+Adrien: Je m'ennuie. | I'm bored.
+Marinette: Je m'ennuie. | I'm bored.
+
+[vocab]
+vocab: Je m'ennuie. | I'm bored.
+example: Je m'ennuie. | I'm bored.
+
+[quiz]
+quiz: Which one is right? | Je suis ennuyeux. | Je m'ennuie. | Mais non ! | B | "Je m'ennuie." means I'm bored.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

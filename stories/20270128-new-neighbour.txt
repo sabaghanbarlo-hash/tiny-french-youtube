@@ -1,0 +1,46 @@
+title: French Conversation Practice: Meeting a Neighbour | Day 39
+scene: home
+
+[story]
+@camera wide
+@scene home
+@camera two shot
+Marinette: Bonjour, je suis votre voisine. | Hello, I'm your neighbour. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Enchanté ! | Nice to meet you! | 
+> Marinette nods
+@camera two shot
+Marinette: Vous habitez ici depuis longtemps ? | Have you lived here long? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Depuis un mois. | For a month. | 
+> Marinette nods
+@camera two shot
+Marinette: Venez prendre un thé. | Come and have some tea. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Avec plaisir ! | With pleasure! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: un voisin | a neighbour | uhn vwah-ZAN
+example: Bonjour, je suis votre voisine. | Hello, I'm your neighbour.
+vocab: enchanté | nice to meet you | ahn-shahn-TAY
+example: Enchanté ! | Nice to meet you!
+vocab: longtemps | a long time | lohn-TAHN
+example: Vous habitez ici depuis longtemps ? | Have you lived here long?
+
+[grammar]
+grammar: depuis + time | Say how long it has been
+example: Bonjour, je suis votre voisine. | Hello, I'm your neighbour.
+
+[quiz]
+quiz: What does un voisin mean? | a neighbour | nice to meet you | a long time | A | un voisin means a neighbour.
+quiz: What does enchanté mean? | a neighbour | nice to meet you | a long time | B | enchanté means nice to meet you.
+quiz: What does longtemps mean? | a neighbour | nice to meet you | a long time | C | longtemps means a long time.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

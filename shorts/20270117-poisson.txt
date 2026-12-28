@@ -1,0 +1,18 @@
+title: One "S" Turns Your Fish Into Poison
+scene: restaurant
+
+[story]
+Adrien: Je voudrais du poison. | I'd like some poison.
+Marinette: Du poison ?! | Poison?!
+Marinette: Je voudrais du poisson. | I'd like some fish.
+Adrien: Je voudrais du poisson. | I'd like some fish.
+
+[vocab]
+vocab: Je voudrais du poisson. | I'd like some fish.
+example: Je voudrais du poisson. | I'd like some fish.
+
+[quiz]
+quiz: Which one is right? | Je voudrais du poison. | Je voudrais du poisson. | Du poison ?! | B | "Je voudrais du poisson." means I'd like some fish.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

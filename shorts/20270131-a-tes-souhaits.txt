@@ -1,0 +1,18 @@
+title: Don't Say "Je Te Blesse" After a Sneeze!
+scene: cafe
+
+[story]
+Adrien: Atchoum ! Je te blesse ! | Achoo! I hurt you!
+Marinette: Aïe ?! | Ouch?!
+Marinette: À tes souhaits ! | Bless you!
+Adrien: À tes souhaits ! | Bless you!
+
+[vocab]
+vocab: À tes souhaits ! | Bless you!
+example: À tes souhaits ! | Bless you!
+
+[quiz]
+quiz: Which one is right? | Atchoum ! Je te blesse ! | À tes souhaits ! | Aïe ?! | B | "À tes souhaits !" means Bless you!
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

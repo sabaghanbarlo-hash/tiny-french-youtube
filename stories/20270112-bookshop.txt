@@ -1,0 +1,46 @@
+title: French Conversation Practice: At the Bookshop | Day 32
+scene: bookstore
+
+[story]
+@camera wide
+@scene bookstore
+@camera two shot
+Marinette: Bonjour, je cherche un livre. | Hello, I'm looking for a book. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Quel genre de livre ? | What kind of book? | 
+> Marinette nods
+@camera two shot
+Marinette: Un livre facile en français. | An easy book in French. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Il est là, à gauche. | It's there, on the left. | 
+> Marinette nods
+@camera two shot
+Marinette: Il coûte combien ? | How much is it? | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Huit euros. | Eight euros. | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: un livre | a book | uhn LEE-vruh
+example: Bonjour, je cherche un livre. | Hello, I'm looking for a book.
+vocab: je cherche | I'm looking for | zhuh SHAIRSH
+example: Bonjour, je cherche un livre. | Hello, I'm looking for a book.
+vocab: à gauche | on the left | ah GOHSH
+example: Il est là, à gauche. | It's there, on the left.
+
+[grammar]
+grammar: Je cherche + noun | Say what you are looking for
+example: Bonjour, je cherche un livre. | Hello, I'm looking for a book.
+
+[quiz]
+quiz: What does un livre mean? | a book | I'm looking for | on the left | A | un livre means a book.
+quiz: What does je cherche mean? | a book | I'm looking for | on the left | B | je cherche means I'm looking for.
+quiz: What does à gauche mean? | a book | I'm looking for | on the left | C | à gauche means on the left.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

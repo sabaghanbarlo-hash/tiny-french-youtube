@@ -1,0 +1,46 @@
+title: French Conversation Practice: A Birthday Cake | Day 40
+scene: restaurant
+
+[story]
+@camera wide
+@scene restaurant
+@camera two shot
+Marinette: C'est l'anniversaire de Camille. | It's Camille's birthday. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: On achète un gâteau ? | Shall we buy a cake? | 
+> Marinette nods
+@camera two shot
+Marinette: Oui, au chocolat ! | Yes, a chocolate one! | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Elle a quel âge ? | How old is she? | 
+> Marinette nods
+@camera two shot
+Marinette: Elle a vingt ans. | She is twenty. | 
+> Adrien nods
+@camera close on Adrien
+Adrien: Joyeux anniversaire ! | Happy birthday! | 
+> Marinette nods
+@camera wide
+> Marinette waves
+
+[vocab]
+vocab: un gâteau | a cake | uhn gah-TOH
+example: On achète un gâteau ? | Shall we buy a cake?
+vocab: l'âge | age | LAZH
+example: l'âge | age
+vocab: joyeux anniversaire | happy birthday | zhwah-YUH za-nee-vair-SAIR
+example: C'est l'anniversaire de Camille. | It's Camille's birthday.
+
+[grammar]
+grammar: Elle a + number + ans | Say someone's age
+example: C'est l'anniversaire de Camille. | It's Camille's birthday.
+
+[quiz]
+quiz: What does un gâteau mean? | a cake | age | happy birthday | A | un gâteau means a cake.
+quiz: What does l'âge mean? | a cake | age | happy birthday | B | l'âge means age.
+quiz: What does joyeux anniversaire mean? | a cake | age | happy birthday | C | joyeux anniversaire means happy birthday.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!

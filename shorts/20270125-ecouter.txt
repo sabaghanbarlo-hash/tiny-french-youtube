@@ -1,0 +1,18 @@
+title: Don't Add "À" After "Écouter"!
+scene: home
+
+[story]
+Adrien: J'écoute à la musique. | I listen to to music.
+Marinette: Sans « à » ! | No "à"!
+Marinette: J'écoute de la musique. | I'm listening to music.
+Adrien: J'écoute de la musique. | I'm listening to music.
+
+[vocab]
+vocab: J'écoute de la musique. | I'm listening to music.
+example: J'écoute de la musique. | I'm listening to music.
+
+[quiz]
+quiz: Which one is right? | J'écoute à la musique. | J'écoute de la musique. | Sans « à » ! | B | "J'écoute de la musique." means I'm listening to music.
+
+[ending]
+Marinette and Adrien: À bientôt ! | See you soon!
