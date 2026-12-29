@@ -25,8 +25,14 @@ jobs:
           SITE: ${{ github.workspace }}/site
         run: |
           mkdir -p out
-          python explainer/engine.py cs01 out/cs-fc-01-greetings-through-the-day-v2.mp4
-          python explainer/engine.py cs02 out/cs-fc-02-introducing-yourself-v2.mp4
+          python explainer/engine.py fs01 out/fs-01-accents-and-the-alphabet-v2.mp4
+          python explainer/engine.py fs02 out/fs-02-silent-letters-and-liaison-v2.mp4
+          python explainer/engine.py ef01 out/ef-01-days-and-today-v2.mp4
+          python explainer/engine.py ef02 out/ef-02-telling-the-time-v2.mp4
+          python explainer/engine.py rl01 out/rl-01-my-morning-routine-v2.mp4
+          python explainer/engine.py rl02 out/rl-02-at-the-market-v2.mp4
+          python explainer/engine.py tf01 out/tf-01-taking-a-taxi-v2.mp4
+          python explainer/engine.py tf02 out/tf-02-shopping-for-clothes-v2.mp4
       - name: Publish
         run: |
           rm -rf site
@@ -34,6 +40,6 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add docs/videos
-          git commit -m "Grammar explainer videos: First Conversations 1-2"
+          git commit -m "Explainer videos: Sounds, Everyday, Real-Life and Travel 1-2"
           git pull --rebase
           git push
