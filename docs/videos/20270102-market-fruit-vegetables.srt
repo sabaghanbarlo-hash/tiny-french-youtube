@@ -1,0 +1,79 @@
+1
+00:00:29,266 --> 00:00:34,014
+Bonjour ! Venez goûter mes pommes !
+Hello! Come and taste my apples!
+
+2
+00:00:36,114 --> 00:00:41,198
+Bonjour, monsieur. Elles sont à combien ?
+Hello, sir. How much are they?
+
+3
+00:00:41,998 --> 00:00:44,778
+Trois euros le kilo.
+Three euros a kilo.
+
+4
+00:00:46,878 --> 00:00:51,722
+Alors, je voudrais un kilo de pommes, s'il vous plaît.
+Then I'd like a kilo of apples, please.
+
+5
+00:00:52,822 --> 00:00:58,050
+Voilà. Goûtez, elles sont très sucrées !
+Here you go. Taste, they're very sweet!
+
+6
+00:01:03,250 --> 00:01:06,870
+Mmm, elles sont délicieuses !
+Mmm, they're delicious!
+
+7
+00:01:08,970 --> 00:01:12,470
+Et les oranges, elles viennent d'où ?
+And the oranges, where are they from?
+
+8
+00:01:13,470 --> 00:01:18,482
+D'Espagne. Elles sont à deux euros le kilo.
+From Spain. They're two euros a kilo.
+
+9
+00:01:20,182 --> 00:01:23,466
+Je prends deux kilos d'oranges.
+I'll take two kilos of oranges.
+
+10
+00:01:25,566 --> 00:01:29,546
+Et une orange pour goûter, c'est possible ?
+And one orange to taste, is that possible?
+
+11
+00:01:31,946 --> 00:01:36,166
+Bien sûr ! Servez-vous !
+Of course! Help yourself!
+
+12
+00:01:41,366 --> 00:01:44,218
+Elle est très juteuse !
+It's very juicy!
+
+13
+00:01:46,518 --> 00:01:49,298
+Combien je vous dois ?
+How much do I owe you?
+
+14
+00:01:50,098 --> 00:01:52,806
+Ça fait neuf euros.
+That's nine euros.
+
+15
+00:01:53,606 --> 00:01:56,386
+Voici dix euros.
+Here's ten euros.
+
+16
+00:01:58,886 --> 00:02:03,562
+Et voilà votre monnaie. Bonne journée !
+And here's your change. Have a nice day!
