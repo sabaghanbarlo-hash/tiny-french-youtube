@@ -2,3 +2,4 @@ https://youtu.be/hJ17ZuZNvEo
 at: 2026-12-30T17:12:15Z
 privacy: private
 publishAt: 2027-01-01T22:00:00Z
+thumbnail: set
