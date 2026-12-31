@@ -53,7 +53,7 @@ def candidates():
         if not item["name"].endswith(".json") or item["name"] == "schedule.json":
             continue
         j = get(item["download_url"]).json()
-        if j.get("format") in ("practice", "mistake") and j.get("status") not in ("posted", "failed") and j["stem"] not in SKIP:
+        if j.get("format") in ("practice", "mistake", "quiz") and j.get("status") not in ("posted", "failed") and j["stem"] not in SKIP:
             out.append(dict(stem=j["stem"], post_at=j.get("post_at"), video=[raw(f"queue/videos/{j['stem']}.mp4")], caption=[raw(f"queue/videos/{j['stem']}.caption.txt")]))
     return sorted(out, key=lambda c: c["post_at"] or "")
 
